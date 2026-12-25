@@ -1,0 +1,39 @@
+name: Update the graph
+on:
+  schedule:
+    - cron: "17 5 * * *"  # Every day at 05:17 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: pip install -e .
+      - name: Read today's news
+        run: newsgraph update --minutes 50
+        env:
+          LLM_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      - name: Load Neo4j
+        run: newsgraph sync
+        env:
+          NEO4J_URI: ${{ secrets.NEO4J_URI }}
+          NEO4J_USERNAME: ${{ secrets.NEO4J_USERNAME }}
+          NEO4J_PASSWORD: ${{ secrets.NEO4J_PASSWORD }}
+      - name: Save the graph
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/graph.json
+          git diff --cached --quiet || git commit -m "Update graph $(date -u +%F)"
+          git push

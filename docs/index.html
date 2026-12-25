@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI and chip industry graph</title>
+<meta name="description" content="Who supplies, buys, funds, sues and competes with whom in AI and chips, read from the news every day.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..700&display=swap" rel="stylesheet">
+<style>
+:root{--board:#e4ebe7;--panel:#fbfcfb;--ink:#12211c;--soft:#51635c;--line:#c3d0ca;--mask:#0a5c47;--gold:#c08a00;
+--company:#0a5c47;--organization:#7a3b8f;--person:#2559a8;--product:#c08a00;--technology:#0f8a93;--place:#6b736f;--group:#a34a28;--event:#8f2d56}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{font:400 15px/1.45 Archivo,system-ui,sans-serif;color:var(--ink);background:var(--board);display:grid;
+grid-template:auto 1fr/minmax(300px,360px) 1fr;height:100vh;height:100dvh;overflow:hidden}
+header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:12px 18px;background:var(--mask);color:#fff}
+h1{font-size:21px;font-weight:650;font-stretch:88%;margin:0;letter-spacing:-.005em}
+header p{margin:0;color:#cfe3db;font-size:14px}
+.find{margin-left:auto;position:relative;width:min(300px,100%)}
+input{width:100%;font:inherit;padding:8px 12px;border:0;border-radius:3px;background:#fff;color:var(--ink)}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.hits{position:absolute;z-index:5;top:calc(100% + 4px);left:0;right:0;background:#fff;color:var(--ink);box-shadow:0 8px 28px #0a2a2055;max-height:320px;overflow:auto}
+.hits button{display:flex;justify-content:space-between;gap:12px;width:100%;padding:8px 12px;border:0;background:none;font:inherit;text-align:left;cursor:pointer}
+.hits button:hover,.hits button.on{background:var(--board)} .hits small{color:var(--soft)}
+aside{background:var(--panel);border-right:1px solid var(--line);overflow:auto;padding:16px 18px 40px;min-height:0}
+main{position:relative;min-width:0;min-height:0;overflow:hidden}
+canvas{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+canvas.over{cursor:pointer}
+h2{font-size:19px;line-height:1.2;font-weight:650;font-stretch:90%;margin:0 0 4px}
+h3{font-size:14px;font-weight:600;margin:20px 0 4px;color:var(--soft)}
+.lede{color:var(--soft);margin:0 0 12px}
+.back{border:0;background:none;padding:0;margin:0 0 12px;font:inherit;color:var(--mask);text-decoration:underline;cursor:pointer}
+details.fact{border-top:1px solid var(--line);padding:9px 0}
+.fact summary{cursor:pointer;list-style:none} .fact summary::-webkit-details-marker{display:none}
+.fact summary b{font-weight:600} .meta{display:block;color:var(--soft);font-size:13px;margin-top:2px}
+.tag{font-weight:600} .rumoured .tag{color:#9a5b00} .ended .tag{color:#a3262a} .announced .tag{color:#2559a8} .in_effect .tag{color:var(--mask)}
+blockquote{margin:8px 0;padding:0 0 0 12px;border-left:3px solid var(--gold);font-size:14px}
+blockquote a{color:var(--mask);display:block;margin-top:3px;font-size:13px}
+.ent{border:0;background:none;padding:0;font:inherit;color:var(--mask);cursor:pointer;text-decoration:underline;text-underline-offset:2px}
+.keys{position:absolute;left:14px;bottom:12px;display:flex;flex-wrap:wrap;gap:6px 8px;max-width:calc(100% - 28px)}
+.keys button{font:500 13px/1 Archivo,sans-serif;display:flex;align-items:center;gap:6px;padding:7px 10px;border:1px solid var(--line);background:#fff;border-radius:3px;cursor:pointer;color:var(--ink)}
+.keys button[aria-pressed=false]{opacity:.45;text-decoration:line-through}
+.dot{width:10px;height:10px;border-radius:50%} .dot.product,.dot.technology{border-radius:1px}
+.foot{margin-top:24px;font-size:13px;color:var(--soft)} .foot a{color:var(--mask)}
+@media(max-width:760px){body{grid-template:auto 52dvh 1fr/1fr}main{grid-row:2}aside{grid-row:3;border-right:0;border-top:1px solid var(--line)}header p{display:none}.find{margin-left:0;width:100%}.keys button{padding:6px 8px;font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>AI and chip industry graph</h1>
+  <p id="count"></p>
+  <div class="find"><input id="q" type="search" placeholder="Find a company, product or person" aria-label="Find a company, product or person" autocomplete="off"><div class="hits" id="hits" hidden></div></div>
+</header>
+<aside id="side" aria-live="polite"></aside>
+<main><canvas id="map" aria-label="Map of companies grouped by sector, linked by reported facts"></canvas><div class="keys" id="keys"></div></main>
+<script src="d3.min.js"></script>
+<script>
+const VERB={ACQUIRES:['acquires','acquired by'],INVESTS_IN:['invests in','backed by'],PARTNERS_WITH:['partners with','partners with'],
+SUPPLIES:['supplies','supplied by'],COMPETES_WITH:['competes with','competes with'],LAUNCHES:['launches','launched by'],PRODUCT_OF:['is a product of','makes'],ANNOUNCES:['announces','announced by'],INVOLVED_IN:['is involved in','involves'],AFFECTS:['affects','affected by'],USES:['uses','used by'],
+LEADS:['leads','led by'],REGULATES:['regulates','regulated by'],SUES:['sues','sued by'],BUILDS_IN:['builds in','site of']};
+const STATUS={rumoured:'Rumoured',announced:'Announced',in_effect:'In effect',ended:'Ended'};
+const TYPES={company:'Companies',product:'Products',technology:'Technologies',person:'People',organization:'Institutions',group:'Groups',event:'Events',place:'Places'};
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue('--'+n).trim();
+const COLOR=Object.fromEntries(Object.keys(TYPES).map(t=>[t,css(t)]));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const link=u=>/^https?:\/\//.test(u)?esc(u):'#';
+const day=d=>new Date(d+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'});
+const $=id=>document.getElementById(id);
+let G,by,near,sel=null,hidden=new Set(),view=d3.zoomIdentity,hover=null,rooms=[];
+const canvas=$('map'),ctx=canvas.getContext('2d');
+
+fetch('graph.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(start).catch(()=>{$('side').innerHTML='<h2>The graph did not load</h2><p>graph.json is missing. Run <code>newsgraph update</code>, then serve this folder with <code>python -m http.server</code>.</p>'});
+
+function start(g){
+  G=g;by=new Map(g.entities.map(e=>[e.id,e]));near=new Map(g.entities.map(e=>[e.id,[]]));
+  for(const f of g.facts){near.get(f.subject).push(f);near.get(f.object).push(f)}
+  g.entities.forEach(e=>{e.n=near.get(e.id).length;e.r=4+2.1*Math.sqrt(e.n)});
+  $('count').textContent=`${g.entities.length} names and ${g.facts.length} facts from ${Object.keys(g.articles).length} articles, up to ${day(g.updated)}`;
+  $('keys').innerHTML=Object.entries(TYPES).filter(([t])=>g.entities.some(e=>e.type===t)).map(([t,l])=>`<button data-t="${t}" aria-pressed="true"><span class="dot ${t}" style="background:${COLOR[t]}"></span>${l}</button>`).join('');
+  $('keys').onclick=e=>{const b=e.target.closest('button');if(!b)return;const t=b.dataset.t;hidden.has(t)?hidden.delete(t):hidden.add(t);b.setAttribute('aria-pressed',!hidden.has(t));draw()};
+  layout();home();search();
+  new ResizeObserver(size).observe(canvas);size();fit(false);
+  if(location.hash)pick(decodeURIComponent(location.hash.slice(1)),true);
+}
+
+/* Floorplan: every sector is a block sized by its companies, like the blocks on a die. */
+function layout(){
+  const groups=d3.rollups(G.entities.filter(e=>e.type==='company'),v=>v,e=>e.sector||'other').sort((a,b)=>b[1].length-a[1].length);
+  const root=d3.treemap().size([1500,1000]).paddingInner(46).round(true)(d3.hierarchy({children:groups.map(([name,v])=>({name,value:Math.sqrt(v.length)+1.4}))}).sum(d=>d.value||0));
+  rooms=root.leaves().map(l=>({name:l.data.name,x0:l.x0,y0:l.y0,x1:l.x1,y1:l.y1}));
+  const room=new Map(rooms.map(r=>[r.name,r]));
+  G.entities.forEach(e=>{const r=e.type==='company'&&room.get(e.sector||'other');e.room=r||null;
+    const o=r||rooms[Math.abs([...e.id].reduce((h,c)=>h*31+c.charCodeAt(0)|0,7))%rooms.length];
+    e.x=(o.x0+o.x1)/2+(Math.sin(e.id.length*99+e.n)*40);e.y=(o.y0+o.y1)/2+(Math.cos(e.id.length*57+e.n)*40)});
+  const links=G.facts.map(f=>({source:f.subject,target:f.object}));
+  const clamp=()=>{for(const e of G.entities){const p=e.r+6;if(e.room){e.x=Math.max(e.room.x0+p+12,Math.min(e.room.x1-p-12,e.x));e.y=Math.max(e.room.y0+p+26,Math.min(e.room.y1-p-14,e.y))}else{e.x=Math.max(-60,Math.min(1560,e.x));e.y=Math.max(-60,Math.min(1060,e.y))}}};
+  const sim=d3.forceSimulation(G.entities).force('link',d3.forceLink(links).id(d=>d.id).distance(60).strength(l=>l.source.room&&l.target.room?.02:.35))
+    .force('charge',d3.forceManyBody().strength(-90).distanceMax(260)).force('hit',d3.forceCollide(d=>d.r+9))
+    .force('x',d3.forceX(d=>d.room?(d.room.x0+d.room.x1)/2:750).strength(d=>d.room?.3:.004)).force('y',d3.forceY(d=>d.room?(d.room.y0+d.room.y1)/2:500).strength(d=>d.room?.3:.004)).stop();
+  for(let i=0;i<320;i++){sim.tick();clamp()}
+}
+function size(){const r=canvas.getBoundingClientRect(),k=devicePixelRatio||1;canvas.width=r.width*k;canvas.height=r.height*k;draw()}
+const zoom=d3.zoom().scaleExtent([.2,6]).on('zoom',e=>{view=e.transform;draw()});
+d3.select(canvas).call(zoom).on('dblclick.zoom',null);
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function to(x0,y0,x1,y1,go=true,max=2.2){const r=canvas.getBoundingClientRect(),k=Math.min(max,r.width/(x1-x0),(r.height-50)/(y1-y0));
+  const t=d3.zoomIdentity.translate(r.width/2-k*(x0+x1)/2,(r.height-50)/2-k*(y0+y1)/2).scale(k);const s=d3.select(canvas);(go&&!still?s.transition().duration(500):s).call(zoom.transform,t)}
+function fit(go=true){to(-50,-40,1550,1040,go)}
+const shown=e=>!hidden.has(e.type);
+function draw(){
+  const k=devicePixelRatio||1,z=view.k;ctx.setTransform(k,0,0,k,0,0);ctx.clearRect(0,0,canvas.width,canvas.height);ctx.translate(view.x,view.y);ctx.scale(z,z);
+  if(!hidden.has('company'))for(const r of rooms){ctx.fillStyle='#f3f7f5';ctx.strokeStyle='#b4c5bd';ctx.lineWidth=1/z;ctx.fillRect(r.x0,r.y0,r.x1-r.x0,r.y1-r.y0);ctx.strokeRect(r.x0,r.y0,r.x1-r.x0,r.y1-r.y0);
+    ctx.fillStyle='#51635c';ctx.font=`600 ${Math.max(12/z,13)}px Archivo,sans-serif`;ctx.textAlign='left';ctx.textBaseline='top';ctx.fillText(r.name[0].toUpperCase()+r.name.slice(1),r.x0+9,r.y0+7,r.x1-r.x0-14)}
+  const active=sel||hover,mine=active?new Set(near.get(active).flatMap(f=>[f.subject,f.object])):null;
+  for(const pass of [0,1])for(const f of G.facts){const a=by.get(f.subject),b=by.get(f.object),on=active&&(a.id===active||b.id===active);if(!!on!==!!pass||!shown(a)||!shown(b))continue;
+    ctx.beginPath();ctx.moveTo(a.x,a.y);const mx=(a.x+b.x)/2+(a.y-b.y)*.12,my=(a.y+b.y)/2+(b.x-a.x)*.12;ctx.quadraticCurveTo(mx,my,b.x,b.y);
+    ctx.setLineDash(f.status==='rumoured'?[4/z,4/z]:[]);ctx.strokeStyle=on?'#c08a00':active?'#0a5c4718':'#0a5c4748';ctx.lineWidth=(on?2:1)*Math.min(3,.7+f.sources*.4)/Math.sqrt(z);ctx.stroke()}
+  ctx.setLineDash([]);
+  for(const e of G.entities){if(!shown(e))continue;const dim=mine&&!mine.has(e.id);ctx.globalAlpha=dim?.22:1;ctx.fillStyle=COLOR[e.type];ctx.beginPath();
+    if(e.type==='product'||e.type==='technology')ctx.rect(e.x-e.r*.85,e.y-e.r*.85,e.r*1.7,e.r*1.7);else ctx.arc(e.x,e.y,e.r,0,7);ctx.fill();
+    if(e.id===active){ctx.lineWidth=3/z;ctx.strokeStyle='#12211c';ctx.stroke()}}
+  ctx.globalAlpha=1;ctx.textAlign='center';ctx.textBaseline='top';const fs=12.5/z,used=[];
+  for(const e of [...G.entities].filter(shown).sort((a,b)=>(b.id===active)-(a.id===active)||(mine?mine.has(b.id)-mine.has(a.id):0)||b.n-a.n)){
+    if(mine&&!mine.has(e.id))continue;ctx.font=`${e.type==='company'?600:500} ${fs}px Archivo,sans-serif`;const w=ctx.measureText(e.name).width,y=e.y+e.r+2/z,q=[e.x-w/2-2/z,y,e.x+w/2+2/z,y+fs*1.1];
+    if(used.some(u=>q[0]<u[2]&&q[2]>u[0]&&q[1]<u[3]&&q[3]>u[1]))continue;used.push(q);ctx.lineWidth=3.5/z;ctx.strokeStyle='#f3f7f5e6';ctx.lineJoin='round';ctx.strokeText(e.name,e.x,y);ctx.fillStyle='#12211c';ctx.fillText(e.name,e.x,y)}
+}
+function at(ev){const r=canvas.getBoundingClientRect(),[x,y]=view.invert([ev.clientX-r.left,ev.clientY-r.top]);let best=null,d=14/view.k;for(const e of G?G.entities:[]){if(!shown(e))continue;const q=Math.hypot(e.x-x,e.y-y)-e.r;if(q<d){d=q;best=e.id}}return best}
+canvas.onmousemove=e=>{const h=at(e);if(h!==hover){hover=h;canvas.classList.toggle('over',!!h);if(!sel)draw()}};
+canvas.onclick=e=>{const h=at(e);h?pick(h):sel&&home()};
+
+const name=id=>`<button class="ent" data-e="${esc(id)}">${esc(by.get(id).name)}</button>`;
+function fact(f,from){
+  const v=VERB[f.relation],flip=from&&f.object===from,text=from?`${v[+flip]} ${name(flip?f.subject:f.object)}`:`${name(f.subject)} ${v[0]} ${name(f.object)}`;
+  const bits=[f.detail,f.amount].filter(Boolean).map(esc).join(', ');
+  return `<details class="fact ${f.status}"><summary>${text}${bits?`: ${bits}`:''}<span class="meta"><span class="tag">${STATUS[f.status]}</span>${f.day?` for ${day(f.day)}`:''}, reported ${day(f.last_seen)}${f.sources>1?` by ${f.sources} articles`:''}</span></summary>`+
+    f.history.slice().reverse().map(h=>{const a=G.articles[h.article];return `<blockquote>${esc(h.quote)}<a href="${link(a.url)}" target="_blank" rel="noopener">${esc(a.publisher)}, ${day(a.published)}</a></blockquote>`}).join('')+'</details>';
+}
+function home(){
+  sel=null;history.replaceState(null,'',location.pathname);
+  $('side').innerHTML=`<h2>Latest facts</h2><p class="lede">Open a fact to read the sentence it came from. Choose any name to follow its links.</p>`+G.facts.slice(0,80).map(f=>fact(f)).join('')+
+  `<p class="foot">A language model reads the articles and can be wrong. Check the source before relying on a fact. ${G.repo?`<a href="${link(G.repo)}">How it works</a>`:''}</p>`;
+  $('side').scrollTop=0;draw();
+}
+function pick(id,now){
+  if(!by.has(id))return;sel=id;const e=by.get(id),fs=near.get(id);history.replaceState(null,'','#'+encodeURIComponent(id));
+  const groups=d3.group(fs,f=>VERB[f.relation][+(f.object===id)]);
+  const what=[TYPES[e.type]&&{company:'Company',product:'Product',technology:'Technology',person:'Person',organization:'Institution',group:'Group',event:'Event',place:'Place'}[e.type],e.sector&&e.sector!=='other'?e.sector:null].filter(Boolean).join(', ');
+  $('side').innerHTML=`<button class="back">Back to latest facts</button><h2>${esc(e.name)}</h2><p class="lede">${esc(what)}${e.description?`. ${esc(e.description[0].toUpperCase()+e.description.slice(1))}`:''}</p>`+
+    [...groups].map(([v,l])=>`<h3>${v[0].toUpperCase()+v.slice(1)}</h3>`+l.map(f=>fact(f,id).replace(`>${v} <button`,'><button')).join('')).join('');
+  $('side').scrollTop=0;$('side').querySelector('.back').onclick=()=>{home();fit()};
+  const ps=[...new Set(fs.flatMap(f=>[f.subject,f.object]))].map(i=>by.get(i)).filter(shown);
+  to(d3.min(ps,p=>p.x)-90,d3.min(ps,p=>p.y)-60,d3.max(ps,p=>p.x)+90,d3.max(ps,p=>p.y)+70,!now);draw();
+}
+$('side').addEventListener('click',e=>{const b=e.target.closest('.ent');if(b){e.preventDefault();pick(b.dataset.e)}});
+function search(){
+  const q=$('q'),box=$('hits');let on=0,list=[];
+  const show=()=>{const t=q.value.trim().toLowerCase();list=t?G.entities.map(e=>{const all=[e.name,...e.aliases].map(s=>s.toLowerCase());return [e,all.some(s=>s.startsWith(t))?2:all.some(s=>s.includes(t))?1:0]}).filter(x=>x[1]).sort((a,b)=>b[1]-a[1]||b[0].n-a[0].n).slice(0,8).map(x=>x[0]):[];
+    on=0;box.hidden=!t;box.innerHTML=list.length?list.map((e,i)=>`<button data-e="${esc(e.id)}" class="${i?'':'on'}"><span>${esc(e.name)}</span><small>${e.n} fact${e.n>1?'s':''}</small></button>`).join(''):`<button disabled>No name matches “${esc(q.value)}”</button>`};
+  const go=id=>{box.hidden=true;q.value='';pick(id)};
+  q.oninput=show;q.onkeydown=e=>{if(e.key==='Enter'&&list[on])go(list[on].id);else if(e.key==='Escape')box.hidden=true;else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();on=Math.max(0,Math.min(list.length-1,on+(e.key==='ArrowDown'?1:-1)));[...box.children].forEach((b,i)=>b.classList.toggle('on',i===on))}};
+  box.onmousedown=e=>{const b=e.target.closest('[data-e]');if(b){e.preventDefault();go(b.dataset.e)}};q.onblur=()=>box.hidden=true;
+}
+document.fonts&&document.fonts.ready.then(()=>G&&draw());
+</script>
+</body>
+</html>

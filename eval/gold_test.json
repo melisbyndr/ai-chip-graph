@@ -1,0 +1,2396 @@
+{
+ "about": "Second test set: 15 articles the final reader had never been run on. Facts labelled by reading each article before any model output on it was seen. Labels drafted by Claude, not yet checked by a person. required=false marks facts that are true but too minor to count as missed.",
+ "articles": {
+  "fe5c30f30227b2e6": [
+   {
+    "subject": [
+     "Cognition"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Devin",
+     "Devin app"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Founders Fund"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "Cognition"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "General Catalyst"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "Cognition"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Lightspeed"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "Cognition"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Khosla Ventures"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "Cognition"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Avenir"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "Cognition"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Andreessen Horowitz",
+     "a16z"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "Cognition"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Accel"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "Cognition"
+    ],
+    "required": true
+   }
+  ],
+  "d83a856607b58afd": [
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "ChatGPT"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Slack"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Dropbox"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Brandfolder"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "SharePoint"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "WorkIQ"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Notion"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Ahrefs"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Profound"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "SurveyMonkey"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Exa"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "TinyFish"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Asana"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Airtable"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Hightouch"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "monday.com"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Gamma"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Beautiful.ai"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Adobe Creative Cloud"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Canva"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Figma"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Replit"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Lovable"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Higgsfield"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Magnific"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "CapCut"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Descript"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "vidIQ"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Adobe Express"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Remotion"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Suno"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "ActiveCampaign"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Salesforce Marketing Cloud"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "HubSpot"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Postiz"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Adobe Customer Journey Analytics"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT",
+     "ChatGPT for Marketing",
+     "Marketing plugin",
+     "Marketing",
+     "OpenAI"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Supermetrics"
+    ],
+    "required": false
+   }
+  ],
+  "eca4729af656ddf7": [
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "CUDA"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Xeon CPU Max",
+     "Xeon CPU Max family",
+     "Xeon Max",
+     "Sapphire Rapids-HBM"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "AMD"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Instinct MI300A",
+     "MI300A"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Pascal"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Volta"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "AMD"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Ryzen Max"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Core Ultra"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Apple"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "M-series",
+     "M"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "AMD"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": false
+   }
+  ],
+  "c8a91cfc8c1fdfcd": [
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Albania"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Omnya AI"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Albania",
+     "Durrës",
+     "Elbasan",
+     "Durana Tech Park"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Edi Rama"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Albania",
+     "Albanian government"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Rod Evans"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "PARTNERS_WITH",
+     "SUPPLIES"
+    ],
+    "object": [
+     "Albanian government",
+     "Albania"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Omnya AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Apollyon 1"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Omnya AI",
+     "Apollyon 1"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Nvidia",
+     "Nvidia GPUs"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Omnya AI",
+     "Apollyon 1"
+    ],
+    "required": false
+   }
+  ],
+  "57870df0a53c632c": [
+   {
+    "subject": [
+     "Francisco Martin Pignatelli",
+     "Francisco ‘Paco’ Martin Pignatelli",
+     "Francisco 'Paco' Martin Pignatelli",
+     "Martin Pignatelli"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Vodafone"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Vodafone"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "RoboRAN"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Vodafone"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "RoboRAN"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Vodafone"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Athens",
+     "Greece",
+     "Albania"
+    ],
+    "required": false
+   }
+  ],
+  "246228af095f3c3e": [
+   {
+    "subject": [
+     "Mistral"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Mistral 5 Flash"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Mistral 5 Nano"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "DeepSeek"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "V4.1 Flash",
+     "V4.1 Flash 1214",
+     "DeepSeek V4.1 Flash"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Moonshot AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Kimi K3.1 Pro",
+     "Kimi"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Amazon"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Ergo"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Fable 5.2",
+     "Claude"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GPT-6.3 Astra",
+     "GPT-6.3"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Alibaba"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Qwen4-35B-A3B",
+     "Qwen4"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Alibaba"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Qwen3.8-Flash-Next"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Nemotron 3.5 Super VL",
+     "Nemotron 4",
+     "Nemotron",
+     "Nemotron 3.5"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Z.ai"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GLM-5.3",
+     "GLM-5.3-Flash"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Meta"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Muse Ember 1.1",
+     "Muse"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral",
+     "Mistral Large 4"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Grace Blackwell",
+     "Grace Blackwell GPUs",
+     "Blackwell"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral 5 Nano",
+     "Mistral",
+     "Nano",
+     "Mistral 5 Flash"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "H100",
+     "Nvidia H100"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Mistral Large 4"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Nano",
+     "Mistral",
+     "Nano"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "DGX Spark",
+     "DSX AI Factory Platform",
+     "DSX AI Factory",
+     "Nvidia DSX AI Factory Platform",
+     "Nemotron 4",
+     "Nvidia Nemotron 4"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "DGX Spark",
+     "DSX AI Factory Platform",
+     "DSX AI Factory",
+     "H100",
+     "H200",
+     "Blackwell",
+     "Grace Blackwell"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Mistral"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "V4.1 Flash",
+     "DeepSeek",
+     "V4.1 Flash 1214",
+     "DeepSeek V4.1 Flash"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Kimi K3.1 Pro"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Ergo"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "GLM-5.3"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "GLM-5.3-Flash"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Qwen4-35B-A3B"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Qwen3.8-Flash-Next"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Moonshot AI"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Muse Ember 1.1"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Claude Fable 5.2"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano",
+     "Mistral"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "GPT-6.3 Astra"
+    ],
+    "required": false
+   }
+  ],
+  "2a0f761b280bf1c6": [],
+  "218969eb1cea3a12": [
+   {
+    "subject": [
+     "Odysseus",
+     "PewDiePie"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Ajax"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "PewDiePie"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Odysseus",
+     "Ajax"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Odysseus"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "OpenClaw",
+     "Hermes",
+     "Grokbot",
+     "Claude Duet",
+     "Meta Muse"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "ChatGPT"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "PewDiePie"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "PewDiePie",
+     "Ajax"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "ChatGPT",
+     "OpenAI"
+    ],
+    "required": false
+   }
+  ],
+  "941ec858360473ac": [
+   {
+    "subject": [
+     "Solutions Valley Company"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Humain"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Saudi Electricity Project Development Company",
+     "Saudi Electricity Project Development"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Humain"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Tareq Amin"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Humain"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Humain"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Amazon"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Humain"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "SpaceXSI"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Humain"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Luma"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Humain"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Saudi Arabia",
+     "the kingdom"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Humain"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Humain Node"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Humain"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Pasqal"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Public Investment Fund",
+     "PIF"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "Humain"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Saudi Aramco",
+     "Aramco"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "Humain"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Humain"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Global AI"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mohammed bin Salman",
+     "Crown Prince Mohammed bin Salman"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Humain",
+     "Saudi Arabia"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Saudi Energy"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Humain"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Humain"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Humain Cloud"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Humain"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "US",
+     "United States"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Humain",
+     "Humain Cloud"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Pasqal"
+    ],
+    "required": false
+   }
+  ],
+  "e6b031edacd42ec5": [
+   {
+    "subject": [
+     "Sam McCandlish"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Anthropic"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Gavin Weinberg"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Encode"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Jensen Huang"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "METR"
+    ],
+    "relation": [
+     "PARTNERS_WITH",
+     "REGULATES"
+    ],
+    "object": [
+     "Anthropic"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "PwC"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "EY"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Anthropic"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Sydney von Arx"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nightingale"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Buck Shlegeris"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Redwood Research",
+     "Redwood"
+    ],
+    "required": false
+   }
+  ],
+  "2b7fbe630093fd6a": [
+   {
+    "subject": [
+     "Japan Aerospace Exploration Agency",
+     "JAXA"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "Kioxia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Axelspace"
+    ],
+    "relation": [
+     "PARTNERS_WITH",
+     "SUPPLIES"
+    ],
+    "object": [
+     "Kioxia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Space BD"
+    ],
+    "relation": [
+     "PARTNERS_WITH",
+     "SUPPLIES"
+    ],
+    "object": [
+     "Kioxia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Kioxia"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "HPE",
+     "International Space Station",
+     "ISS"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "HPE"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Spaceborne Computer-2",
+     "HPE Spaceborne Computer-2"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "SpaceX"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Starlink",
+     "Gen3",
+     "Gen3 satellite"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "JAXA",
+     "Japan Aerospace Exploration Agency"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Kioxia"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "HPE",
+     "Spaceborne Computer-2",
+     "HPE Spaceborne Computer-2"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Kioxia"
+    ],
+    "required": false
+   }
+  ],
+  "b2c1c3eca715260e": [
+   {
+    "subject": [
+     "Proton"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Proton Translate"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Proton Translate",
+     "Proton"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Lumo"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Proton"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Lumo"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Proton Translate",
+     "Proton"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Google Translate",
+     "Google"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Proton"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Proton Translate API"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Google Translate"
+    ],
+    "required": false
+   }
+  ],
+  "a0a40e8c52968f4b": [
+   {
+    "subject": [
+     "David Mills"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "PJM",
+     "PJM Interconnection"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Stu Bresler"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "PJM",
+     "PJM Interconnection"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Vistra",
+     "Beaver Valley"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Amazon"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Constellation Energy",
+     "Constellation"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Google"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Vistra"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Pennsylvania"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Amazon"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Vistra"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Constellation Energy"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Amazon"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Beaver Valley"
+    ],
+    "required": false
+   }
+  ],
+  "208aef7a332faa93": [
+   {
+    "subject": [
+     "Cloudflare"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "REACT",
+     "REACT Incident Response Unit",
+     "REACT Incident Response"
+    ],
+    "required": true
+   }
+  ],
+  "b0bf0255caf22a04": [
+   {
+    "subject": [
+     "Sanjay Mehrotra"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Micron"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Samsung"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Alibaba"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Samsung"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "ByteDance"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Samsung"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Tencent"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "SK hynix"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Alibaba"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "SK hynix"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "ByteDance"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "SK hynix"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Tencent"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Commerce Department",
+     "US Department of Commerce",
+     "U.S. Commerce Department",
+     "United States",
+     "U.S.",
+     "US"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Singapore"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Commerce Department",
+     "US Department of Commerce",
+     "U.S. Commerce Department",
+     "United States",
+     "U.S.",
+     "US"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Malaysia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Commerce Department",
+     "US Department of Commerce",
+     "U.S. Commerce Department",
+     "United States",
+     "U.S.",
+     "US"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Thailand"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Commerce Department",
+     "US Department of Commerce",
+     "U.S. Commerce Department",
+     "United States",
+     "U.S.",
+     "US"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Indonesia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "U.S.",
+     "US",
+     "United States",
+     "Washington",
+     "Commerce Department"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "China",
+     "AI chips"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "CXMT",
+     "YMTC"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Alibaba"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "CXMT",
+     "YMTC"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "ByteDance"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "CXMT",
+     "YMTC"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Tencent"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Micron"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Commerce Department",
+     "US Department of Commerce",
+     "U.S. Commerce Department",
+     "United States",
+     "U.S.",
+     "US"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": false
+   }
+  ]
+ }
+}

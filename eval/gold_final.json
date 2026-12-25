@@ -1,0 +1,1553 @@
+{
+ "about": "Final test set: 15 articles the final reader had never been run on. Facts labelled by reading each article before any model output on it was seen. Labels drafted by Claude, not yet checked by a person. required=false marks facts that are true but too minor to count as missed.",
+ "articles": {
+  "ddc2c2fbe7555e8f": [
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Alibaba"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "ByteDance"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Tencent"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Crescent Island",
+     "Intel GPU D270",
+     "GPU D270",
+     "D270"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "TSMC"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Intel"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Lip-Bu Tan"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Intel"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Jensen Huang"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "John Pitzer"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Intel"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "United States",
+     "U.S.",
+     "US",
+     "U.S. government",
+     "US government",
+     "Washington",
+     "Biden administration",
+     "Commerce Department",
+     "Bureau of Industry and Security",
+     "BIS"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "China",
+     "Intel",
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Alibaba"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Crescent Island",
+     "RTX Pro 5500",
+     "Nvidia",
+     "Intel"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ByteDance"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Crescent Island",
+     "RTX Pro 5500",
+     "Nvidia",
+     "Intel"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Tencent"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Crescent Island",
+     "RTX Pro 5500",
+     "Nvidia",
+     "Intel"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Alibaba"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "ByteDance"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Tencent"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "RTX Pro 5500",
+     "B300",
+     "B300 SXM",
+     "H20",
+     "RTX Pro"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "TSMC",
+     "N3P",
+     "TSMC N3",
+     "N3",
+     "Xe3P",
+     "LPDDR5X"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Crescent Island",
+     "Intel GPU D270"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Xe3P",
+     "LPDDR5X",
+     "N3P"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Lunar Lake",
+     "Xe3P"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Intel",
+     "Crescent Island",
+     "Intel GPU D270"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Nvidia",
+     "B300",
+     "B300 SXM",
+     "RTX Pro 5500"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "China"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Nvidia",
+     "H20",
+     "RTX Pro",
+     "Crescent Island"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": false
+   }
+  ],
+  "8cab2e8f1d018d3e": [
+   {
+    "subject": [
+     "Tim Sweeney"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Epic Games"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Daniel Vogel"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Epic Games"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Epic Games"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Fortnite"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Epic Games"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Rocket League"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Epic Games"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Fall Guys"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Meta"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "LLaMA",
+     "Llama"
+    ],
+    "required": true
+   }
+  ],
+  "cc5b22c47320292f": [
+   {
+    "subject": [
+     "CXMT"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Huawei"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "United States",
+     "U.S.",
+     "US",
+     "U.S. government",
+     "US government",
+     "Washington",
+     "Biden administration",
+     "Commerce Department",
+     "Bureau of Industry and Security",
+     "BIS"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "China",
+     "Huawei",
+     "HBM",
+     "HBM3E"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Huawei"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "HBM3E",
+     "HBM",
+     "HBM2",
+     "HBM2E",
+     "LPDDR5"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "CXMT"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "HBM3E"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Huawei"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": false
+   }
+  ],
+  "f0d10c2831494cc6": [
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Toronto",
+     "Canada"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "George Osborne"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "OpenAI for Countries",
+     "OpenAI"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Sonia Sennik"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Creative Destruction Lab"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Loblaw",
+     "Robin"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "OpenAI",
+     "OpenAI models"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Loblaw"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Robin"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "KPMG Canada",
+     "KPMG"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "ChatGPT Enterprise",
+     "ChatGPT"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "KPMG Canada",
+     "KPMG"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Codex"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Creative Destruction Lab"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Village Media"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Vic Fedeli"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Ontario"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "London",
+     "Singapore"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Loblaw",
+     "KPMG Canada",
+     "Creative Destruction Lab",
+     "Village Media"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Loblaw",
+     "KPMG Canada"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "ChatGPT Enterprise",
+     "Codex"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Village Media"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Open Door"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI",
+     "Village Media"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Open Door"
+    ],
+    "required": false
+   }
+  ],
+  "4c4137f7e110523a": [
+   {
+    "subject": [
+     "Satya Nadella"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Microsoft"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Brad Smith"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Microsoft"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Microsoft"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "OpenAI"
+    ],
+    "required": true
+   }
+  ],
+  "e072b0211df7fdac": [
+   {
+    "subject": [
+     "Meta"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Llama"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Meta",
+     "Project Vellum"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Amazon Web Services",
+     "AWS",
+     "Anna's Archive"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Ed Newton-Rex"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Fairly Trained"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Amazon Web Services",
+     "AWS",
+     "Anna's Archive",
+     "Amazon"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Meta"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Meta"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "OpenAI"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Project Panama"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Meta"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Project Vellum"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Apple"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Project Borders"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Meta"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Anna's Archive"
+    ],
+    "required": false
+   }
+  ],
+  "ecac067c7f00d8d5": [
+   {
+    "subject": [
+     "University of California, Santa Cruz",
+     "UC Santa Cruz"
+    ],
+    "relation": [
+     "LAUNCHES",
+     "USES"
+    ],
+    "object": [
+     "MatMul-free LM",
+     "MatMul-free"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "University of California, Santa Cruz",
+     "UC Santa Cruz",
+     "MatMul-free LM"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Loihi 2",
+     "Intel Loihi 2"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Loihi 2",
+     "Intel Loihi 2"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Jason Eshraghian"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "University of California, Santa Cruz"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "University of California, Santa Cruz",
+     "MatMul-free LM"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "MLGRU",
+     "MatMul-free Linear Gated Recurrent Unit"
+    ],
+    "required": false
+   }
+  ],
+  "8d31334e48d6c24d": [
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Gemini"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Tech Justice Law",
+     "Kimora Dean",
+     "Dean"
+    ],
+    "relation": [
+     "SUES"
+    ],
+    "object": [
+     "Google"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Kimora Dean",
+     "John F. Kennedy High School"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Gemini",
+     "Chromebook"
+    ],
+    "required": false
+   }
+  ],
+  "d3cd5d84a6bbe43a": [
+   {
+    "subject": [
+     "Palo Alto Networks",
+     "Palo Alto"
+    ],
+    "relation": [
+     "ACQUIRES"
+    ],
+    "object": [
+     "Terra Security",
+     "Terra"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Nikesh Arora"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Palo Alto Networks",
+     "Palo Alto"
+    ],
+    "required": true
+   }
+  ],
+  "b292147650027032": [
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Adam Jacob"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Swamp Club"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Adam Jacob"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Chef"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Sonnet 5.5",
+     "Sonnet 5.5"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Opus 5.5",
+     "Claude Opus 5.5"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Code"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Claude",
+     "Claude Sonnet 5.5",
+     "Opus 5.5"
+    ],
+    "required": false
+   }
+  ],
+  "bc88c15abc79d81e": [
+   {
+    "subject": [
+     "Singapore"
+    ],
+    "relation": [
+     "REGULATES",
+     "SUES"
+    ],
+    "object": [
+     "Megaspeed"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Jensen Huang"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "United States",
+     "U.S.",
+     "US",
+     "U.S. government",
+     "US government",
+     "Washington",
+     "Biden administration",
+     "Commerce Department",
+     "Bureau of Industry and Security",
+     "BIS"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Megaspeed"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Alice Huang"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Megaspeed"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Megaspeed"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Malaysia",
+     "Indonesia",
+     "Thailand",
+     "Singapore"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Megaspeed"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Megaspeed"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Nvidia",
+     "Nvidia GPUs"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Megaspeed"
+    ],
+    "required": false
+   }
+  ],
+  "05c10110beef5b90": [
+   {
+    "subject": [
+     "United States",
+     "U.S.",
+     "US",
+     "U.S. government",
+     "US government",
+     "Washington",
+     "Biden administration",
+     "Commerce Department",
+     "Bureau of Industry and Security",
+     "BIS"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Microsoft"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Amazon"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Oracle"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "United States",
+     "U.S.",
+     "US",
+     "U.S. government",
+     "US government",
+     "Washington",
+     "Biden administration",
+     "Commerce Department",
+     "Bureau of Industry and Security",
+     "BIS"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": false
+   }
+  ],
+  "51a741208226a765": [
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Opus 5.6",
+     "Opus 5.6"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Sonnet 5.6",
+     "Sonnet 5.6"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude",
+     "Opus 5.5",
+     "Claude Opus 5.5",
+     "crypto-notes"
+    ],
+    "required": false
+   }
+  ],
+  "84fa61836dd1ca8c": [
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GPT-6.2 Cyber"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Daybreak",
+     "Daybreak Red",
+     "Daybreak Blue",
+     "Daybreak for Cryptography"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GPT-6.3 Astra",
+     "Astra"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Gemini Titanium",
+     "Gemini"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Mythos 5.2"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Jamie Dimon"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "JPMorgan",
+     "JPMorgan Chase"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Satya Nadella"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Microsoft"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Chrome"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "GPT-6.2 Cyber"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "GPT-6.3 Astra",
+     "Gemini Titanium",
+     "Claude Mythos 5.2"
+    ],
+    "required": false
+   }
+  ],
+  "34700f698502ae96": [
+   {
+    "subject": [
+     "FCC",
+     "Federal Communications Commission"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "SpaceX",
+     "Starmind"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Brendan Carr"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "FCC",
+     "Federal Communications Commission"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "SpaceX"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Starmind"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "SpaceX"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Starlink"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Amazon"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Leo"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "SpaceX"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Amazon"
+    ],
+    "required": true
+   }
+  ]
+ }
+}

@@ -1,0 +1,1649 @@
+{
+ "about": "Development set: 20 articles. It was the test set for the first version, which found 18 of 59 facts. The reader was then improved on it, so later scores on it are not test scores. Facts labelled by reading each article before any model output on it was seen. Labels drafted by Claude, not yet checked by a person. required=false marks facts that are true but too minor to count as missed.",
+ "articles": {
+  "e38ddb4ae88d827a": [
+   {
+    "subject": [
+     "Meghan Sullivan"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "DELTA Network",
+     "DELTA"
+    ],
+    "required": true
+   }
+  ],
+  "d71a80afae7fe9de": [
+   {
+    "subject": [
+     "Voyage AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "ilogs"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Voyage AI",
+     "ilogs"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Qwen3-0.6B-Base",
+     "Qwen3-0.6B",
+     "Qwen3"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Sam Altman"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "OpenAI"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "ilogs"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "paq8px"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Alibaba"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Qwen3-0.6B-Base",
+     "Qwen3-0.6B",
+     "Qwen3"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Alibaba"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Voyage AI"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Voyage AI",
+     "ilogs"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "H100",
+     "Nvidia H100"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ilogs"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "llama-zip",
+     "gzip",
+     "xz"
+    ],
+    "required": false
+   }
+  ],
+  "7478a6d5fcd7d3d0": [
+   {
+    "subject": [
+     "United States",
+     "US",
+     "U.S.",
+     "US government",
+     "U.S. government",
+     "American government",
+     "Congress",
+     "US Congress",
+     "U.S. Congress",
+     "U.S. House of Representatives",
+     "Senate",
+     "Donald Trump"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "China",
+     "People's Republic of China"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "United States",
+     "US",
+     "U.S.",
+     "US government",
+     "U.S. government",
+     "American government",
+     "Congress",
+     "US Congress",
+     "U.S. Congress",
+     "U.S. House of Representatives",
+     "Senate",
+     "Donald Trump"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Nvidia",
+     "ASML",
+     "Tokyo Electron",
+     "Blackwell"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "AI Overwatch Act",
+     "Chip Security Act",
+     "MATCH Act",
+     "NDAA",
+     "National Defense Authorization Act"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "China",
+     "Nvidia",
+     "ASML",
+     "Blackwell"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "China",
+     "China's Ministry of Commerce",
+     "Ministry of Commerce"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "United States",
+     "US",
+     "U.S.",
+     "US government",
+     "U.S. government",
+     "American government",
+     "Congress",
+     "US Congress",
+     "U.S. Congress",
+     "U.S. House of Representatives",
+     "Senate",
+     "Donald Trump"
+    ],
+    "required": false
+   }
+  ],
+  "90732c7d18e0c6a6": [
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude conjectures",
+     "Claude Conjectures"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "USES",
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude"
+    ],
+    "required": false
+   }
+  ],
+  "0bea91639f90bd10": [
+   {
+    "subject": [
+     "Kodak"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Genus"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Astra-6.3",
+     "GPT-6.3 Astra",
+     "Astra"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Kodak"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "microfilm"
+    ],
+    "required": false
+   }
+  ],
+  "70b6a6367853d148": [
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES",
+     "USES"
+    ],
+    "object": [
+     "EIM-1"
+    ],
+    "required": true
+   }
+  ],
+  "fad4e52b1df11471": [
+   {
+    "subject": [
+     "Mateo Jaramillo",
+     "Jaramillo"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Form Energy",
+     "Form"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Yet-Ming Chiang"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Form Energy",
+     "Form"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Form Energy",
+     "Form"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "FutureEnergy Ireland"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Form Energy",
+     "Form"
+    ],
+    "relation": [
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Google"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Xcel Energy"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Xcel Energy"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Google"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Pine Island",
+     "Minnesota",
+     "Pine Island, Minnesota"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Form Energy",
+     "Form"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "iron-air",
+     "iron-air battery",
+     "iron-air battery technology"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Form Energy",
+     "Form",
+     "FutureEnergy Ireland"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Ireland",
+     "northwest Ireland",
+     "Minnesota"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Tesla"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Lithium-Ion"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Form Energy",
+     "Form"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Xcel Energy",
+     "Ireland"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mateo Jaramillo",
+     "Jaramillo"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Tesla"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "EirGrid"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Dublin",
+     "Ireland"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Ireland",
+     "Irish government"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Ireland"
+    ],
+    "required": false
+   }
+  ],
+  "9fcb79a8c6fdc5d4": [
+   {
+    "subject": [
+     "Jensen Huang"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "LAUNCHES",
+     "USES"
+    ],
+    "object": [
+     "Vera Rubin",
+     "Vera Rubin 200"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Megaspeed"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "United States",
+     "US",
+     "U.S.",
+     "US government",
+     "U.S. government",
+     "American government",
+     "Congress",
+     "US Congress",
+     "U.S. Congress",
+     "U.S. House of Representatives",
+     "Senate",
+     "Donald Trump"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "China",
+     "Nvidia"
+    ],
+    "required": false
+   }
+  ],
+  "64ecd315639274b2": [],
+  "ce15826a195b160f": [
+   {
+    "subject": [
+     "AMD",
+     "Ryzen AI Max PRO 400",
+     "Ryzen AI Max+ PRO 495",
+     "Ryzen AI Halo"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "V4.1 Flash",
+     "DeepSeek V4.1 Flash"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "DeepSeek"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "V4.1 Flash",
+     "DeepSeek V4.1 Flash"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "AMD"
+    ],
+    "relation": [
+     "PARTNERS_WITH",
+     "USES"
+    ],
+    "object": [
+     "Unsloth"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "AMD"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Ryzen AI Max PRO 400",
+     "Ryzen AI Max+ PRO 495",
+     "Ryzen AI Halo",
+     "Ryzen AI Max"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Alibaba"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Qwen4-35B-A3B"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "AMD"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Lemonade"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Ryzen AI Max+ PRO 495",
+     "Ryzen AI Max PRO 400",
+     "AMD"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Core Ultra X9 388H",
+     "DGX Spark",
+     "Nvidia DGX Spark",
+     "Intel",
+     "Nvidia"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Framework"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Ryzen AI Max+ PRO 495",
+     "V4.1 Flash",
+     "Ryzen AI Max PRO 400"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "DGX Spark"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Intel"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Core Ultra X9 388H"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Ryzen AI Halo"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Ryzen AI Max+ PRO 495"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Unsloth"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "AMD"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "AMD"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "hrx-loom",
+     "LM Studio"
+    ],
+    "required": false
+   }
+  ],
+  "5bd559d3620895a8": [
+   {
+    "subject": [
+     "Abundance Wealth Counselors"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "ChatGPT"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Abundance Wealth Counselors"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Codex"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Ryan Ohlson"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Abundance Wealth Counselors"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Abundance Wealth Counselors"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Cayde",
+     "dots",
+     "dot",
+     "Mailchimp",
+     "Box",
+     "Microsoft Planner",
+     "Microsoft To Do",
+     "Outlook",
+     "DocuSign",
+     "Python",
+     "Excel"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Abundance Wealth Counselors"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "ChatGPT",
+     "Codex",
+     "dots",
+     "Cayde"
+    ],
+    "required": false
+   }
+  ],
+  "a48858e92b39440e": [
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Fable 5"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Meta"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Muse Glimmer 1.5",
+     "Glimmer 1.5"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GPT-5.2 Pro"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GPT-6.3 Astra"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Alibaba"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Qwen4 35B-A3B",
+     "Qwen4"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Fable 5.2",
+     "Claude 3 Opus"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Epoch AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Epoch Capabilities Index",
+     "ECI"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "LiteRT"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Qwen4",
+     "Qwen4 35B-A3B"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GPT-4o"
+    ],
+    "required": false
+   }
+  ],
+  "3f473db9be9bde8c": [
+   {
+    "subject": [
+     "Immortal Protocols"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Violet Phone"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Immortal Protocols"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "VioletOS"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Violet Phone"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Snapdragon 680",
+     "Qualcomm Snapdragon 680"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "VioletOS",
+     "Violet Phone",
+     "Immortal Protocols"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "seL4",
+     "seL4 microkernel"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Violet Phone"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "VioletOS",
+     "T-Mobile",
+     "Moto G Play",
+     "Motorola Moto G Play"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Motorola",
+     "Qualcomm"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "Immortal Protocols"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Violet Phone"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "iOS",
+     "Android",
+     "Linux"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "VioletOS"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "iOS",
+     "Android",
+     "Linux"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Immortal Protocols"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Snapdragon 680",
+     "Moto G Play",
+     "Motorola Moto G Play",
+     "Qualcomm Snapdragon 680"
+    ],
+    "required": false
+   }
+  ],
+  "5c4337b9d6c7c91e": [],
+  "b364f0c034ed7c26": [
+   {
+    "subject": [
+     "Mustafa Suleyman"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Microsoft AI",
+     "Microsoft"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude"
+    ],
+    "required": false
+   }
+  ],
+  "185c778863b9ccd0": [
+   {
+    "subject": [
+     "Jensen Huang"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "United States",
+     "US",
+     "U.S.",
+     "US government",
+     "U.S. government",
+     "American government",
+     "Congress",
+     "US Congress",
+     "U.S. Congress",
+     "U.S. House of Representatives",
+     "Senate",
+     "Donald Trump"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "China"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "United States",
+     "US",
+     "U.S.",
+     "US government",
+     "U.S. government",
+     "American government",
+     "Congress",
+     "US Congress",
+     "U.S. Congress",
+     "U.S. House of Representatives",
+     "Senate",
+     "Donald Trump"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Nvidia"
+    ],
+    "relation": [
+     "LAUNCHES",
+     "USES"
+    ],
+    "object": [
+     "Vera Rubin 200",
+     "Vera Rubin"
+    ],
+    "required": false
+   }
+  ],
+  "a194df5da7796941": [
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GPT-6 Cyber"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Codex Security"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "GPT-6 Cyber",
+     "dynamic weird machine programming",
+     "Codex Security"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Codex Security"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "GPT-6 Cyber",
+     "dynamic weird machine programming"
+    ],
+    "required": false
+   }
+  ],
+  "485b3725f878d0a2": [
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GPT-6.3 Astra"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "ChatGPT for Financial Services"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "ChatGPT for Financial Services"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "GPT-6.3 Astra"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "ChatGPT for Financial Services",
+     "OpenAI",
+     "ChatGPT"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "LSEG",
+     "LSEG I/B/E/S"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "ChatGPT for Financial Services",
+     "OpenAI",
+     "ChatGPT"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Grata Intelligence",
+     "Grata"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "LSEG"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "OpenAI"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Grata Intelligence"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "OpenAI"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH",
+     "SUPPLIES"
+    ],
+    "object": [
+     "BBVA"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH",
+     "SUPPLIES"
+    ],
+    "object": [
+     "Evercore"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH",
+     "SUPPLIES"
+    ],
+    "object": [
+     "Millennium"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH",
+     "SUPPLIES"
+    ],
+    "object": [
+     "Cantor Fitzgerald"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH",
+     "SUPPLIES"
+    ],
+    "object": [
+     "a16z"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "GPT-6.3 Astra"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Claude Fable 5.2"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "ChatGPT for Financial Services",
+     "OpenAI",
+     "ChatGPT"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Daloopa",
+     "PitchBook",
+     "PitchBook Data Essential Feed",
+     "LSEG News",
+     "Quartr",
+     "Crunchbase",
+     "Nasdaq",
+     "FMP",
+     "Fiscal.ai"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Company Screeners",
+     "Earnings Calls & Live Events",
+     "Email with ChatGPT"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Daloopa",
+     "PitchBook",
+     "Quartr",
+     "Crunchbase",
+     "Nasdaq",
+     "FMP",
+     "Fiscal.ai"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "OpenAI"
+    ],
+    "required": false
+   }
+  ],
+  "7686e777aa8296aa": [
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "OpenAI Voyager",
+     "Voyager"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GPT-Ada"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Native Foreign"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Amersia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Native Foreign"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "CRITTERZ"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Native Foreign"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Amersia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Epic Games"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Unreal Engine",
+     "Unreal Engine 5.9"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Unreal Engine",
+     "Unreal Engine 5.9"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Codex",
+     "GPT-Ada",
+     "CRITTERZ"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Character Studio",
+     "CRITTERZ",
+     "Codex"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Epic Games"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Epic Games"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "OpenAI"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Amersia"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "CRITTERZ"
+    ],
+    "required": false
+   }
+  ],
+  "a43559492a98676d": [
+   {
+    "subject": [
+     "Adam Kovacevich"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Chamber of Progress"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Amazon"
+    ],
+    "relation": [
+     "INVESTS_IN"
+    ],
+    "object": [
+     "power plant"
+    ],
+    "required": false
+   }
+  ]
+ }
+}

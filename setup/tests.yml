@@ -1,0 +1,27 @@
+name: Tests
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "docs/graph.json"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      neo4j:
+        image: neo4j:5.26-community
+        env:
+          NEO4J_AUTH: none
+        ports: ["7687:7687"]
+        options: --health-cmd "wget -q --spider http://localhost:7474 || exit 1" --health-interval 5s --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[dev]"
+      - run: pytest -v
+        env:
+          NEO4J_TEST_URI: bolt://localhost:7687

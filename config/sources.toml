@@ -1,0 +1,28 @@
+# What the daily run reads. Feeds cover known sources; search finds articles on any site.
+max_articles = 15  # about 10,000 tokens and 6 requests each; Groq's free plan allows about 200,000 tokens a day
+ask_pairs = false  # also ask about every pair of names left without a fact: about 2.5 times the cost, benefit not measured yet
+max_age_days = 3
+
+[feeds]
+"TechCrunch" = "https://techcrunch.com/category/artificial-intelligence/feed/"
+"Tom's Hardware" = "https://www.tomshardware.com/feeds/tag/artificial-intelligence"
+"Tom's Hardware Chips" = "https://www.tomshardware.com/feeds/tag/semiconductors"
+"The Verge" = "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"
+"Ars Technica" = "https://arstechnica.com/ai/feed/"
+"The Register" = "https://www.theregister.com/software/ai_ml/headlines.atom"
+"Data Center Dynamics" = "https://www.datacenterdynamics.com/en/rss/"
+"NVIDIA Newsroom" = "https://nvidianews.nvidia.com/rss.xml"
+"OpenAI" = "https://openai.com/news/rss.xml"
+"Google AI" = "https://blog.google/technology/ai/rss/"
+
+[search]
+hacker_news = ["OpenAI", "Anthropic", "Nvidia", "AMD", "Intel", "TSMC", "Google AI", "Gemini", "DeepSeek", "Mistral",
+  "AI model", "AI chip", "semiconductor", "GPU", "data center"]
+gdelt = ['(OpenAI OR Anthropic OR Nvidia OR TSMC) (launches OR unveils OR announces OR acquires) sourcelang:english']
+
+[filter]
+# An article is read when its title or summary contains one of these.
+keywords = ["ai", "chip", "chips", "chipmaker", "gpu", "gpus", "semiconductor", "semiconductors", "foundry", "hbm",
+  "data center", "data centers", "datacenter", "nvidia", "amd", "intel", "tsmc", "asml", "arm", "qualcomm",
+  "broadcom", "samsung", "sk hynix", "micron", "openai", "anthropic", "deepmind", "mistral", "llm", "claude",
+  "gemini", "chatgpt", "copilot", "robotics"]
