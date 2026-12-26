@@ -382,3 +382,22 @@ def test_a_company_with_and_without_ai_in_its_name_is_one_node(tmp_path):
     store = Store(tmp_path)
     assert len({store.resolve(entity(n), article()) for n in ("Mistral AI", "Mistral", "Mistral.ai")}) == 1
     assert store.resolve(entity("Loyal AI"), article()) != store.resolve(entity("Scale AI"), article())
+
+
+def test_invalid_json_is_asked_again_in_another_way(monkeypatch):
+    import io
+    from urllib.error import HTTPError
+    from newsgraph import llm
+    from newsgraph.schema import Extraction
+    sent, answers = [], [429, 400, 400, '{"facts": []}']
+
+    def reply(request, timeout):
+        sent.append(json.loads(request.data))
+        answer = answers[len(sent) - 1]
+        if isinstance(answer, int):
+            raise HTTPError("", answer, "", {}, None)
+        return io.BytesIO(json.dumps({"choices": [{"message": {"content": answer}}]}).encode())
+    monkeypatch.setattr(llm, "urlopen", reply)
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    assert llm.Client(key="x").ask("s", "u", Extraction).facts == []
+    assert [b["seed"] for b in sent] == [7, 7, 8, 9]

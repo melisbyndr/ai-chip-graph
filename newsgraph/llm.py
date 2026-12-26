@@ -36,6 +36,7 @@ class Client:
         headers = {"Content-Type": "application/json", "User-Agent": "newsgraph/0.1"}
         if self.key:
             headers["Authorization"] = f"Bearer {self.key}"
+        invalid = 0
         for attempt in range(self.retries):
             try:
                 with urlopen(Request(self.url, json.dumps(body).encode(), headers), timeout=600) as response:
@@ -43,8 +44,11 @@ class Client:
             except HTTPError as error:
                 if error.code not in (400, 429, 500, 502, 503) or attempt == self.retries - 1:
                     raise ValueError(f"http_{error.code}") from error
-                if error.code == 400 and attempt >= 1:  # The provider could not produce valid JSON twice.
-                    raise ValueError("invalid_json") from error
+                if error.code == 400:  # Groq refuses its own output when it is not valid JSON.
+                    invalid += 1
+                    if invalid > 3:
+                        raise ValueError("invalid_json") from error
+                    body.update(seed=7 + invalid, temperature=0.4)  # The same request would fail the same way.
                 time.sleep(min(90, float(error.headers.get("retry-after") or 2 ** attempt)))
                 continue
             self.calls += 1
