@@ -6,19 +6,26 @@ Each fact links two named things and keeps its source:
 
 `Founders Fund` → `INVESTS_IN` → `Cognition` → `LAUNCHES` → `Devin`
 
+**[Open the graph](https://melisbyndr.github.io/ai-chip-graph/)**: 225 names and 256 facts, read from 39 articles.
+
 ## Results so far
 
-On 15 articles from December 2026 that the reader had never been run on:
+Two tests, each on 15 articles from December 2026 that the reader had never been run on:
 
-| | Found |
-| --- | --- |
-| Expected facts it found | 43 of 69 (62%) |
-| Facts it added that are right | 86 of 101 (85%) |
+| | First test | Second test |
+| --- | --- | --- |
+| Expected facts it found | 43 of 69 (62%) | 30 of 52 (58%) |
+| Facts it added that are right | 86 of 101 (85%) | 80 of 98 (82%) |
 
-- The labels were drafted by Claude from the article text before any output was seen. No person has checked them yet.
-- The right-or-wrong check was also done by Claude. It counts described groups such as "Chinese AI firms" as valid, a rule set after the test was scored. Without it, 77 of 101 are right.
-- Events, `PRODUCT_OF`, groups and the sector step came after this test. They have not been measured yet.
+So about one fact in five or six in the graph is wrong. Wrong facts are not removed by hand.
+
+- The second test ran on the version published here, with labels [published before the run](eval/gold_dec26.json). Four small fixes came after it and are not measured.
+- Claude drafted the labels from the article text and also judged the facts that had no label. No person has checked either yet.
+- In the first test, described groups such as "Chinese AI firms" were counted as valid after scoring. Without them, 77 of 101 are right.
+- In the second test one article failed completely, and its 3 facts count as missed. Two articles had been edited slightly on their sites after labelling.
+- Events and sectors are not scored.
 - The model is gpt-oss-20b. On five articles it beat Gemma 4 E4B and Qwen 3.5 9B.
+- The graph was read in a free Colab session. The daily run on GitHub has not completed with a model yet.
 
 [eval/NOTES.md](eval/NOTES.md) shows a case it still gets wrong.
 

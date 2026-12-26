@@ -1,1 +1,195 @@
-{}
+{
+ "company|AMD": {
+  "description": "American multinational semiconductor company",
+  "qid": "Q128896"
+ },
+ "company|ASUS": {
+  "description": "Taiwanese computers and electronics company",
+  "qid": "Q152864"
+ },
+ "company|Alibaba": {
+  "description": "Chinese multinational technology company",
+  "qid": "Q1359568"
+ },
+ "company|Ampixa Labs": null,
+ "company|Anthropic": {
+  "description": "American artificial intelligence corporation",
+  "qid": "Q116758847"
+ },
+ "company|Axelspace Corporation": {
+  "description": "Japanese space technologies company",
+  "qid": "Q24876408"
+ },
+ "company|BBVA": null,
+ "company|Cantor Fitzgerald": null,
+ "company|CoreWeave": {
+  "description": "American cloud computing company",
+  "qid": "Q121875386"
+ },
+ "company|DeepRSI": null,
+ "company|DeepSeek": {
+  "description": "Chinese artificial intelligence company",
+  "qid": "Q131577453"
+ },
+ "company|Epic Games": {
+  "description": "American video game and software developer",
+  "qid": "Q739711"
+ },
+ "company|Epoch": null,
+ "company|Evercore": null,
+ "company|Fermion Research": null,
+ "company|GPT-6.3": null,
+ "company|Gemini": null,
+ "company|Giga Computing": null,
+ "company|Google": {
+  "description": "American multinational technology company, a subsidiary of Alphabet Inc.",
+  "qid": "Q95"
+ },
+ "company|Google DeepMind": {
+  "description": "artificial intelligence company owned by Google",
+  "qid": "Q15733006"
+ },
+ "company|Grata Intelligence": null,
+ "company|HPE": {
+  "description": "American information technology company",
+  "qid": "Q19923099"
+ },
+ "company|Intel": {
+  "description": "American multinational technology company",
+  "qid": "Q248"
+ },
+ "company|Kimi": null,
+ "company|Kioxia Corporation": {
+  "description": "Japanese computer memory manufacturer",
+  "qid": "Q28840043"
+ },
+ "company|LSEG": {
+  "description": "British multinational stock exchange and financial information company located in City of London, United Kingdom",
+  "qid": "Q5573225"
+ },
+ "company|Loyal AI": null,
+ "company|Megaspeed": null,
+ "company|Meta": null,
+ "company|Micron": null,
+ "company|Millennium": null,
+ "company|Mistral": null,
+ "company|Mistral AI": {
+  "description": "French AI company",
+  "qid": "Q119718658"
+ },
+ "company|Mistral.ai": null,
+ "company|Nvidia": {
+  "description": "American multinational technology company",
+  "qid": "Q182477"
+ },
+ "company|OpenAI": {
+  "description": "artificial intelligence company, owner and operator of ChatGPT, ChatGPT Enterprise and OpenAI’s API tools",
+  "qid": "Q124605186"
+ },
+ "company|OpenRouter": null,
+ "company|Pretty Soon": null,
+ "company|Rabbit": null,
+ "company|Raspberry Pi": {
+  "description": "Subsidiary of Raspberry Pi Foundation responsible for trading activities",
+  "qid": "Q65518082"
+ },
+ "company|Raspberry Pi 5": null,
+ "company|SK hynix": null,
+ "company|Samsung": {
+  "description": "South Korean multinational conglomerate",
+  "qid": "Q20716"
+ },
+ "company|Silk Compute": null,
+ "company|Space BD Inc.": null,
+ "company|SpaceX": {
+  "description": "American spaceflight and AI company",
+  "qid": "Q193701"
+ },
+ "company|Thelio": null,
+ "company|Thelio Astra": null,
+ "company|Thinking Machines": {
+  "description": "defunct supercomputer company",
+  "qid": "Q1060611"
+ },
+ "company|Thinking Machines Lab": {
+  "description": "American artificial intelligence company",
+  "qid": "Q132532850"
+ },
+ "company|a16z": {
+  "description": "private American venture capital firm founded in 2009",
+  "qid": "Q4034010"
+ },
+ "organization|ASML": null,
+ "organization|CERN": {
+  "description": "international organization which operates the world's largest particle physics laboratory",
+  "qid": "Q42944"
+ },
+ "organization|CNRS": {
+  "description": "French research organisation",
+  "qid": "Q280413"
+ },
+ "organization|Catalina Sky Survey": null,
+ "organization|Daloopa": null,
+ "organization|Employment Tribunals": null,
+ "organization|Entrepreneur magazine": null,
+ "organization|FCC": {
+  "description": "independent U.S. government agency",
+  "qid": "Q128831"
+ },
+ "organization|Fairwind Beacon": null,
+ "organization|Hugging Face": null,
+ "organization|INRIA": null,
+ "organization|JAXA": {
+  "description": "Japan's national air and space agency",
+  "qid": "Q179103"
+ },
+ "organization|Japan Aerospace Exploration Agency": {
+  "description": "Japan's national air and space agency",
+  "qid": "Q179103"
+ },
+ "organization|LSEG News": null,
+ "organization|METR": null,
+ "organization|Office of Science and Technology Policy": {
+  "description": "department of the United States government, part of the Executive Office of the President",
+  "qid": "Q3349673"
+ },
+ "organization|PitchBook Data Essential Feed": null,
+ "organization|Qwen team": null,
+ "organization|University of Arizona": {
+  "description": "public university in Tucson, Arizona, United States",
+  "qid": "Q503419"
+ },
+ "place|California": {
+  "description": "state of the United States of America",
+  "qid": "Q99"
+ },
+ "place|China": {
+  "description": "cultural region, ancient civilization, and nation in East Asia; mostly refers to the People's Republic of China in political situation and rarely refers to the Republic of China",
+  "qid": "Q29520"
+ },
+ "place|Indonesia": {
+  "description": "island country in Southeast Asia and Oceania",
+  "qid": "Q252"
+ },
+ "place|International Space Station": null,
+ "place|Malaysia": {
+  "description": "country in Southeast Asia",
+  "qid": "Q833"
+ },
+ "place|Singapore": {
+  "description": "sovereign island country and city-state in maritime Southeast Asia",
+  "qid": "Q334"
+ },
+ "place|Southeast Asia": {
+  "description": "south-eastern region of Asia",
+  "qid": "Q11708"
+ },
+ "place|Tokyo": {
+  "description": "capital and largest city of Japan",
+  "qid": "Q1490"
+ },
+ "place|United States": {
+  "description": "country located primarily in North America",
+  "qid": "Q30"
+ }
+}

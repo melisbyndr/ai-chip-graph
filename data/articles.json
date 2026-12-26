@@ -1,1 +1,236 @@
-{}
+{
+ "039e875e65cd9b2e": {
+  "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+  "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+  "publisher": "developers.googleblog.com",
+  "published": "2026-12-25"
+ },
+ "04d04c138f438703": {
+  "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+  "title": "Anthropic's \"shadow company\" of AI agents",
+  "publisher": "the-decoder.com",
+  "published": "2026-12-23"
+ },
+ "0c4425aaaadfb460": {
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
+  "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
+  "publisher": "Tom's Hardware Chips",
+  "published": "2026-12-26"
+ },
+ "120c0919947a7735": {
+  "url": "https://silkcompute.com",
+  "title": "Uncensored AI Abliterated Kimi K3.1 Pro, DeepSeek v4.1 Flash, and GLM-5.3",
+  "publisher": "silkcompute.com",
+  "published": "2026-12-22"
+ },
+ "125c1291bcb99fb7": {
+  "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents",
+  "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+  "publisher": "TechCrunch",
+  "published": "2026-12-24"
+ },
+ "1b78428c69923011": {
+  "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+  "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+  "publisher": "npr.org",
+  "published": "2026-12-26"
+ },
+ "2a519ed88fc78ce2": {
+  "url": "https://mistral.ai/news/mistral-discovery",
+  "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+  "publisher": "mistral.ai",
+  "published": "2026-12-22"
+ },
+ "2b7fbe630093fd6a": {
+  "url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit",
+  "title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-12-24"
+ },
+ "3a72219d3dbc15ac": {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+  "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+  "publisher": "The Verge",
+  "published": "2026-12-24"
+ },
+ "3c448bae191dbbb2": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
+  "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-26"
+ },
+ "3ee7f1651226c2d7": {
+  "url": "https://mistral.ai/pricing",
+  "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+  "publisher": "mistral.ai",
+  "published": "2026-12-22"
+ },
+ "40896bf8b6c3a98b": {
+  "url": "https://www.storagereview.com/news/amd-epyc-9006-sp8-production-50-percent-performance-per-server-dollar",
+  "title": "AMD EPYC 9006 SP8 Enters Production with a 50% Performance-per-Dollar Claim",
+  "publisher": "storagereview.com",
+  "published": "2026-12-23"
+ },
+ "45cdc552181d9f31": {
+  "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+  "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+  "publisher": "epoch.ai",
+  "published": "2026-12-26"
+ },
+ "4637619f00312d79": {
+  "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+  "title": "A 6.16 GB 27B ternary model for local AI and personal assistants",
+  "publisher": "huggingface.co",
+  "published": "2026-12-25"
+ },
+ "485b3725f878d0a2": {
+  "url": "https://openai.com/index/chatgpt-financial-services-updates",
+  "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+  "publisher": "OpenAI",
+  "published": "2026-12-22"
+ },
+ "4fab33da78714cc2": {
+  "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+  "title": "A Sonnet for Another Machine",
+  "publisher": "OpenAI",
+  "published": "2026-12-23"
+ },
+ "576ea6697707df7b": {
+  "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+  "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+  "publisher": "Ars Technica",
+  "published": "2026-12-23"
+ },
+ "5c4337b9d6c7c91e": {
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
+  "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
+  "publisher": "Tom's Hardware Chips",
+  "published": "2026-12-24"
+ },
+ "64ecd315639274b2": {
+  "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
+  "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
+  "publisher": "Tom's Hardware Chips",
+  "published": "2026-12-24"
+ },
+ "665b56285c189c49": {
+  "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+  "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+  "publisher": "futurism.com",
+  "published": "2026-12-26"
+ },
+ "73c102af9ecdce16": {
+  "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+  "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+  "publisher": "artificialanalysis.ai",
+  "published": "2026-12-26"
+ },
+ "768fca9ff48d45f5": {
+  "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
+  "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+  "publisher": "mutable.cc",
+  "published": "2026-12-22"
+ },
+ "7c825765ca7384c2": {
+  "url": "https://openai.com/index/animating-worlds",
+  "title": "Animating worlds",
+  "publisher": "OpenAI",
+  "published": "2026-12-23"
+ },
+ "82d3a79dd2bc06d7": {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+  "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+  "publisher": "The Verge",
+  "published": "2026-12-24"
+ },
+ "880ae4e5da57b40a": {
+  "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
+  "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+  "publisher": "jeffgeerling.com",
+  "published": "2026-12-24"
+ },
+ "8c559124acce8f6a": {
+  "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war",
+  "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+  "publisher": "Ars Technica",
+  "published": "2026-12-23"
+ },
+ "9c2a573a316959e0": {
+  "url": "https://gpumart.com/listings",
+  "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
+  "publisher": "gpumart.com",
+  "published": "2026-12-23"
+ },
+ "a0b0538801174e92": {
+  "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+  "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+  "publisher": "theguardian.com",
+  "published": "2026-12-23"
+ },
+ "a3701bbd8a39787f": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
+  "title": "Streamer clones unreleased indie game with Claude in 20 minutes, spurring backlash",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-25"
+ },
+ "ac92d9bcd184c0b2": {
+  "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+  "title": "Update: Google took down the blog post on AI search and traffic declines",
+  "publisher": "techcrunch.com",
+  "published": "2026-12-23"
+ },
+ "b41328d61c54e820": {
+  "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+  "title": "2026 was the year AI pace-quitting became a thing",
+  "publisher": "TechCrunch",
+  "published": "2026-12-25"
+ },
+ "bc88c15abc79d81e": {
+  "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report",
+  "title": "Megaspeed to face criminal charges in Singapore - report",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-12-24"
+ },
+ "c05100c725de54f9": {
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+  "title": "Google got Gemini back to the frontier",
+  "publisher": "blog.google",
+  "published": "2026-12-22"
+ },
+ "c342217317bff1db": {
+  "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+  "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+  "publisher": "TechCrunch",
+  "published": "2026-12-26"
+ },
+ "c8732e0ebcf46591": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download",
+  "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-25"
+ },
+ "e6aa5cacfc1151f5": {
+  "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment",
+  "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
+  "publisher": "metr.org",
+  "published": "2026-12-23"
+ },
+ "e7ad1fd9e4fe6988": {
+  "url": "https://coldwar2.org/report-nvidia-chips-found-in",
+  "title": "Nvidia chips found in Iranian drones used against U.S. forces",
+  "publisher": "coldwar2.org",
+  "published": "2026-12-24"
+ },
+ "fee685afe811fd49": {
+  "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action",
+  "title": "US AI regulations, from principles to (a lack of) actions",
+  "publisher": "Ars Technica",
+  "published": "2026-12-23"
+ },
+ "ffe6db58d84e6bd3": {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+  "title": "Jensen Huang and the dark side of the founder myth",
+  "publisher": "The Verge",
+  "published": "2026-12-25"
+ }
+}

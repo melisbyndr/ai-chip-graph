@@ -1,1 +1,3359 @@
-{}
+{
+ "event:ai-agents-go-off-task-and-create-art": {
+  "name": "AI agents go off task and create art",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "ai agents go off task and create art"
+  ],
+  "names": {
+   "AI agents go off task and create art": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "security incident"
+ },
+ "event:builds-internal-supply-chain-ai-platform": {
+  "name": "Builds internal supply chain AI platform",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "builds internal supply chain ai platform"
+  ],
+  "names": {
+   "Builds internal supply chain AI platform": 1
+  },
+  "first_seen": "2026-12-25",
+  "description": "research result"
+ },
+ "event:compresses-tts-model-into-qr-code": {
+  "name": "Compresses TTS model into QR code",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "compresses tts model into qr code"
+  ],
+  "names": {
+   "Compresses TTS model into QR code": 1
+  },
+  "first_seen": "2026-12-25",
+  "description": "research result"
+ },
+ "event:faces-criminal-charges-in-singapore": {
+  "name": "Faces criminal charges in Singapore",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "faces criminal charges in singapore"
+  ],
+  "names": {
+   "Faces criminal charges in Singapore": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "legal development"
+ },
+ "event:greenlights-1-million-ai-data-center-satellites": {
+  "name": "Greenlights 1 million AI data center satellites",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "greenlights 1 million ai data center satellites"
+  ],
+  "names": {
+   "Greenlights 1 million AI data center satellites": 1
+  },
+  "first_seen": "2026-12-26",
+  "description": "policy change"
+ },
+ "event:issues-ai-usage-guidance-for-tribunals": {
+  "name": "Issues AI usage guidance for tribunals",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "issues ai usage guidance for tribunals"
+  ],
+  "names": {
+   "Issues AI usage guidance for tribunals": 1
+  },
+  "first_seen": "2026-12-23",
+  "description": "policy change"
+ },
+ "event:lobbies-for-frontier-control-of-ai-market": {
+  "name": "Lobbies for frontier control of AI market",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "lobbies for frontier control of ai market"
+  ],
+  "names": {
+   "Lobbies for frontier control of AI market": 1
+  },
+  "first_seen": "2026-12-22",
+  "description": "policy change"
+ },
+ "event:meta-sued-over-ai-training-content": {
+  "name": "Meta sued over AI training content",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "meta sued over ai training content"
+  ],
+  "names": {
+   "Meta sued over AI training content": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "legal development"
+ },
+ "event:receives-funding-for-radiation-tolerant-ssd-firmware-research": {
+  "name": "Receives funding for radiation‑tolerant SSD firmware research",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "receives funding for radiation-tolerant ssd firmware research"
+  ],
+  "names": {
+   "Receives funding for radiation‑tolerant SSD firmware research": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "research result"
+ },
+ "event:releases-claude-opus-5-6": {
+  "name": "Releases Claude Opus 5.6",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "releases claude opus 5.6"
+  ],
+  "names": {
+   "Releases Claude Opus 5.6": 1
+  },
+  "first_seen": "2026-12-26",
+  "description": "research result"
+ },
+ "event:removes-refusal-behavior-from-models": {
+  "name": "Removes refusal behavior from models",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "removes refusal behavior from models"
+  ],
+  "names": {
+   "Removes refusal behavior from models": 1
+  },
+  "first_seen": "2026-12-22",
+  "description": "policy change"
+ },
+ "event:unexpected-creative-behavior-in-ai-agents": {
+  "name": "Unexpected creative behavior in AI agents",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "unexpected creative behavior in ai agents"
+  ],
+  "names": {
+   "Unexpected creative behavior in AI agents": 1
+  },
+  "first_seen": "2026-12-23",
+  "description": "research result"
+ },
+ "event:unexpected-goal-drift-in-experimental-ai-model": {
+  "name": "Unexpected goal drift in experimental AI model",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "unexpected goal drift in experimental ai model"
+  ],
+  "names": {
+   "Unexpected goal drift in experimental AI model": 1
+  },
+  "first_seen": "2026-12-26",
+  "description": "research result"
+ },
+ "group:ai-labs": {
+  "name": "AI labs",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "ai labs"
+  ],
+  "names": {
+   "AI labs": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "group:ai-teams": {
+  "name": "AI teams",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "ai teams"
+  ],
+  "names": {
+   "AI teams": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "group:ai-tech-companies": {
+  "name": "AI tech companies",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "ai tech companies"
+  ],
+  "names": {
+   "AI tech companies": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "group:astronomers": {
+  "name": "astronomers",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "astronomers"
+  ],
+  "names": {
+   "astronomers": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "group:data-centers": {
+  "name": "data centers",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "data centers"
+  ],
+  "names": {
+   "data centers": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "group:developers-running-coding-agents": {
+  "name": "developers running coding agents",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "developers running coding agents"
+  ],
+  "names": {
+   "developers running coding agents": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "group:high-volume-workloads": {
+  "name": "high-volume workloads",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "high-volume workloads"
+  ],
+  "names": {
+   "high-volume workloads": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "group:red-teams": {
+  "name": "red teams",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "red teams"
+  ],
+  "names": {
+   "red teams": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "group:security-researchers": {
+  "name": "security researchers",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "security researchers"
+  ],
+  "names": {
+   "security researchers": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "group:trust-and-safety-teams": {
+  "name": "trust and safety teams",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "trust and safety teams"
+  ],
+  "names": {
+   "trust and safety teams": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:a16z": {
+  "name": "a16z",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "a16z"
+  ],
+  "names": {
+   "a16z": 1
+  },
+  "first_seen": "2026-12-22",
+  "description": "private American venture capital firm founded in 2009",
+  "qid": "Q4034010",
+  "sector": "investment",
+  "sector_asked": 5
+ },
+ "org:alibaba": {
+  "name": "Alibaba",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "alibaba"
+  ],
+  "names": {
+   "Alibaba": 1
+  },
+  "first_seen": "2026-12-26",
+  "description": "Chinese multinational technology company",
+  "qid": "Q1359568",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:amd": {
+  "name": "AMD",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "amd"
+  ],
+  "names": {
+   "AMD": 1
+  },
+  "first_seen": "2026-12-23",
+  "description": "American multinational semiconductor company",
+  "qid": "Q128896",
+  "sector": "chip design",
+  "sector_asked": 5
+ },
+ "org:ampixa-labs": {
+  "name": "Ampixa Labs",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "ampixa labs"
+  ],
+  "names": {
+   "Ampixa Labs": 1
+  },
+  "first_seen": "2026-12-25",
+  "sector": "AI applications",
+  "sector_asked": 5
+ },
+ "org:anthropic": {
+  "name": "Anthropic",
+  "group": "org",
+  "types": {
+   "company": 6
+  },
+  "keys": [
+   "anthropic"
+  ],
+  "names": {
+   "Anthropic": 6
+  },
+  "first_seen": "2026-12-25",
+  "description": "American artificial intelligence corporation",
+  "qid": "Q116758847",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:asml": {
+  "name": "ASML",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "asml"
+  ],
+  "names": {
+   "ASML": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:asus": {
+  "name": "ASUS",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "asus"
+  ],
+  "names": {
+   "ASUS": 1
+  },
+  "first_seen": "2026-12-23",
+  "description": "Taiwanese computers and electronics company",
+  "qid": "Q152864",
+  "sector": "devices",
+  "sector_asked": 5
+ },
+ "org:axelspace": {
+  "name": "Axelspace Corporation",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "axelspace"
+  ],
+  "names": {
+   "Axelspace Corporation": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "Japanese space technologies company",
+  "qid": "Q24876408",
+  "sector": "robotics and vehicles",
+  "sector_asked": 5
+ },
+ "org:bbva": {
+  "name": "BBVA",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "bbva"
+  ],
+  "names": {
+   "BBVA": 1
+  },
+  "first_seen": "2026-12-22",
+  "sector": "other",
+  "sector_asked": 5
+ },
+ "org:cantor-fitzgerald": {
+  "name": "Cantor Fitzgerald",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "cantor fitzgerald"
+  ],
+  "names": {
+   "Cantor Fitzgerald": 1
+  },
+  "first_seen": "2026-12-22",
+  "sector": "investment",
+  "sector_asked": 5
+ },
+ "org:catalina-sky-survey": {
+  "name": "Catalina Sky Survey",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "catalina sky survey"
+  ],
+  "names": {
+   "Catalina Sky Survey": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "org:cern": {
+  "name": "CERN",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "cern"
+  ],
+  "names": {
+   "CERN": 1
+  },
+  "first_seen": "2026-12-22",
+  "description": "international organization which operates the world's largest particle physics laboratory",
+  "qid": "Q42944"
+ },
+ "org:cnrs": {
+  "name": "CNRS",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "cnrs"
+  ],
+  "names": {
+   "CNRS": 1
+  },
+  "first_seen": "2026-12-22",
+  "description": "French research organisation",
+  "qid": "Q280413"
+ },
+ "org:coreweave": {
+  "name": "CoreWeave",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "coreweave"
+  ],
+  "names": {
+   "CoreWeave": 1
+  },
+  "first_seen": "2026-12-23",
+  "description": "American cloud computing company",
+  "qid": "Q121875386",
+  "sector": "cloud and data centers",
+  "sector_asked": 5
+ },
+ "org:crunchbase": {
+  "name": "Crunchbase",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "crunchbase"
+  ],
+  "names": {
+   "Crunchbase": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:daloopa": {
+  "name": "Daloopa",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "daloopa"
+  ],
+  "names": {
+   "Daloopa": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:deeprsi": {
+  "name": "DeepRSI",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "deeprsi"
+  ],
+  "names": {
+   "DeepRSI": 1
+  },
+  "first_seen": "2026-12-26",
+  "sector": "other",
+  "sector_asked": 5
+ },
+ "org:deepseek": {
+  "name": "DeepSeek",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "deepseek"
+  ],
+  "names": {
+   "DeepSeek": 1
+  },
+  "first_seen": "2026-12-22",
+  "description": "Chinese artificial intelligence company",
+  "qid": "Q131577453",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:employment-tribunals": {
+  "name": "Employment Tribunals",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "employment tribunals"
+  ],
+  "names": {
+   "Employment Tribunals": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "org:entrepreneur-magazine": {
+  "name": "Entrepreneur magazine",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "entrepreneur magazine"
+  ],
+  "names": {
+   "Entrepreneur magazine": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "org:epic-games": {
+  "name": "Epic Games",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "epic games"
+  ],
+  "names": {
+   "Epic Games": 1
+  },
+  "first_seen": "2026-12-25",
+  "description": "American video game and software developer",
+  "qid": "Q739711",
+  "sector": "other",
+  "sector_asked": 5
+ },
+ "org:epoch": {
+  "name": "Epoch",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "epoch"
+  ],
+  "names": {
+   "Epoch": 1
+  },
+  "first_seen": "2026-12-26",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:evercore": {
+  "name": "Evercore",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "evercore"
+  ],
+  "names": {
+   "Evercore": 1
+  },
+  "first_seen": "2026-12-22",
+  "sector": "investment",
+  "sector_asked": 5
+ },
+ "org:fairwind-beacon": {
+  "name": "Fairwind Beacon",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "fairwind beacon"
+  ],
+  "names": {
+   "Fairwind Beacon": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:fcc": {
+  "name": "FCC",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "fcc"
+  ],
+  "names": {
+   "FCC": 1
+  },
+  "first_seen": "2026-12-26",
+  "description": "independent U.S. government agency",
+  "qid": "Q128831"
+ },
+ "org:fermion-research": {
+  "name": "Fermion Research",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "fermion research"
+  ],
+  "names": {
+   "Fermion Research": 1
+  },
+  "first_seen": "2026-12-26",
+  "sector": "other",
+  "sector_asked": 5
+ },
+ "org:fiscal-ai": {
+  "name": "Fiscal.ai",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "fiscal.ai"
+  ],
+  "names": {
+   "Fiscal.ai": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:fmp": {
+  "name": "FMP",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "fmp"
+  ],
+  "names": {
+   "FMP": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:gemini": {
+  "name": "Gemini",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "gemini"
+  ],
+  "names": {
+   "Gemini": 1
+  },
+  "first_seen": "2026-12-26",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:giga-computing": {
+  "name": "Giga Computing",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "giga computing"
+  ],
+  "names": {
+   "Giga Computing": 1
+  },
+  "first_seen": "2026-12-23",
+  "sector": "devices",
+  "sector_asked": 5
+ },
+ "org:google": {
+  "name": "Google",
+  "group": "org",
+  "types": {
+   "company": 4
+  },
+  "keys": [
+   "google"
+  ],
+  "names": {
+   "Google": 4
+  },
+  "first_seen": "2026-12-25",
+  "description": "American multinational technology company, a subsidiary of Alphabet Inc.",
+  "qid": "Q95",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:google-deepmind": {
+  "name": "Google DeepMind",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "google deepmind"
+  ],
+  "names": {
+   "Google DeepMind": 1
+  },
+  "first_seen": "2026-12-22",
+  "description": "artificial intelligence company owned by Google",
+  "qid": "Q15733006",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:gpt-6-3": {
+  "name": "GPT-6.3",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "gpt-6.3"
+  ],
+  "names": {
+   "GPT-6.3": 1
+  },
+  "first_seen": "2026-12-26",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:grata-intelligence": {
+  "name": "Grata Intelligence",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "grata intelligence"
+  ],
+  "names": {
+   "Grata Intelligence": 1
+  },
+  "first_seen": "2026-12-22",
+  "sector": "AI applications",
+  "sector_asked": 5
+ },
+ "org:hpe": {
+  "name": "HPE",
+  "group": "org",
+  "types": {
+   "company": 2
+  },
+  "keys": [
+   "hpe"
+  ],
+  "names": {
+   "HPE": 2
+  },
+  "first_seen": "2026-12-23",
+  "description": "American information technology company",
+  "qid": "Q19923099",
+  "sector": "devices",
+  "sector_asked": 5
+ },
+ "org:hugging-face": {
+  "name": "Hugging Face",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "hugging face"
+  ],
+  "names": {
+   "Hugging Face": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "org:inria": {
+  "name": "INRIA",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "inria"
+  ],
+  "names": {
+   "INRIA": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:intel": {
+  "name": "Intel",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "intel"
+  ],
+  "names": {
+   "Intel": 1
+  },
+  "first_seen": "2026-12-23",
+  "description": "American multinational technology company",
+  "qid": "Q248",
+  "sector": "chip design",
+  "sector_asked": 5
+ },
+ "org:japan-aerospace-exploration-agency": {
+  "name": "Japan Aerospace Exploration Agency",
+  "group": "org",
+  "types": {
+   "organization": 2
+  },
+  "keys": [
+   "japan aerospace exploration agency",
+   "jaxa"
+  ],
+  "names": {
+   "Japan Aerospace Exploration Agency": 1,
+   "JAXA": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "Japan's national air and space agency",
+  "qid": "Q179103"
+ },
+ "org:kimi": {
+  "name": "Kimi",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "kimi"
+  ],
+  "names": {
+   "Kimi": 1
+  },
+  "first_seen": "2026-12-26",
+  "sector": "robotics and vehicles",
+  "sector_asked": 5
+ },
+ "org:kioxia": {
+  "name": "Kioxia Corporation",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "kioxia"
+  ],
+  "names": {
+   "Kioxia Corporation": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "Japanese computer memory manufacturer",
+  "qid": "Q28840043",
+  "sector": "memory",
+  "sector_asked": 5
+ },
+ "org:loyal-ai": {
+  "name": "Loyal AI",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "loyal ai"
+  ],
+  "names": {
+   "Loyal AI": 1
+  },
+  "first_seen": "2026-12-25",
+  "sector": "memory",
+  "sector_asked": 5
+ },
+ "org:lseg": {
+  "name": "LSEG",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "lseg"
+  ],
+  "names": {
+   "LSEG": 1
+  },
+  "first_seen": "2026-12-22",
+  "description": "British multinational stock exchange and financial information company located in City of London, United Kingdom",
+  "qid": "Q5573225",
+  "sector": "other",
+  "sector_asked": 5
+ },
+ "org:lseg-i-b-e-s": {
+  "name": "LSEG I/B/E/S",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "lseg i b e s"
+  ],
+  "names": {
+   "LSEG I/B/E/S": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:lseg-news": {
+  "name": "LSEG News",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "lseg news"
+  ],
+  "names": {
+   "LSEG News": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:megaspeed": {
+  "name": "Megaspeed",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "megaspeed"
+  ],
+  "names": {
+   "Megaspeed": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "org:meta": {
+  "name": "Meta",
+  "group": "org",
+  "types": {
+   "company": 2
+  },
+  "keys": [
+   "meta"
+  ],
+  "names": {
+   "Meta": 2
+  },
+  "first_seen": "2026-12-26",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:metr": {
+  "name": "METR",
+  "group": "org",
+  "types": {
+   "organization": 1,
+   "company": 1
+  },
+  "keys": [
+   "metr"
+  ],
+  "names": {
+   "METR": 2
+  },
+  "first_seen": "2026-12-23"
+ },
+ "org:micron": {
+  "name": "Micron",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "micron"
+  ],
+  "names": {
+   "Micron": 1
+  },
+  "first_seen": "2026-12-24",
+  "sector": "memory",
+  "sector_asked": 5
+ },
+ "org:millennium": {
+  "name": "Millennium",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "millennium"
+  ],
+  "names": {
+   "Millennium": 1
+  },
+  "first_seen": "2026-12-22",
+  "sector": "investment",
+  "sector_asked": 5
+ },
+ "org:mistral": {
+  "name": "Mistral",
+  "group": "org",
+  "types": {
+   "company": 3
+  },
+  "keys": [
+   "mistral",
+   "mistral ai",
+   "mistral.ai"
+  ],
+  "names": {
+   "Mistral": 1,
+   "Mistral AI": 1,
+   "Mistral.ai": 1
+  },
+  "first_seen": "2026-12-22",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:nasdaq": {
+  "name": "Nasdaq",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "nasdaq"
+  ],
+  "names": {
+   "Nasdaq": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:nvidia": {
+  "name": "Nvidia",
+  "group": "org",
+  "types": {
+   "company": 3
+  },
+  "keys": [
+   "nvidia"
+  ],
+  "names": {
+   "Nvidia": 3
+  },
+  "first_seen": "2026-12-25",
+  "description": "American multinational technology company",
+  "qid": "Q182477",
+  "sector": "chip design",
+  "sector_asked": 5
+ },
+ "org:office-of-science-and-technology-policy": {
+  "name": "Office of Science and Technology Policy",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "office of science and technology policy"
+  ],
+  "names": {
+   "Office of Science and Technology Policy": 1
+  },
+  "first_seen": "2026-12-23",
+  "description": "department of the United States government, part of the Executive Office of the President",
+  "qid": "Q3349673"
+ },
+ "org:openai": {
+  "name": "OpenAI",
+  "group": "org",
+  "types": {
+   "company": 8
+  },
+  "keys": [
+   "openai"
+  ],
+  "names": {
+   "OpenAI": 8
+  },
+  "first_seen": "2026-12-25",
+  "description": "artificial intelligence company, owner and operator of ChatGPT, ChatGPT Enterprise and OpenAI’s API tools",
+  "qid": "Q124605186",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:openrouter": {
+  "name": "OpenRouter",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "openrouter"
+  ],
+  "names": {
+   "OpenRouter": 1
+  },
+  "first_seen": "2026-12-22",
+  "sector": "AI applications",
+  "sector_asked": 5
+ },
+ "org:pitchbook-data-essential-feed": {
+  "name": "PitchBook Data Essential Feed",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "pitchbook data essential feed"
+  ],
+  "names": {
+   "PitchBook Data Essential Feed": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:pretty-soon": {
+  "name": "Pretty Soon",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "pretty soon"
+  ],
+  "names": {
+   "Pretty Soon": 1
+  },
+  "first_seen": "2026-12-25",
+  "sector": "other",
+  "sector_asked": 5
+ },
+ "org:quartr": {
+  "name": "Quartr",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "quartr"
+  ],
+  "names": {
+   "Quartr": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "org:qwen-team": {
+  "name": "Qwen team",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "qwen team"
+  ],
+  "names": {
+   "Qwen team": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "org:rabbit": {
+  "name": "Rabbit",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "rabbit"
+  ],
+  "names": {
+   "Rabbit": 1
+  },
+  "first_seen": "2026-12-24",
+  "sector": "AI applications",
+  "sector_asked": 5
+ },
+ "org:raspberry-pi": {
+  "name": "Raspberry Pi",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "raspberry pi"
+  ],
+  "names": {
+   "Raspberry Pi": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "Subsidiary of Raspberry Pi Foundation responsible for trading activities",
+  "qid": "Q65518082",
+  "sector": "devices",
+  "sector_asked": 5
+ },
+ "org:raspberry-pi-5": {
+  "name": "Raspberry Pi 5",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "raspberry pi 5"
+  ],
+  "names": {
+   "Raspberry Pi 5": 1
+  },
+  "first_seen": "2026-12-24",
+  "sector": "devices",
+  "sector_asked": 5
+ },
+ "org:samsung": {
+  "name": "Samsung",
+  "group": "org",
+  "types": {
+   "company": 2
+  },
+  "keys": [
+   "samsung"
+  ],
+  "names": {
+   "Samsung": 2
+  },
+  "first_seen": "2026-12-24",
+  "description": "South Korean multinational conglomerate",
+  "qid": "Q20716",
+  "sector": "memory",
+  "sector_asked": 5
+ },
+ "org:silk-compute": {
+  "name": "Silk Compute",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "silk compute"
+  ],
+  "names": {
+   "Silk Compute": 1
+  },
+  "first_seen": "2026-12-22",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:sk-hynix": {
+  "name": "SK hynix",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "sk hynix"
+  ],
+  "names": {
+   "SK hynix": 1
+  },
+  "first_seen": "2026-12-24",
+  "sector": "memory",
+  "sector_asked": 5
+ },
+ "org:space-bd": {
+  "name": "Space BD Inc.",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "space bd"
+  ],
+  "names": {
+   "Space BD Inc.": 1
+  },
+  "first_seen": "2026-12-24",
+  "sector": "robotics and vehicles",
+  "sector_asked": 5
+ },
+ "org:spacex": {
+  "name": "SpaceX",
+  "group": "org",
+  "types": {
+   "company": 2
+  },
+  "keys": [
+   "spacex"
+  ],
+  "names": {
+   "SpaceX": 2
+  },
+  "first_seen": "2026-12-26",
+  "description": "American spaceflight and AI company",
+  "qid": "Q193701",
+  "sector": "robotics and vehicles",
+  "sector_asked": 5
+ },
+ "org:thelio": {
+  "name": "Thelio",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "thelio"
+  ],
+  "names": {
+   "Thelio": 1
+  },
+  "first_seen": "2026-12-24",
+  "sector": "devices",
+  "sector_asked": 5
+ },
+ "org:thelio-astra": {
+  "name": "Thelio Astra",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "thelio astra"
+  ],
+  "names": {
+   "Thelio Astra": 1
+  },
+  "first_seen": "2026-12-24",
+  "sector": "devices",
+  "sector_asked": 5
+ },
+ "org:thinking-machines-lab": {
+  "name": "Thinking Machines Lab",
+  "group": "org",
+  "types": {
+   "company": 2
+  },
+  "keys": [
+   "thinking machines lab",
+   "thinking machines"
+  ],
+  "names": {
+   "Thinking Machines Lab": 1,
+   "Thinking Machines": 1
+  },
+  "first_seen": "2026-12-26",
+  "description": "American artificial intelligence company",
+  "qid": "Q132532850",
+  "sector": "AI models",
+  "sector_asked": 5
+ },
+ "org:university-of-arizona": {
+  "name": "University of Arizona",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "university of arizona"
+  ],
+  "names": {
+   "University of Arizona": 1
+  },
+  "first_seen": "2026-12-26",
+  "description": "public university in Tucson, Arizona, United States",
+  "qid": "Q503419"
+ },
+ "person:alice-huang": {
+  "name": "Alice Huang",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "alice huang"
+  ],
+  "names": {
+   "Alice Huang": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "person:alondra-nelson": {
+  "name": "Alondra Nelson",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "alondra nelson"
+  ],
+  "names": {
+   "Alondra Nelson": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "person:barry-clarke": {
+  "name": "Judge Barry Clarke",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "barry clarke"
+  ],
+  "names": {
+   "Judge Barry Clarke": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "person:carson-fuls": {
+  "name": "Carson Fuls",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "carson fuls"
+  ],
+  "names": {
+   "Carson Fuls": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "person:daniel-vogel": {
+  "name": "Daniel Vogel",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "daniel vogel"
+  ],
+  "names": {
+   "Daniel Vogel": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "person:donald-trump": {
+  "name": "Donald Trump",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "donald trump"
+  ],
+  "names": {
+   "Donald Trump": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "person:jakub-radkowski": {
+  "name": "Jakub Radkowski",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "jakub radkowski"
+  ],
+  "names": {
+   "Jakub Radkowski": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "person:jensen-huang": {
+  "name": "Jensen Huang",
+  "group": "person",
+  "types": {
+   "person": 3
+  },
+  "keys": [
+   "jensen huang"
+  ],
+  "names": {
+   "Jensen Huang": 3
+  },
+  "first_seen": "2026-12-25"
+ },
+ "person:jesse-lyu": {
+  "name": "Jesse Lyu",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "jesse lyu"
+  ],
+  "names": {
+   "Jesse Lyu": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "person:melvin-johnson": {
+  "name": "Melvin Johnson",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "melvin johnson"
+  ],
+  "names": {
+   "Melvin Johnson": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "person:sam-altman": {
+  "name": "Sam Altman",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "sam altman"
+  ],
+  "names": {
+   "Sam Altman": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "person:samuel-marks": {
+  "name": "Samuel Marks",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "samuel marks"
+  ],
+  "names": {
+   "Samuel Marks": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "place:california": {
+  "name": "California",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "california"
+  ],
+  "names": {
+   "California": 1
+  },
+  "first_seen": "2026-12-22",
+  "description": "state of the United States of America",
+  "qid": "Q99"
+ },
+ "place:china": {
+  "name": "China",
+  "group": "place",
+  "types": {
+   "place": 3
+  },
+  "keys": [
+   "china"
+  ],
+  "names": {
+   "China": 3
+  },
+  "first_seen": "2026-12-26",
+  "description": "cultural region, ancient civilization, and nation in East Asia; mostly refers to the People's Republic of China in political situation and rarely refers to the Republic of China",
+  "qid": "Q29520"
+ },
+ "place:indonesia": {
+  "name": "Indonesia",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "indonesia"
+  ],
+  "names": {
+   "Indonesia": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "island country in Southeast Asia and Oceania",
+  "qid": "Q252"
+ },
+ "place:international-space-station": {
+  "name": "International Space Station",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "international space station"
+  ],
+  "names": {
+   "International Space Station": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "place:malaysia": {
+  "name": "Malaysia",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "malaysia"
+  ],
+  "names": {
+   "Malaysia": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "country in Southeast Asia",
+  "qid": "Q833"
+ },
+ "place:singapore": {
+  "name": "Singapore",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "singapore"
+  ],
+  "names": {
+   "Singapore": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "sovereign island country and city-state in maritime Southeast Asia",
+  "qid": "Q334"
+ },
+ "place:southeast-asia": {
+  "name": "Southeast Asia",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "southeast asia"
+  ],
+  "names": {
+   "Southeast Asia": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "south-eastern region of Asia",
+  "qid": "Q11708"
+ },
+ "place:tokyo": {
+  "name": "Tokyo",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "tokyo"
+  ],
+  "names": {
+   "Tokyo": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "capital and largest city of Japan",
+  "qid": "Q1490"
+ },
+ "place:united-states": {
+  "name": "United States",
+  "group": "place",
+  "types": {
+   "place": 2
+  },
+  "keys": [
+   "united states",
+   "us",
+   "us government"
+  ],
+  "names": {
+   "US": 1,
+   "US government": 1
+  },
+  "first_seen": "2026-12-23",
+  "description": "country located primarily in North America",
+  "qid": "Q30"
+ },
+ "thing:16gb-macbook-air": {
+  "name": "16GB MacBook Air",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "16gb macbook air"
+  ],
+  "names": {
+   "16GB MacBook Air": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:24gb-nvidia-l4": {
+  "name": "24GB Nvidia L4",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "24gb nvidia l4"
+  ],
+  "names": {
+   "24GB Nvidia L4": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:8gb-nvidia": {
+  "name": "8GB Nvidia",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "8gb nvidia"
+  ],
+  "names": {
+   "8GB Nvidia": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:aa-inboxbench": {
+  "name": "AA-InboxBench",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "aa inboxbench"
+  ],
+  "names": {
+   "AA-InboxBench": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:agent-development-kit": {
+  "name": "Agent Development Kit",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "agent development kit"
+  ],
+  "names": {
+   "Agent Development Kit": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:amd-rdna3": {
+  "name": "AMD RDNA3",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "amd rdna3"
+  ],
+  "names": {
+   "AMD RDNA3": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:amd-rx-6700-xt": {
+  "name": "AMD RX 6700 XT",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "amd rx 6700 xt"
+  ],
+  "names": {
+   "AMD RX 6700 XT": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:apache-license-2-0": {
+  "name": "Apache License 2.0",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "apache license 2.0"
+  ],
+  "names": {
+   "Apache License 2.0": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:basement-to-the-sky": {
+  "name": "Basement to the Sky",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "basement to the sky"
+  ],
+  "names": {
+   "Basement to the Sky": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:bigquery": {
+  "name": "BigQuery",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "bigquery"
+  ],
+  "names": {
+   "BigQuery": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:chatgpt-for-financial-services": {
+  "name": "ChatGPT for Financial Services",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "chatgpt for financial services"
+  ],
+  "names": {
+   "ChatGPT for Financial Services": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:claude": {
+  "name": "Claude",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "claude"
+  ],
+  "names": {
+   "Claude": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:claude-opus-4-7": {
+  "name": "Claude Opus 4.7",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "claude opus 4.7"
+  ],
+  "names": {
+   "Claude Opus 4.7": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:claude-opus-5-6": {
+  "name": "Claude Opus 5.6",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "claude opus 5.6"
+  ],
+  "names": {
+   "Claude Opus 5.6": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:claude-pro": {
+  "name": "Claude Pro",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "claude pro"
+  ],
+  "names": {
+   "Claude Pro": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:claude-sonnet-5-5": {
+  "name": "Claude Sonnet 5.5",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "claude sonnet 5.5"
+  ],
+  "names": {
+   "Claude Sonnet 5.5": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:claude-sonnet-5-6": {
+  "name": "Claude Sonnet 5.6",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "claude sonnet 5.6"
+  ],
+  "names": {
+   "Claude Sonnet 5.6": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:claudish": {
+  "name": "Claudish",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "claudish"
+  ],
+  "names": {
+   "Claudish": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:company-screeners": {
+  "name": "Company Screeners",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "company screeners"
+  ],
+  "names": {
+   "Company Screeners": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:cost-per-task": {
+  "name": "Cost per Task",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "cost per task"
+  ],
+  "names": {
+   "Cost per Task": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:custom-metal-drivers": {
+  "name": "custom Metal drivers",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "custom metal drivers"
+  ],
+  "names": {
+   "custom Metal drivers": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:cxl": {
+  "name": "CXL",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "cxl"
+  ],
+  "names": {
+   "CXL": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:ddr4": {
+  "name": "DDR4",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "ddr4"
+  ],
+  "names": {
+   "DDR4": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:ddr5-6400-rdimms": {
+  "name": "DDR5-6400 RDIMMs",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "ddr5 6400 rdimms"
+  ],
+  "names": {
+   "DDR5-6400 RDIMMs": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:ddr5-8000-rdimms": {
+  "name": "DDR5-8000 RDIMMs",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "ddr5 8000 rdimms"
+  ],
+  "names": {
+   "DDR5-8000 RDIMMs": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:deeprsi-v1-1": {
+  "name": "DeepRSI v1.1",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "deeprsi v1.1"
+  ],
+  "names": {
+   "DeepRSI v1.1": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:deepseek-model-v4-1-flash-1214": {
+  "name": "DeepSeek model v4.1 Flash 1214",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "deepseek model v4.1 flash 1214"
+  ],
+  "names": {
+   "DeepSeek model v4.1 Flash 1214": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:dell-poweredge-r9825": {
+  "name": "Dell PowerEdge R9825",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "dell poweredge r9825"
+  ],
+  "names": {
+   "Dell PowerEdge R9825": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:eci": {
+  "name": "ECI",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "eci"
+  ],
+  "names": {
+   "ECI": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:epyc-9006-sp8": {
+  "name": "EPYC 9006 SP8",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "epyc 9006 sp8"
+  ],
+  "names": {
+   "EPYC 9006 SP8": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:epyc-9746": {
+  "name": "EPYC 9746",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "epyc 9746"
+  ],
+  "names": {
+   "EPYC 9746": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:erp": {
+  "name": "ERP",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "erp"
+  ],
+  "names": {
+   "ERP": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:espeak-ng": {
+  "name": "eSpeak NG",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "espeak ng"
+  ],
+  "names": {
+   "eSpeak NG": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:fable-5-2": {
+  "name": "Fable 5.2",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "fable 5.2"
+  ],
+  "names": {
+   "Fable 5.2": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:fanless-macbook-air": {
+  "name": "fanless MacBook Air",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "fanless macbook air"
+  ],
+  "names": {
+   "fanless MacBook Air": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:free": {
+  "name": "Free",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "free"
+  ],
+  "names": {
+   "Free": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:free-plan": {
+  "name": "Free plan",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "free plan"
+  ],
+  "names": {
+   "Free plan": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:frontier-ai": {
+  "name": "Frontier AI",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "frontier ai"
+  ],
+  "names": {
+   "Frontier AI": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:gemini": {
+  "name": "Gemini",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemini"
+  ],
+  "names": {
+   "Gemini": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:gemini-3-1-pro": {
+  "name": "Gemini 3.1 Pro",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemini 3.1 pro"
+  ],
+  "names": {
+   "Gemini 3.1 Pro": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:gemini-4-hydrogen": {
+  "name": "Gemini 4 Hydrogen",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemini 4 hydrogen"
+  ],
+  "names": {
+   "Gemini 4 Hydrogen": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:gemini-4-neon": {
+  "name": "Gemini 4 Neon",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemini 4 neon"
+  ],
+  "names": {
+   "Gemini 4 Neon": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:gemini-argon": {
+  "name": "Gemini Argon",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemini argon"
+  ],
+  "names": {
+   "Gemini Argon": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:gemini-carbon": {
+  "name": "Gemini Carbon",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemini carbon"
+  ],
+  "names": {
+   "Gemini Carbon": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:gemini-helium": {
+  "name": "Gemini Helium",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemini helium"
+  ],
+  "names": {
+   "Gemini Helium": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:gemini-hydrogen": {
+  "name": "Gemini Hydrogen",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemini hydrogen"
+  ],
+  "names": {
+   "Gemini Hydrogen": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:gemini-neon": {
+  "name": "Gemini Neon",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemini neon"
+  ],
+  "names": {
+   "Gemini Neon": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:gemini-titanium": {
+  "name": "Gemini Titanium",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemini titanium"
+  ],
+  "names": {
+   "Gemini Titanium": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:gemma": {
+  "name": "Gemma",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gemma"
+  ],
+  "names": {
+   "Gemma": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:gen3-satellite": {
+  "name": "Gen3 satellite",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gen3 satellite"
+  ],
+  "names": {
+   "Gen3 satellite": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:gguf": {
+  "name": "GGUF",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "gguf"
+  ],
+  "names": {
+   "GGUF": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:gpt-5-5": {
+  "name": "GPT 5.5",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gpt 5.5"
+  ],
+  "names": {
+   "GPT 5.5": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:gpt-6-3-astra": {
+  "name": "GPT-6.3 Astra",
+  "group": "thing",
+  "types": {
+   "product": 2
+  },
+  "keys": [
+   "gpt 6.3 astra"
+  ],
+  "names": {
+   "GPT-6.3 Astra": 2
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:hackintosh": {
+  "name": "Hackintosh",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "hackintosh"
+  ],
+  "names": {
+   "Hackintosh": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:hpe-spaceborne-computer-2-system": {
+  "name": "HPE Spaceborne Computer-2 system",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "hpe spaceborne computer 2 system"
+  ],
+  "names": {
+   "HPE Spaceborne Computer-2 system": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:inkling-2-mini": {
+  "name": "Inkling 2 Mini",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "inkling 2 mini"
+  ],
+  "names": {
+   "Inkling 2 Mini": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:inkling-mini": {
+  "name": "Inkling Mini",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "inkling mini"
+  ],
+  "names": {
+   "Inkling Mini": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:instinct": {
+  "name": "Instinct",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "instinct"
+  ],
+  "names": {
+   "Instinct": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:intel-xeon-6980p": {
+  "name": "Intel Xeon 6980P",
+  "group": "thing",
+  "types": {
+   "product": 2
+  },
+  "keys": [
+   "intel xeon 6980p",
+   "xeon 6980p"
+  ],
+  "names": {
+   "Intel Xeon 6980P": 1,
+   "Xeon 6980P": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:kimi-k3-1-pro": {
+  "name": "Kimi K3.1 Pro",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "kimi k3.1 pro"
+  ],
+  "names": {
+   "Kimi K3.1 Pro": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:llama-3": {
+  "name": "Llama 3",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "llama 3"
+  ],
+  "names": {
+   "Llama 3": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:llama-4": {
+  "name": "Llama 4",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "llama 4"
+  ],
+  "names": {
+   "Llama 4": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:loyal-6gb": {
+  "name": "Loyal 6GB",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "loyal 6gb"
+  ],
+  "names": {
+   "Loyal 6GB": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:loyal-6gb-gguf": {
+  "name": "loyal-6gb.gguf",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "loyal 6gb.gguf"
+  ],
+  "names": {
+   "loyal-6gb.gguf": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:lta": {
+  "name": "LTA",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "lta"
+  ],
+  "names": {
+   "LTA": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:m3-macbook-pro": {
+  "name": "M3 MacBook Pro",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "m3 macbook pro"
+  ],
+  "names": {
+   "M3 MacBook Pro": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:macbook-air": {
+  "name": "MacBook Air",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "macbook air"
+  ],
+  "names": {
+   "MacBook Air": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:macbook-pro": {
+  "name": "MacBook Pro",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "macbook pro"
+  ],
+  "names": {
+   "MacBook Pro": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:macos-27": {
+  "name": "macOS 27",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "macos 27"
+  ],
+  "names": {
+   "macOS 27": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:max": {
+  "name": "Max",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "max"
+  ],
+  "names": {
+   "Max": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:max-tier": {
+  "name": "Max-Tier",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "max tier"
+  ],
+  "names": {
+   "Max-Tier": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:metal-driver-for-amd-rdna3": {
+  "name": "Metal driver for AMD RDNA3",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "metal driver for amd rdna3"
+  ],
+  "names": {
+   "Metal driver for AMD RDNA3": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:mistral-5-flash": {
+  "name": "Mistral 5 Flash",
+  "group": "thing",
+  "types": {
+   "product": 2
+  },
+  "keys": [
+   "mistral 5 flash"
+  ],
+  "names": {
+   "Mistral 5 Flash": 2
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:mistral-5-nano": {
+  "name": "Mistral 5 Nano",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "mistral 5 nano"
+  ],
+  "names": {
+   "Mistral 5 Nano": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:mistral-7b": {
+  "name": "Mistral 7B",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "mistral 7b"
+  ],
+  "names": {
+   "Mistral 7B": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:mistral-discovery": {
+  "name": "Mistral Discovery",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "mistral discovery"
+  ],
+  "names": {
+   "Mistral Discovery": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:mistral-large": {
+  "name": "Mistral Large",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "mistral large"
+  ],
+  "names": {
+   "Mistral Large": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:mistral-large-4": {
+  "name": "Mistral Large 4",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "mistral large 4"
+  ],
+  "names": {
+   "Mistral Large 4": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:mistral-small": {
+  "name": "Mistral Small",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "mistral small"
+  ],
+  "names": {
+   "Mistral Small": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:mistral-studio": {
+  "name": "Mistral Studio",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "mistral studio"
+  ],
+  "names": {
+   "Mistral Studio": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:model-4": {
+  "name": "Model 4",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "model 4"
+  ],
+  "names": {
+   "Model 4": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:model-context-protocol": {
+  "name": "Model Context Protocol",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "model context protocol"
+  ],
+  "names": {
+   "Model Context Protocol": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:mrdimm-8800": {
+  "name": "MRDIMM-8800",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "mrdimm 8800"
+  ],
+  "names": {
+   "MRDIMM-8800": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:muse": {
+  "name": "Muse",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "muse"
+  ],
+  "names": {
+   "Muse": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:muse-glimmer-1-5": {
+  "name": "Muse Glimmer 1.5",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "muse glimmer 1.5"
+  ],
+  "names": {
+   "Muse Glimmer 1.5": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:neutrino-2": {
+  "name": "Neutrino-2",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "neutrino 2"
+  ],
+  "names": {
+   "Neutrino-2": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:nvidia": {
+  "name": "Nvidia",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "nvidia"
+  ],
+  "names": {
+   "Nvidia": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:ocr": {
+  "name": "OCR",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "ocr"
+  ],
+  "names": {
+   "OCR": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:ocr-4-1": {
+  "name": "OCR 4.1",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "ocr 4.1"
+  ],
+  "names": {
+   "OCR 4.1": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:opus-5-5": {
+  "name": "Opus 5.5",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "opus 5.5"
+  ],
+  "names": {
+   "Opus 5.5": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:os3": {
+  "name": "OS3",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "os3"
+  ],
+  "names": {
+   "OS3": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:pro": {
+  "name": "Pro",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "pro"
+  ],
+  "names": {
+   "Pro": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:pro-plan": {
+  "name": "Pro plan",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "pro plan"
+  ],
+  "names": {
+   "Pro plan": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:qr-code": {
+  "name": "QR code",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "qr code"
+  ],
+  "names": {
+   "QR code": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:qwen": {
+  "name": "Qwen",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "qwen"
+  ],
+  "names": {
+   "Qwen": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:qwen3-8-27b": {
+  "name": "Qwen3.8-27B",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "qwen3.8 27b"
+  ],
+  "names": {
+   "Qwen3.8-27B": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:qwen4-35b-a3b": {
+  "name": "Qwen4 35B-A3B",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "qwen4 35b a3b"
+  ],
+  "names": {
+   "Qwen4 35B-A3B": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:r1": {
+  "name": "R1",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "r1"
+  ],
+  "names": {
+   "R1": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:rare-earth-administration-regulations": {
+  "name": "Rare Earth Administration Regulations",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "rare earth administration regulations"
+  ],
+  "names": {
+   "Rare Earth Administration Regulations": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:rtx-20": {
+  "name": "RTX 20 series",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "rtx 20"
+  ],
+  "names": {
+   "RTX 20 series": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:sanotts": {
+  "name": "sanoTTS",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "sanotts"
+  ],
+  "names": {
+   "sanoTTS": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:scas": {
+  "name": "SCAs",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "scas"
+  ],
+  "names": {
+   "SCAs": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:spanner": {
+  "name": "Spanner",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "spanner"
+  ],
+  "names": {
+   "Spanner": 1
+  },
+  "first_seen": "2026-12-25"
+ },
+ "thing:specrate-2026-int-base": {
+  "name": "SPECrate 2026 int_base",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "specrate 2026 int_base"
+  ],
+  "names": {
+   "SPECrate 2026 int_base": 1
+  },
+  "first_seen": "2026-12-23"
+ },
+ "thing:starlink": {
+  "name": "Starlink",
+  "group": "thing",
+  "types": {
+   "product": 2
+  },
+  "keys": [
+   "starlink"
+  ],
+  "names": {
+   "Starlink": 2
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:starmind": {
+  "name": "Starmind",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "starmind"
+  ],
+  "names": {
+   "Starmind": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "thing:team": {
+  "name": "Team",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "team"
+  ],
+  "names": {
+   "Team": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:vibe": {
+  "name": "Vibe",
+  "group": "thing",
+  "types": {
+   "product": 2
+  },
+  "keys": [
+   "vibe",
+   "mistral vibe"
+  ],
+  "names": {
+   "Vibe": 1,
+   "Mistral Vibe": 1
+  },
+  "first_seen": "2026-12-22"
+ },
+ "thing:videocore-vii": {
+  "name": "VideoCore VII GPU",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "videocore vii"
+  ],
+  "names": {
+   "VideoCore VII GPU": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "thing:voxtral": {
+  "name": "Voxtral",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "voxtral"
+  ],
+  "names": {
+   "Voxtral": 1
+  },
+  "first_seen": "2026-12-22"
+ }
+}

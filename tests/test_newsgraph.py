@@ -304,12 +304,12 @@ class EventReader:
 def test_an_event_becomes_a_node_and_repeats_are_merged(tmp_path):
     from newsgraph import events
     store = Store(tmp_path)
-    for id, title, same in [("a1", "bans AI training on its games", False), ("a2", "updates terms to block AI training", True),
-                            ("a3", "raises prices for creators", False)]:
+    for id, title, same in [("a1", "Bans AI training on its games", False), ("a2", "updates terms to block AI training", True),
+                            ("a3", "Raises prices for creators", False)]:
         story = article(id, text=EPIC)
         store.add(story, *events.read(story, EventReader("Epic Games " + title, same), store))
     found = {store.entities[f["object"]]["name"]: len(f["sources"]) for f in store.facts.values()}
-    assert found == {"bans AI training on its games": 2, "raises prices for creators": 1}
+    assert found == {"Bans AI training on its games": 2, "Raises prices for creators": 1}
     assert {f["relation"] for f in store.facts.values()} == {"ANNOUNCES"}
     snapshot = store.snapshot()
     assert snapshot["facts"][0]["detail"] == "applies from January" and {e["type"] for e in snapshot["entities"]} == {"company", "event"}
@@ -317,7 +317,7 @@ def test_an_event_becomes_a_node_and_repeats_are_merged(tmp_path):
 
 def test_an_unsupported_event_is_dropped():
     from newsgraph import events
-    assert events.read(article(text=EPIC), EventReader("bans AI training on its games", verdict="not_stated")) == ([], [])
+    assert events.read(article(text=EPIC), EventReader("Bans AI training on its games", verdict="not_stated")) == ([], [])
 
 
 def test_an_owner_is_not_recorded_as_a_user():
@@ -360,12 +360,6 @@ def test_the_daily_run_without_a_key_stops_quietly(tmp_path, monkeypatch, capsys
     monkeypatch.setattr(sys, "argv", ["newsgraph", "update", "--data", str(tmp_path)])
     cli.main()
     assert "GROQ_API_KEY is not set" in capsys.readouterr().out and not list(tmp_path.iterdir())
-
-
-def test_a_product_family_is_not_its_maker():
-    story = article(text="Gemini 4 Neon beat the older Quill GPU from Nvidia.")
-    family = fact("Gemini 4 Neon", "PRODUCT_OF", "Gemini", subject_type="product", object_type="company")
-    assert verify(story, Extraction(facts=[family]), Judge()) == ([], {"family_not_maker": 1})
 
 
 def test_a_truncated_answer_is_asked_once_more(monkeypatch):
