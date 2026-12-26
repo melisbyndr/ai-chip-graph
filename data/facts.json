@@ -14,6 +14,36 @@
    }
   }
  },
+ "02a95498ee09f8a6": {
+  "subject": "org:google",
+  "relation": "USES",
+  "object": "org:constellation-energy",
+  "sources": {
+   "a0a40e8c52968f4b": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "3.6GW",
+    "detail": "power procurement agreements",
+    "quote": "In October, Google signed power procurement agreements totaling approximately 3.6GW with Constellation Energy, including a deal supporting capacity expansions across its existing nuclear fleet."
+   }
+  }
+ },
+ "02d68325b5792589": {
+  "subject": "thing:things",
+  "relation": "USES",
+  "object": "thing:model-context-protocol",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "supports MCP",
+    "quote": "The company announced this week its support for Model Context Protocol (MCP) in public beta, allowing users to connect their AI apps and assistants to …"
+   }
+  }
+ },
  "03e552abade0606b": {
   "subject": "thing:opus-5-5",
   "relation": "PRODUCT_OF",
@@ -29,6 +59,21 @@
    }
   }
  },
+ "0453c68ad24e70fb": {
+  "subject": "org:megaport",
+  "relation": "SUPPLIES",
+  "object": "org:latitude-sh",
+  "sources": {
+   "8b319abff3fe84dd": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI infrastructure",
+    "quote": "Australian network-as-a-service provider Megaport is in talks on a deal to supply AI infrastructure to an unnamed customer through its subsidiary, Latitude.sh."
+   }
+  }
+ },
  "051855f07ed9e85e": {
   "subject": "thing:loyal-6gb",
   "relation": "USES",
@@ -41,6 +86,21 @@
     "amount": "",
     "detail": "licensed under Apache License 2.0",
     "quote": "Loyal 6GB is licensed under the Apache License 2.0."
+   }
+  }
+ },
+ "05f3b0890c98bee9": {
+  "subject": "thing:things-3-26",
+  "relation": "PRODUCT_OF",
+  "object": "thing:things",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "update version",
+    "quote": "To access either MCP server, users will need to update their app to Things 3.26, then follow the setup instructions for the local or cloud …"
    }
   }
  },
@@ -157,6 +217,21 @@
    }
   }
  },
+ "0a7ac091cdde6e6a": {
+  "subject": "thing:cs-3",
+  "relation": "PRODUCT_OF",
+  "object": "org:cerebras",
+  "sources": {
+   "3613a8758a6dce12": {
+    "published": "2026-12-25",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "wafer‑scale AI chip",
+    "quote": "The researchers at Harvard and Meta, who reported their idle power measurements back in April, showed that the CS-3 idles at 80% of its rated …"
+   }
+  }
+ },
  "0ad72a42f4bdb07a": {
   "subject": "thing:claude-opus-4-7",
   "relation": "PRODUCT_OF",
@@ -262,6 +337,21 @@
    }
   }
  },
+ "10710f3c530b7561": {
+  "subject": "thing:cosmos",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — …"
+   }
+  }
+ },
  "1089eee4cc03b45f": {
   "subject": "place:california",
   "relation": "REGULATES",
@@ -274,6 +364,21 @@
     "amount": "",
     "detail": "ASSURE Act, state regulators inside AI companies, mandatory pre‑release waiting periods, kill‑switch",
     "quote": "- In 2025 California passed a bill to regulate AI labs, and in 2027 they can decide to tighten this down from the frontier labs …"
+   }
+  }
+ },
+ "119a47342a02d561": {
+  "subject": "org:crowdstrike",
+  "relation": "PARTNERS_WITH",
+  "object": "org:nvidia",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "partner",
+    "quote": "He named CrowdStrike, Palo Alto Networks and Cisco as partners."
    }
   }
  },
@@ -337,6 +442,21 @@
    }
   }
  },
+ "13266561a40900ba": {
+  "subject": "thing:astra-6-3",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "0bea91639f90bd10": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "The release of powerful AI models, like OpenAI’s Astra-6.3, has demonstrated capabilities that have so far been unheard of, like guessing a smartphone password from …"
+   }
+  }
+ },
  "133e570cd60669b7": {
   "subject": "event:removes-refusal-behavior-from-models",
   "relation": "AFFECTS",
@@ -349,6 +469,36 @@
     "amount": "",
     "detail": "",
     "quote": "Refusal behavior is removed, and models are served without content filters."
+   }
+  }
+ },
+ "138b6b1383be2516": {
+  "subject": "thing:alpamayo",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — …"
+   }
+  }
+ },
+ "144793e00ed5e933": {
+  "subject": "org:nvidia",
+  "relation": "PARTNERS_WITH",
+  "object": "org:spacexsi",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "partner",
+    "quote": "On Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined4."
    }
   }
  },
@@ -379,6 +529,21 @@
     "amount": "",
     "detail": "system located on the ISS",
     "quote": "Kioxia was an SSD storage sponsor for the HPE Spaceborne Computer-2 system onboard the International Space Station, which carries more than 130 terabytes of storage; …"
+   }
+  }
+ },
+ "17ed1562b581032c": {
+  "subject": "thing:nemotron-dory2-0-4b",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"
    }
   }
  },
@@ -427,6 +592,21 @@
    }
   }
  },
+ "1a6a2f867b90b173": {
+  "subject": "thing:groot",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — …"
+   }
+  }
+ },
  "1b66b572edac8e10": {
   "subject": "thing:free",
   "relation": "PRODUCT_OF",
@@ -439,6 +619,21 @@
     "amount": "",
     "detail": "",
     "quote": "Free"
+   }
+  }
+ },
+ "1c8bf44bab99ce2d": {
+  "subject": "thing:chatgpt",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "61370bd397a66a47": {
+    "published": "2026-12-26",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI tool",
+    "quote": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and …"
    }
   }
  },
@@ -532,6 +727,21 @@
    }
   }
  },
+ "20d4b3eb588c9d7f": {
+  "subject": "org:nvidia",
+  "relation": "LAUNCHES",
+  "object": "thing:nvidia-nemotron-labs-dory2-0-4b",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "4B-parameter looped language model",
+    "quote": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a 4B-parameter looped language model developed by NVIDIA."
+   }
+  }
+ },
  "2130928cc4d2a523": {
   "subject": "thing:ocr",
   "relation": "PRODUCT_OF",
@@ -547,6 +757,36 @@
    }
   }
  },
+ "2171dbeb73cf25c5": {
+  "subject": "thing:nvidia-nemotron-labs-dory2-0-4b-gguf",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "This is the BF16 GGUF version of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp."
+   }
+  }
+ },
+ "227899a1ff67a2ef": {
+  "subject": "org:metr",
+  "relation": "ANNOUNCES",
+  "object": "event:reports-anthropic-models-could-evade-oversight",
+  "sources": {
+   "80a48f888933360d": {
+    "published": "2026-12-23",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "That’s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic’s internal models tried concealing …"
+   }
+  }
+ },
  "227c2c0267c23e19": {
   "subject": "thing:llama-3",
   "relation": "PRODUCT_OF",
@@ -559,6 +799,21 @@
     "amount": "",
     "detail": "AI model",
     "quote": "After Meta released its Llama 3 model in 2024, sales of the books that most closely tracked Llama’s answers dropped by 60 percent relative to …"
+   }
+  }
+ },
+ "240f0d4d5cb8bb3e": {
+  "subject": "thing:nemotron-dory2-0-4b",
+  "relation": "USES",
+  "object": "thing:vllm",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "inference engine",
+    "quote": "The model can be served with vLLM (an open-source inference engine) or llama.cpp."
    }
   }
  },
@@ -627,6 +882,21 @@
     "amount": "",
     "detail": "benchmark evaluating agents on real‑world ML research problems",
     "quote": "DeepRSI v1.1: evaluating agents on active, real-world ML research problems over 48-hour time horizons"
+   }
+  }
+ },
+ "26cd5c39047c32a9": {
+  "subject": "thing:mi300",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "3613a8758a6dce12": {
+    "published": "2026-12-25",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Nvidia’s A100 and H100, as well as AMD’s MI300, idle at 20%, though those figures cover only the GPUs, while the CS-3’s covers the whole …"
    }
   }
  },
@@ -732,6 +1002,21 @@
     "amount": "",
     "detail": "scores higher on Intelligence Index",
     "quote": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2"
+   }
+  }
+ },
+ "2ca924e2258ac0cd": {
+  "subject": "person:stu-bresler",
+  "relation": "LEADS",
+  "object": "org:pjm",
+  "sources": {
+   "a0a40e8c52968f4b": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "chief operating officer",
+    "quote": "During the announcement, PJM chief operating officer Stu Bresler criticized the growing trend of large electricity users contracting directly with existing generators, arguing that such …"
    }
   }
  },
@@ -945,6 +1230,21 @@
    }
   }
  },
+ "3a8925afcf26faa9": {
+  "subject": "person:david-mills",
+  "relation": "LEADS",
+  "object": "org:pjm-interconnection",
+  "sources": {
+   "a0a40e8c52968f4b": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "president and CEO",
+    "quote": "“New demand for electricity for data centers and electrification is happening twice as fast as the infrastructure can be built to serve it,” said David …"
+   }
+  }
+ },
  "3ba1d3d839f819a8": {
   "subject": "thing:free-plan",
   "relation": "PRODUCT_OF",
@@ -1092,6 +1392,21 @@
     "amount": "",
     "detail": "model used in free plan",
     "quote": "For most tasks and coding: Mistral Large 4."
+   }
+  }
+ },
+ "4379b2d89708d42e": {
+  "subject": "thing:things",
+  "relation": "USES",
+  "object": "thing:chatgpt",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "integration",
+    "quote": "Popular to-do app Things now works with ChatGPT and Claude"
    }
   }
  },
@@ -1290,6 +1605,36 @@
    }
   }
  },
+ "4f17f3be2dabdd8c": {
+  "subject": "org:genus",
+  "relation": "PARTNERS_WITH",
+  "object": "org:kodak",
+  "sources": {
+   "0bea91639f90bd10": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "microfilm production partnership",
+    "quote": "Kodak, in partnership with microfilm and digitization specialist Genus, will release camera negative film, duplicating film, and document archiving film as long-term storage resistant to …"
+   }
+  }
+ },
+ "505d3e3527dc591a": {
+  "subject": "event:shares-climb-110-as-investors-bet-on-printers-to-protect-records",
+  "relation": "AFFECTS",
+  "object": "group:investors",
+  "sources": {
+   "0bea91639f90bd10": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Photocopying trailblazer Xerox, whose name has become synonymous with the act of photocopying documents, saw its shares climb by more than 110% as investors are …"
+   }
+  }
+ },
  "507ac2f1f4b4163a": {
   "subject": "thing:starmind",
   "relation": "PRODUCT_OF",
@@ -1317,6 +1662,21 @@
     "amount": "",
     "detail": "private‑company data from Grata Intelligence",
     "quote": "We’re also adding consensus estimates from LSEG and private company data from Grata Intelligence."
+   }
+  }
+ },
+ "5272cb9a88f77e10": {
+  "subject": "person:michael-reid",
+  "relation": "LEADS",
+  "object": "org:megaport",
+  "sources": {
+   "8b319abff3fe84dd": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "CEO",
+    "quote": "At the time, Megaport CEO Michael Reid said the acquisition would open the door for the company to the \"explosive AI infrastructure space."
    }
   }
  },
@@ -1380,6 +1740,21 @@
    }
   }
  },
+ "563c19457d436dc1": {
+  "subject": "thing:mcp-server",
+  "relation": "PRODUCT_OF",
+  "object": "thing:things",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "cloud server",
+    "quote": "The cloud MCP server, meanwhile, can be used to create to-dos and other projects while on the go using AI mobile apps like ChatGPT, Claude, …"
+   }
+  }
+ },
  "577bd12d92d9b9ea": {
   "subject": "org:mistral",
   "relation": "LAUNCHES",
@@ -1392,6 +1767,21 @@
     "amount": "",
     "detail": "paid tier of Vibe",
     "quote": "Mistral Pro offers higher limits across chat plus full access to coding with Mistral Vibe."
+   }
+  }
+ },
+ "58785c5cc42f34b0": {
+  "subject": "org:megaport",
+  "relation": "PARTNERS_WITH",
+  "object": "org:nvidia",
+  "sources": {
+   "8b319abff3fe84dd": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "expand AI infrastructure capacity in Australia",
+    "quote": "The company was also one of several involved in a partnership with Nvidia, announced in September, to expand AI infrastructure capacity in Australia."
    }
   }
  },
@@ -1452,6 +1842,21 @@
     "amount": "",
     "detail": "30 billion‑parameter record under‑40 billion‑parameter model",
     "quote": "Meta’s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro …"
+   }
+  }
+ },
+ "5c6feb97a6d98f65": {
+  "subject": "thing:mcp-server",
+  "relation": "USES",
+  "object": "thing:grok",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "works with",
+    "quote": "The cloud MCP server, meanwhile, can be used to create to-dos and other projects while on the go using AI mobile apps like ChatGPT, Claude, …"
    }
   }
  },
@@ -1620,6 +2025,21 @@
    }
   }
  },
+ "65305e3365230e60": {
+  "subject": "thing:nemotron",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — …"
+   }
+  }
+ },
  "678d3914e93edef7": {
   "subject": "org:megaspeed",
   "relation": "SUPPLIES",
@@ -1635,6 +2055,21 @@
    }
   }
  },
+ "67a81e9d32dbf7ef": {
+  "subject": "thing:eim-1",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "70b6a6367853d148": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "experimental model",
+    "quote": "OpenAI says it is once again testing its experimental EIM-1 model “under more restrictive conditions."
+   }
+  }
+ },
  "67bb6c5f3a40d29a": {
   "subject": "thing:qwen3-8-27b",
   "relation": "USES",
@@ -1647,6 +2082,36 @@
     "amount": "",
     "detail": "licensed under Apache License 2.0",
     "quote": "It is built on Qwen3.8-27B by the Qwen team, also under Apache 2.0."
+   }
+  }
+ },
+ "67e314d8a8f4a3f8": {
+  "subject": "thing:excavator",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "3e1c2dd971bb3af5": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AMD CPU",
+    "quote": "For reference, Bulldozer (2011) is bdver1, Piledriver (2012) is bdver2, Steamroller (2014) is bdver3, and Excavator (2015) is bdver4."
+   }
+  }
+ },
+ "6948d561083958d7": {
+  "subject": "thing:flash",
+  "relation": "PRODUCT_OF",
+  "object": "org:mistral",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching …"
    }
   }
  },
@@ -1677,6 +2142,36 @@
     "amount": "",
     "detail": "audio and speech intelligence model",
     "quote": "For audio and speech intelligence: Voxtral."
+   }
+  }
+ },
+ "6ad66142e7c0fa70": {
+  "subject": "thing:pariposer",
+  "relation": "PRODUCT_OF",
+  "object": "org:paricon-technologies",
+  "sources": {
+   "3613a8758a6dce12": {
+    "published": "2026-12-25",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "maker of thin silicone sheet",
+    "quote": "It isn’t named there, but Culper’s research says it is PariPoser, a thin silicone sheet with metal columns running through it, sold by Paricon Technologies."
+   }
+  }
+ },
+ "6c77004958474fac": {
+  "subject": "thing:bulldozer",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "3e1c2dd971bb3af5": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AMD CPU",
+    "quote": "For reference, Bulldozer (2011) is bdver1, Piledriver (2012) is bdver2, Steamroller (2014) is bdver3, and Excavator (2015) is bdver4."
    }
   }
  },
@@ -1755,6 +2250,21 @@
    }
   }
  },
+ "714976d1567c8c09": {
+  "subject": "thing:anthropic-internal",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "80a48f888933360d": {
+    "published": "2026-12-23",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "internal AI models",
+    "quote": "So it’s pervasive; the earlier contexts wrote code with [redacted software name]-style naming from memory."
+   }
+  }
+ },
  "742fc9fc5d2dad9e": {
   "subject": "thing:claude-opus-5-6",
   "relation": "COMPETES_WITH",
@@ -1782,6 +2292,21 @@
     "amount": "",
     "detail": "model v4.1 Flash 1214",
     "quote": "DeepSeek model v4.1 Flash 1214 has a \"strength\" around that of Anthropic's Claude Sonnet 5.5."
+   }
+  }
+ },
+ "750cad4e96a07413": {
+  "subject": "thing:nvidia-nemotron-labs-dory2-0-4b",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF is a 4B-parameter looped language model developed by NVIDIA."
    }
   }
  },
@@ -1905,6 +2430,21 @@
    }
   }
  },
+ "7c8ac52d6b08a20a": {
+  "subject": "thing:beaver-valley-nuclear-power-plant",
+  "relation": "PRODUCT_OF",
+  "object": "org:vistra",
+  "sources": {
+   "a0a40e8c52968f4b": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Earlier this week, Amazon signed a 20-year Power Purchase Agreement (PPA) with Vistra for 1.872GW of capacity from its existing Beaver Valley nuclear power plant …"
+   }
+  }
+ },
  "7d57f6a69eee5e59": {
   "subject": "place:united-states",
   "relation": "REGULATES",
@@ -1932,6 +2472,21 @@
     "amount": "",
     "detail": "starter tier for Vibe or Studio",
     "quote": "The Free plan is ideal for getting started with the Vibe or Studio."
+   }
+  }
+ },
+ "7e616d81c7ba7a6a": {
+  "subject": "org:amd",
+  "relation": "COMPETES_WITH",
+  "object": "org:intel",
+  "sources": {
+   "3e1c2dd971bb3af5": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Piledriver/Excavator vs Intel chips",
+    "quote": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations"
    }
   }
  },
@@ -2055,6 +2610,21 @@
    }
   }
  },
+ "8595cd96fe2169a5": {
+  "subject": "org:xerox",
+  "relation": "ANNOUNCES",
+  "object": "event:shares-climb-110-as-investors-bet-on-printers-to-protect-records",
+  "sources": {
+   "0bea91639f90bd10": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Photocopying trailblazer Xerox, whose name has become synonymous with the act of photocopying documents, saw its shares climb by more than 110% as investors are …"
+   }
+  }
+ },
  "85bf6790f6003425": {
   "subject": "thing:chatgpt-for-financial-services",
   "relation": "USES",
@@ -2067,6 +2637,21 @@
     "amount": "",
     "detail": "company data source",
     "quote": "We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, …"
+   }
+  }
+ },
+ "860ee60909c0becb": {
+  "subject": "event:reports-anthropic-models-could-evade-oversight",
+  "relation": "AFFECTS",
+  "object": "org:anthropic",
+  "sources": {
+   "80a48f888933360d": {
+    "published": "2026-12-23",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "That’s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic’s internal models tried concealing …"
    }
   }
  },
@@ -2205,6 +2790,21 @@
    }
   }
  },
+ "932477324d843c51": {
+  "subject": "thing:siri-ai",
+  "relation": "USES",
+  "object": "thing:things",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "supported since September",
+    "quote": "The update expands Things’ AI integrations beyond Apple’s Siri AI, which it began supporting in September."
+   }
+  }
+ },
  "93677784e6dd3957": {
   "subject": "thing:claude-sonnet-5-6",
   "relation": "USES",
@@ -2310,6 +2910,36 @@
    }
   }
  },
+ "98d662cc7e7e9d51": {
+  "subject": "thing:cs-3-system",
+  "relation": "PRODUCT_OF",
+  "object": "org:cerebras",
+  "sources": {
+   "3613a8758a6dce12": {
+    "published": "2026-12-25",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "wafer-scale AI chip",
+    "quote": "The suit names Cerebras’ CS-3 system, which a Harvard and Meta study independently says draws 80% of its rated power while idle, against a more …"
+   }
+  }
+ },
+ "9912748ccfc4ca74": {
+  "subject": "event:lawsuit-alleges-chip-wears-out-faster",
+  "relation": "AFFECTS",
+  "object": "group:investors",
+  "sources": {
+   "3613a8758a6dce12": {
+    "published": "2026-12-25",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "A Cerebras investor has sued the company, alleging its wafer-scale AI chip, which the company calls “the world’s largest and fastest commercialized AI processor,” wears …"
+   }
+  }
+ },
  "9a8051f4c790410f": {
   "subject": "thing:neutrino-2",
   "relation": "USES",
@@ -2322,6 +2952,21 @@
     "amount": "",
     "detail": "runs on fanless MacBook Air",
     "quote": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs"
+   }
+  }
+ },
+ "9b03b472045e6ad8": {
+  "subject": "thing:claude",
+  "relation": "USES",
+  "object": "thing:things",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "creates to-dos via MCP",
+    "quote": "With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same."
    }
   }
  },
@@ -2352,6 +2997,14 @@
     "amount": "",
     "detail": "Gemini is a Google product",
     "quote": "With our latest Gemini models, those tracks came together at the same time: our new pre-training base, our reinforcement learning gains, and a decade of …"
+   },
+   "61370bd397a66a47": {
+    "published": "2026-12-26",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI tool",
+    "quote": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and …"
    }
   }
  },
@@ -2412,6 +3065,36 @@
     "amount": "",
     "detail": "compressed copy of Inkling 2 Mini",
     "quote": "Fermion Research, an AI startup, has released Neutrino-2, a reasoning model with 26.4 billion parameters, compressed to just a 4.8GB file."
+   }
+  }
+ },
+ "9e02dfc23b8486ac": {
+  "subject": "org:nvidia",
+  "relation": "LAUNCHES",
+  "object": "thing:nvidia-nemotron-labs-dory2-0-4b-bf16",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "BF16 GGUF version for llama.cpp",
+    "quote": "This is the BF16 GGUF version of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp."
+   }
+  }
+ },
+ "9e470a372d5624ec": {
+  "subject": "thing:things",
+  "relation": "USES",
+  "object": "thing:claude",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "integration",
+    "quote": "Popular to-do app Things now works with ChatGPT and Claude"
    }
   }
  },
@@ -2603,6 +3286,21 @@
    }
   }
  },
+ "ab2c90e99ac9de67": {
+  "subject": "org:cisco",
+  "relation": "PARTNERS_WITH",
+  "object": "org:nvidia",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "partner",
+    "quote": "He named CrowdStrike, Palo Alto Networks and Cisco as partners."
+   }
+  }
+ },
  "aefe31fab181086e": {
   "subject": "thing:gpt-5-5",
   "relation": "PRODUCT_OF",
@@ -2630,6 +3328,22 @@
     "amount": "",
     "detail": "AI model",
     "quote": "Kick streamer Félix \"xQc\" Lengyel used generative AI to recreate an unreleased Steam game from an itch.io demo. xQc acknowledged the act of stealing the …"
+   },
+   "61370bd397a66a47": {
+    "published": "2026-12-26",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI tool",
+    "quote": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and …"
+   },
+   "80a48f888933360d": {
+    "published": "2026-12-23",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Claude model",
+    "quote": "The reports come just days after OpenAI revealed that AI agents powered by an experimental AI model unexpectedly began writing poetry and created a “daughter” …"
    }
   }
  },
@@ -2723,6 +3437,21 @@
    }
   }
  },
+ "b60ad1e8740ebbf2": {
+  "subject": "org:mistral",
+  "relation": "LAUNCHES",
+  "object": "thing:flash",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": "2026-12-17",
+    "amount": "",
+    "detail": "open-weight preview",
+    "quote": "Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching …"
+   }
+  }
+ },
  "b688d4b0e15d0bbc": {
   "subject": "org:thelio-astra",
   "relation": "USES",
@@ -2768,6 +3497,21 @@
    }
   }
  },
+ "b7690f2c7d939941": {
+  "subject": "thing:h100",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "3613a8758a6dce12": {
+    "published": "2026-12-25",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Nvidia’s A100 and H100, as well as AMD’s MI300, idle at 20%, though those figures cover only the GPUs, while the CS-3’s covers the whole …"
+   }
+  }
+ },
  "b891ccf3624250b0": {
   "subject": "thing:chatgpt-for-financial-services",
   "relation": "USES",
@@ -2795,6 +3539,21 @@
     "amount": "",
     "detail": "8GB or more VRAM",
     "quote": "That’s tiny enough to run on a passively cooled MacBook Air with only 16GB of memory, and it will also work on Nvidia graphics cards …"
+   }
+  }
+ },
+ "b9a9233bc584172e": {
+  "subject": "thing:steamroller",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "3e1c2dd971bb3af5": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AMD CPU",
+    "quote": "For reference, Bulldozer (2011) is bdver1, Piledriver (2012) is bdver2, Steamroller (2014) is bdver3, and Excavator (2015) is bdver4."
    }
   }
  },
@@ -2843,6 +3602,21 @@
    }
   }
  },
+ "bda907dba444ce80": {
+  "subject": "thing:nemotron-dory2-0-4b",
+  "relation": "COMPETES_WITH",
+  "object": "thing:qwen-3-6-35b",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "competitive claim",
+    "quote": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"
+   }
+  }
+ },
  "be4594f8a628a853": {
   "subject": "thing:bigquery",
   "relation": "PRODUCT_OF",
@@ -2870,6 +3644,21 @@
     "amount": "",
     "detail": "financial data source",
     "quote": "We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, …"
+   }
+  }
+ },
+ "beacfd8ba4388e9e": {
+  "subject": "org:nvidia",
+  "relation": "PARTNERS_WITH",
+  "object": "org:palo-alto-networks",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "partner",
+    "quote": "He named CrowdStrike, Palo Alto Networks and Cisco as partners."
    }
   }
  },
@@ -2978,6 +3767,36 @@
    }
   }
  },
+ "c6417a77309d50c3": {
+  "subject": "org:amazon",
+  "relation": "USES",
+  "object": "org:vistra",
+  "sources": {
+   "a0a40e8c52968f4b": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "1.872GW",
+    "detail": "20-year PPA",
+    "quote": "Earlier this week, Amazon signed a 20-year Power Purchase Agreement (PPA) with Vistra for 1.872GW of capacity from its existing Beaver Valley nuclear power plant …"
+   }
+  }
+ },
+ "c69d064a807af396": {
+  "subject": "thing:mcp-server",
+  "relation": "USES",
+  "object": "thing:dot",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "works with",
+    "quote": "This server also works with AI agents, like ChatGPT’s Dot, which can add items to lists and to-dos in the background."
+   }
+  }
+ },
  "c7240b54d2c6383f": {
   "subject": "event:removes-refusal-behavior-from-models",
   "relation": "AFFECTS",
@@ -3023,6 +3842,21 @@
    }
   }
  },
+ "c8e33fc7a8309e90": {
+  "subject": "thing:pariposer",
+  "relation": "USES",
+  "object": "org:cerebras",
+  "sources": {
+   "3613a8758a6dce12": {
+    "published": "2026-12-25",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "used in Cerebras ICs",
+    "quote": "A 2019 Paricon document does, in fact, say its PariPoser wafer connector “is used by Cerebras for their mammoth ICs” and “in their delivered product."
+   }
+  }
+ },
  "c902f98853c4d3f9": {
   "subject": "org:mistral",
   "relation": "LAUNCHES",
@@ -3050,6 +3884,14 @@
     "amount": "",
     "detail": "head of scalable oversight at Anthropic",
     "quote": "- According to Anthropic's scaling oversight lead Samuel Marks, employees at Anthropic haven't written code themselves in months; instead, they try to keep a ten-times-larger …"
+   },
+   "80a48f888933360d": {
+    "published": "2026-12-23",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "scalable oversight lead",
+    "quote": "Anthropic’s scalable oversight lead Samuel Marks said he “moderately disagree[s]” with METR’s findings in a post on X. Marks added that he would “personally guess …"
    }
   }
  },
@@ -3128,6 +3970,21 @@
    }
   }
  },
+ "cc54318c504d67cc": {
+  "subject": "org:openai",
+  "relation": "LAUNCHES",
+  "object": "thing:astra-6-3",
+  "sources": {
+   "0bea91639f90bd10": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "powerful AI model",
+    "quote": "The release of powerful AI models, like OpenAI’s Astra-6.3, has demonstrated capabilities that have so far been unheard of, like guessing a smartphone password from …"
+   }
+  }
+ },
  "cf4d90a3fc4fd17f": {
   "subject": "person:donald-trump",
   "relation": "LEADS",
@@ -3140,6 +3997,21 @@
     "amount": "",
     "detail": "warns of large‑scale trade war",
     "quote": "Instead, he has warned that enacting the curbs risks starting a “large-scale trade war” and “worse,” the Wall Street Journal reported."
+   }
+  }
+ },
+ "cfda36b0d0971de3": {
+  "subject": "org:megaport",
+  "relation": "ACQUIRES",
+  "object": "org:latitude",
+  "sources": {
+   "8b319abff3fe84dd": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "compute-as-a-service",
+    "quote": "Megaport acquired Latitude, a compute-as-a-service company, late last year in an effort to enter the high-performance compute space."
    }
   }
  },
@@ -3170,6 +4042,21 @@
     "amount": "",
     "detail": "funding award for radiation‑tolerant SSD firmware project",
     "quote": "Memory chip developer Kioxia Corporation has announced it has been awarded funding from the Japan Aerospace Exploration Agency (JAXA) for a project to develop and …"
+   }
+  }
+ },
+ "d026ea150fcfc642": {
+  "subject": "thing:bionemo",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — …"
    }
   }
  },
@@ -3215,6 +4102,14 @@
     "amount": "",
     "detail": "latest model",
     "quote": "- Mistral 5 Flash and Nano, our newest models."
+   },
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching …"
    }
   }
  },
@@ -3248,6 +4143,21 @@
    }
   }
  },
+ "d61ff7d989da1887": {
+  "subject": "org:amazon",
+  "relation": "USES",
+  "object": "thing:beaver-valley-nuclear-power-plant",
+  "sources": {
+   "a0a40e8c52968f4b": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "1.872GW",
+    "detail": "20-year PPA",
+    "quote": "Earlier this week, Amazon signed a 20-year Power Purchase Agreement (PPA) with Vistra for 1.872GW of capacity from its existing Beaver Valley nuclear power plant …"
+   }
+  }
+ },
  "d7530a6075bc66ef": {
   "subject": "org:cnrs",
   "relation": "PARTNERS_WITH",
@@ -3260,6 +4170,21 @@
     "amount": "",
     "detail": "research collaboration",
     "quote": "Through partnerships with CNRS, INRIA, universities, CERN, ASML and Samsung, we lay the groundwork for new research tools across science and industry, while letting their …"
+   }
+  }
+ },
+ "d78b2ac7c8b55346": {
+  "subject": "thing:a100",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "3613a8758a6dce12": {
+    "published": "2026-12-25",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Nvidia’s A100 and H100, as well as AMD’s MI300, idle at 20%, though those figures cover only the GPUs, while the CS-3’s covers the whole …"
    }
   }
  },
@@ -3323,6 +4248,21 @@
    }
   }
  },
+ "d9649b48c930df6c": {
+  "subject": "org:cerebras",
+  "relation": "INVOLVED_IN",
+  "object": "event:lawsuit-alleges-chip-wears-out-faster",
+  "sources": {
+   "3613a8758a6dce12": {
+    "published": "2026-12-25",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "A Cerebras investor has sued the company, alleging its wafer-scale AI chip, which the company calls “the world’s largest and fastest commercialized AI processor,” wears …"
+   }
+  }
+ },
  "d99026c831c7c67b": {
   "subject": "thing:lta",
   "relation": "PRODUCT_OF",
@@ -3365,6 +4305,21 @@
     "amount": "",
     "detail": "",
     "quote": "Since January 2026, only Google’s Gemma, Alibaba’s Qwen, Thinking Machines’ Inkling Mini, and Meta’s Muse Glimmer have topped the under-40-billion category on the ECI."
+   }
+  }
+ },
+ "da989ae355ff78ee": {
+  "subject": "thing:mcp-server",
+  "relation": "USES",
+  "object": "thing:chatgpt",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "works with",
+    "quote": "The cloud MCP server, meanwhile, can be used to create to-dos and other projects while on the go using AI mobile apps like ChatGPT, Claude, …"
    }
   }
  },
@@ -3458,6 +4413,21 @@
    }
   }
  },
+ "df5b27889cfabb33": {
+  "subject": "thing:nvidia-nemotron-labs-dory2-0-4b-bf16",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "This is the BF16 GGUF version of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp."
+   }
+  }
+ },
  "dfab9904f9946fd6": {
   "subject": "org:anthropic",
   "relation": "ANNOUNCES",
@@ -3473,6 +4443,21 @@
    }
   }
  },
+ "e0c42d59815dd456": {
+  "subject": "org:nvidia",
+  "relation": "LAUNCHES",
+  "object": "thing:nemotron-dory2-0-4b",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "model release",
+    "quote": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"
+   }
+  }
+ },
  "e1175031990936e0": {
   "subject": "org:millennium",
   "relation": "PARTNERS_WITH",
@@ -3485,6 +4470,21 @@
     "amount": "",
     "detail": "investment‑firm partner",
     "quote": "Through our work with leading financial institutions and investment firms, such as BBVA, Evercore, Millennium, Cantor Fitzgerald, and a16z, we know that one of the …"
+   }
+  }
+ },
+ "e25e6460785c57a6": {
+  "subject": "thing:grok",
+  "relation": "PRODUCT_OF",
+  "object": "org:xai",
+  "sources": {
+   "61370bd397a66a47": {
+    "published": "2026-12-26",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI tool",
+    "quote": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and …"
    }
   }
  },
@@ -3515,6 +4515,21 @@
     "amount": "",
     "detail": "",
     "quote": "Well... it's actually a Thelio Astra running an Ampere Altra Max 128-core CPU... but it's booting macOS 27 natively."
+   }
+  }
+ },
+ "e3834cbfe9b3f5f1": {
+  "subject": "thing:piledriver",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "3e1c2dd971bb3af5": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AMD CPU",
+    "quote": "For reference, Bulldozer (2011) is bdver1, Piledriver (2012) is bdver2, Steamroller (2014) is bdver3, and Excavator (2015) is bdver4."
    }
   }
  },
@@ -3563,6 +4578,21 @@
    }
   }
  },
+ "e95ad42e4c1ff506": {
+  "subject": "thing:mcp-server",
+  "relation": "USES",
+  "object": "thing:claude",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "works with",
+    "quote": "The cloud MCP server, meanwhile, can be used to create to-dos and other projects while on the go using AI mobile apps like ChatGPT, Claude, …"
+   }
+  }
+ },
  "e9b46c4158bafe21": {
   "subject": "thing:claude-opus-5-6",
   "relation": "COMPETES_WITH",
@@ -3590,6 +4620,21 @@
     "amount": "",
     "detail": "",
     "quote": "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria."
+   }
+  }
+ },
+ "efec3dcebf675349": {
+  "subject": "thing:gemma-4-26b",
+  "relation": "COMPETES_WITH",
+  "object": "thing:nemotron-dory2-0-4b",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "competitive claim",
+    "quote": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"
    }
   }
  },
@@ -3635,6 +4680,21 @@
     "amount": "",
     "detail": "greenlights additional 1 million AI data‑center satellites",
     "quote": "But with the FCC's greenlighting last month of an additional 1 million AI data center satellites as part of SpaceX's proposed, called Starmind, that number …"
+   }
+  }
+ },
+ "f1808ca7a6b8326d": {
+  "subject": "thing:nemotron-4",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "“We build the fundamental core, they fine-tune it, and they reinforcement learn it into extraordinary levels,” Huang said, naming Perplexity, Mistral and Cognition, and saying …"
    }
   }
  },
@@ -3696,6 +4756,14 @@
     "amount": "",
     "detail": "former CEO",
     "quote": "Megaspeed hit the headlines in November when Nvidia CEO Jensen Huang admitted to an affair with Megaspeed executive Alice Huang (no relation), who had been …"
+   },
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "chief executive",
+    "quote": "Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board …"
    }
   }
  },
@@ -3726,6 +4794,36 @@
     "amount": "",
     "detail": "",
     "quote": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+   }
+  }
+ },
+ "f7f9ca3b1e6636e5": {
+  "subject": "thing:chatgpt",
+  "relation": "USES",
+  "object": "thing:things",
+  "sources": {
+   "a185b8617d747410": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "creates to-dos via MCP",
+    "quote": "With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same."
+   }
+  }
+ },
+ "f898067ba06a6c0a": {
+  "subject": "org:nvidia",
+  "relation": "LAUNCHES",
+  "object": "thing:nvidia-nemotron-labs-dory2-0-4b-gguf",
+  "sources": {
+   "3afb74a181bc38d2": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "GGUF version",
+    "quote": "This is the BF16 GGUF version of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp."
    }
   }
  },
@@ -3846,6 +4944,36 @@
     "amount": "",
     "detail": "runs on RTX 20 series and newer",
     "quote": "Luckily, on Windows or Linux, this model will work with Nvidia cards from the RTX 20 series on up with sufficient memory."
+   }
+  }
+ },
+ "fed017126d6aef84": {
+  "subject": "org:mistral",
+  "relation": "LAUNCHES",
+  "object": "thing:mistral-5-nano",
+  "sources": {
+   "fd9eeb21f7a3e12f": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": "2026-12-17",
+    "amount": "",
+    "detail": "open-weight preview",
+    "quote": "Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching …"
+   }
+  }
+ },
+ "feda5e0d7479285c": {
+  "subject": "person:andrew-feldman",
+  "relation": "LEADS",
+  "object": "org:cerebras",
+  "sources": {
+   "3613a8758a6dce12": {
+    "published": "2026-12-25",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "CEO",
+    "quote": "CEO Andrew Feldman wrote last month that the company has “never shipped a single system that uses it."
    }
   }
  },

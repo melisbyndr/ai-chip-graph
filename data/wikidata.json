@@ -11,6 +11,10 @@
   "description": "Chinese multinational technology company",
   "qid": "Q1359568"
  },
+ "company|Amazon": {
+  "description": "American multinational technology company",
+  "qid": "Q3884"
+ },
  "company|Ampixa Labs": null,
  "company|Anthropic": {
   "description": "American artificial intelligence corporation",
@@ -22,9 +26,25 @@
  },
  "company|BBVA": null,
  "company|Cantor Fitzgerald": null,
+ "company|Cerebras": {
+  "description": "business",
+  "qid": "Q66604886"
+ },
+ "company|Cisco": {
+  "description": "American multinational technology company",
+  "qid": "Q173395"
+ },
+ "company|Constellation Energy": {
+  "description": "energy company headquartered in Baltimore, Maryland, United States",
+  "qid": "Q259195"
+ },
  "company|CoreWeave": {
   "description": "American cloud computing company",
   "qid": "Q121875386"
+ },
+ "company|CrowdStrike": {
+  "description": "American cybersecurity technology company",
+  "qid": "Q24890758"
  },
  "company|DeepRSI": null,
  "company|DeepSeek": {
@@ -40,6 +60,7 @@
  "company|Fermion Research": null,
  "company|GPT-6.3": null,
  "company|Gemini": null,
+ "company|Genus": null,
  "company|Giga Computing": null,
  "company|Google": {
   "description": "American multinational technology company, a subsidiary of Alphabet Inc.",
@@ -63,11 +84,24 @@
   "description": "Japanese computer memory manufacturer",
   "qid": "Q28840043"
  },
+ "company|Kodak": {
+  "description": "American company",
+  "qid": "Q486269"
+ },
  "company|LSEG": {
   "description": "British multinational stock exchange and financial information company located in City of London, United Kingdom",
   "qid": "Q5573225"
  },
+ "company|Latitude": {
+  "description": "architectural firm",
+  "qid": "Q125392959"
+ },
+ "company|Latitude.sh": null,
  "company|Loyal AI": null,
+ "company|Megaport": {
+  "description": "Australian telecoms company",
+  "qid": "Q142577048"
+ },
  "company|Megaspeed": null,
  "company|Meta": null,
  "company|Micron": null,
@@ -87,6 +121,11 @@
   "qid": "Q124605186"
  },
  "company|OpenRouter": null,
+ "company|Palo Alto Networks": {
+  "description": "American multinational cybersecurity company",
+  "qid": "Q7128508"
+ },
+ "company|Paricon Technologies": null,
  "company|Pretty Soon": null,
  "company|Rabbit": null,
  "company|Raspberry Pi": {
@@ -105,6 +144,7 @@
   "description": "American spaceflight and AI company",
   "qid": "Q193701"
  },
+ "company|SpaceXSI": null,
  "company|Thelio": null,
  "company|Thelio Astra": null,
  "company|Thinking Machines": {
@@ -115,10 +155,19 @@
   "description": "American artificial intelligence company",
   "qid": "Q132532850"
  },
+ "company|Vistra": {
+  "description": "US electricity company",
+  "qid": "Q104158381"
+ },
+ "company|Xerox": {
+  "description": "American document management corporation",
+  "qid": "Q152433"
+ },
  "company|a16z": {
   "description": "private American venture capital firm founded in 2009",
   "qid": "Q4034010"
  },
+ "company|xAI": null,
  "organization|ASML": null,
  "organization|CERN": {
   "description": "international organization which operates the world's largest particle physics laboratory",
@@ -152,6 +201,11 @@
  "organization|Office of Science and Technology Policy": {
   "description": "department of the United States government, part of the Executive Office of the President",
   "qid": "Q3349673"
+ },
+ "organization|PJM": null,
+ "organization|PJM Interconnection": {
+  "description": "US regional transmission organization",
+  "qid": "Q25004450"
  },
  "organization|PitchBook Data Essential Feed": null,
  "organization|Qwen team": null,

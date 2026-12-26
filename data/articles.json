@@ -11,6 +11,12 @@
   "publisher": "the-decoder.com",
   "published": "2026-12-23"
  },
+ "0bea91639f90bd10": {
+  "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
+  "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-24"
+ },
  "0c4425aaaadfb460": {
   "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-threatens-shutdowns-and-10x-fines-for-rare-earth-quota-violators-as-it-girds-for-retaliation-against-us-chip-curbs-miit-standardizes-penalties-nationwide-to-curb-off-channel-supply",
   "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
@@ -47,10 +53,22 @@
   "publisher": "Data Center Dynamics",
   "published": "2026-12-24"
  },
+ "3613a8758a6dce12": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
+  "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-25"
+ },
  "3a72219d3dbc15ac": {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
   "publisher": "The Verge",
+  "published": "2026-12-24"
+ },
+ "3afb74a181bc38d2": {
+  "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+  "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+  "publisher": "huggingface.co",
   "published": "2026-12-24"
  },
  "3c448bae191dbbb2": {
@@ -58,6 +76,12 @@
   "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
   "publisher": "Tom's Hardware",
   "published": "2026-12-26"
+ },
+ "3e1c2dd971bb3af5": {
+  "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
+  "title": "AMD’s decade+ old Piledriver and Excavator CPUs get up to 6.5X performance boosts after AI uncovers code compiler optimizations",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-24"
  },
  "3ee7f1651226c2d7": {
   "url": "https://mistral.ai/pricing",
@@ -107,6 +131,12 @@
   "publisher": "Tom's Hardware Chips",
   "published": "2026-12-24"
  },
+ "61370bd397a66a47": {
+  "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+  "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+  "publisher": "TechCrunch",
+  "published": "2026-12-26"
+ },
  "64ecd315639274b2": {
   "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
   "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
@@ -118,6 +148,12 @@
   "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
   "publisher": "futurism.com",
   "published": "2026-12-26"
+ },
+ "70b6a6367853d148": {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+  "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+  "publisher": "The Verge",
+  "published": "2026-12-24"
  },
  "73c102af9ecdce16": {
   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
@@ -137,6 +173,12 @@
   "publisher": "OpenAI",
   "published": "2026-12-23"
  },
+ "80a48f888933360d": {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+  "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+  "publisher": "The Verge",
+  "published": "2026-12-23"
+ },
  "82d3a79dd2bc06d7": {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
   "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
@@ -147,6 +189,12 @@
   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
   "publisher": "jeffgeerling.com",
+  "published": "2026-12-24"
+ },
+ "8b319abff3fe84dd": {
+  "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh",
+  "title": "Megaport in talks to supply $140m worth of AI infrastructure through Latitude.sh",
+  "publisher": "Data Center Dynamics",
   "published": "2026-12-24"
  },
  "8c559124acce8f6a": {
@@ -161,11 +209,23 @@
   "publisher": "gpumart.com",
   "published": "2026-12-23"
  },
+ "a0a40e8c52968f4b": {
+  "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand",
+  "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-12-24"
+ },
  "a0b0538801174e92": {
   "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
   "publisher": "theguardian.com",
   "published": "2026-12-23"
+ },
+ "a185b8617d747410": {
+  "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+  "title": "Popular to-do app Things now works with ChatGPT and Claude",
+  "publisher": "TechCrunch",
+  "published": "2026-12-24"
  },
  "a3701bbd8a39787f": {
   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
@@ -219,6 +279,12 @@
   "url": "https://coldwar2.org/report-nvidia-chips-found-in",
   "title": "Nvidia chips found in Iranian drones used against U.S. forces",
   "publisher": "coldwar2.org",
+  "published": "2026-12-24"
+ },
+ "fd9eeb21f7a3e12f": {
+  "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+  "publisher": "vectorwire.ai",
   "published": "2026-12-24"
  },
  "fee685afe811fd49": {
