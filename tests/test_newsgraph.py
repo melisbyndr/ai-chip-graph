@@ -350,3 +350,13 @@ def test_a_surname_joins_the_only_person_who_has_it(tmp_path):
 def test_an_impossible_direction_is_turned_round():
     rows, _ = check(fact("Lumen Cloud", "LEADS", "Ada Wong", ["S3"]))
     assert (rows[0]["subject"], rows[0]["object"]) == ("Ada Wong", "Lumen Cloud")
+
+
+def test_the_daily_run_without_a_key_stops_quietly(tmp_path, monkeypatch, capsys):
+    import sys
+    from newsgraph import cli
+    for name in ("LLM_API_KEY", "LLM_BASE_URL"):
+        monkeypatch.delenv(name, raising=False)
+    monkeypatch.setattr(sys, "argv", ["newsgraph", "update", "--data", str(tmp_path)])
+    cli.main()
+    assert "GROQ_API_KEY is not set" in capsys.readouterr().out and not list(tmp_path.iterdir())

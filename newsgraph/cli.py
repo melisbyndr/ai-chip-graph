@@ -48,6 +48,9 @@ def update(args):
     from .collect import Reader, discover, load_config
     from .sectors import classify
     from .wikidata import Wikidata
+    if Client().needs_key:
+        print("::warning::GROQ_API_KEY is not set, so no news was read. See setup/SETUP.md.")
+        return
     data = Path(args.data)
     cache_file, seen_file = data / "wikidata.json", data / "seen.json"
     cache = json.loads(cache_file.read_text(encoding="utf8")) if cache_file.exists() else {}

@@ -17,6 +17,11 @@ class Client:
         self.key = key or os.getenv("LLM_API_KEY", "")
         self.retries, self.tokens, self.calls = retries, 0, 0
 
+    @property
+    def needs_key(self) -> bool:
+        """Groq refuses every request without a key. A local server needs none."""
+        return self.url.startswith(GROQ) and not self.key
+
     def ask(self, system: str, user, schema, max_tokens: int = 4000, effort: str = ""):
         """Return a validated `schema` object. Raises ValueError when the model gives no valid answer."""
         content = user if isinstance(user, str) else json.dumps(user, ensure_ascii=False)
