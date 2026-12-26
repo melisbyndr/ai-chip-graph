@@ -53,6 +53,9 @@ class Client:
             if choice.get("finish_reason") == "length":
                 if effort:  # Long thinking ran out of room. A quick answer is better than none.
                     return self.ask(system, user, schema, max_tokens)
+                if body["seed"] == 7:  # Usually the model repeating itself. Another seed breaks the loop.
+                    body.update(seed=8, temperature=0.4)
+                    continue
                 raise ValueError("output_truncated")
             return schema.model_validate_json(choice["message"]["content"])
         raise ValueError("no_answer")

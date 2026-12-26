@@ -213,6 +213,8 @@ def structural_problem(fact: RawFact, numbered: dict[str, str], publisher: str =
         return "same_entity"
     if not allowed(fact.relation, subject_type, object_type):
         return "types_do_not_fit"
+    if fact.relation == "PRODUCT_OF" and plain(fact.subject).startswith(plain(fact.object) + " "):
+        return "family_not_maker"  # "Gemini 4 Neon is a product of Gemini" says nothing.
     if not fact.evidence or not set(fact.evidence) <= numbered.keys():
         return "unknown_sentence"
     window, opening = _window(numbered, fact.evidence), " ".join([publisher, *list(numbered.values())[:3]])

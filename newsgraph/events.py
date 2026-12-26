@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 from datetime import date
+import re
 from typing import Literal
 
 from pydantic import Field
@@ -99,6 +100,7 @@ def read(article: Article, client, store=None, words: int = 450) -> tuple[list[R
         cited = " ".join(numbered[r] for r in event.evidence)
         day = dates.resolve(event.date_text, article.published) if event.date_text and plain(event.date_text) in plain(cited) else None
         starts = event.effective_text if event.effective_text and plain(event.effective_text) in plain(" ".join(numbered.values())) else ""
+        event.title = re.sub(rf"^{re.escape(event.actor)}(?:'s|’s)?\s+", "", event.title.strip())
         title = store and known(event, article.published, store, client) or event.title.strip().rstrip(".")
         entities += [RawEntity(name=event.actor, type=event.actor_type), RawEntity(name=title, type="event", description=event.kind)]
         row = {"status": verdict.status, "day": day[0].isoformat() if day else None, "amount": "",
