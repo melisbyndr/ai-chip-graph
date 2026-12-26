@@ -42,14 +42,15 @@ What we decided while building this, which problems we found and what we did abo
 | A product line taken for its maker | Gemini 4 Neon `PRODUCT_OF` Gemini | Tried dropping makers whose name starts the product name. Removed again: of the 17 facts it dropped, most were right, such as Mistral 7B `PRODUCT_OF` Mistral | Open |
 | Dropping `USES` between a maker and its own product also drops true facts | Google `USES` BigQuery | Kept, because it also stops invented ones | Open |
 | Groq sometimes refuses its own answer as invalid JSON | 3 articles in a row in the first run on GitHub | Ask again with another seed, up to three times; before, the same request was repeated | Local tests only |
-| Free daily limits | A report of 100 requests a day on Groq, next to 200,000 tokens | 15 articles a day | Estimate from Colab runs, not yet tried on Groq |
+| Free daily limits | A report of 100 requests a day on Groq, next to 200,000 tokens | 15 articles a day | The first run used 154,000 tokens |
 
 ## What has run where
 
 - With a real model: the whole reader on 39 articles, events included. The sector step ran on the companies of that graph.
 - The published graph was rebuilt from those saved answers with the current merging rules, without new model calls or edits by hand.
 - On a real Neo4j: loading twice changes nothing, new articles add facts, a removed fact disappears.
-- Not run yet: the daily workflow on GitHub with Groq and Aura.
+- On GitHub with Groq: 15 articles in 16 minutes and 154,000 of the 200,000 free tokens a day. 11 worked, 4 failed on invalid JSON.
+- Not run yet: Aura.
 
 ## Next
 

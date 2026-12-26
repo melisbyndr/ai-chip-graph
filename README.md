@@ -6,7 +6,7 @@ Each fact links two named things and keeps its source:
 
 `Founders Fund` → `INVESTS_IN` → `Cognition` → `LAUNCHES` → `Devin`
 
-**[Open the graph](https://melisbyndr.github.io/ai-chip-graph/)**: 225 names and 256 facts, read from 39 articles.
+**[Open the graph](https://melisbyndr.github.io/ai-chip-graph/)**. It started with 39 articles and grows with a daily run.
 
 ## Results so far
 
@@ -25,7 +25,7 @@ So about one fact in five or six in the graph is wrong. Wrong facts are not remo
 - In the second test one article failed completely, and its 3 facts count as missed. Two articles had been edited slightly on their sites after labelling.
 - Events and sectors are not scored.
 - The model is gpt-oss-20b. On five articles it beat Gemma 4 E4B and Qwen 3.5 9B.
-- The graph was read in a free Colab session. The daily run on GitHub has not completed with a model yet.
+- The first 39 articles were read in a free Colab session. The first run on GitHub with Groq, on 27 December 2026, read 15 more: 11 worked and added 72 facts, 4 failed on invalid JSON. Those facts have not been scored.
 
 [eval/NOTES.md](eval/NOTES.md) shows a case it still gets wrong.
 
