@@ -333,8 +333,8 @@ def test_sectors_are_asked_once_per_company(tmp_path):
 
     class Reader:
         def ask(self, system, user, schema, max_tokens=0, effort=""):
-            asked.extend(c["name"] for c in user["companies"].values())
-            return Rows(companies=[Row(company=i, sector="foundry" if "Borealis" in c["name"] else "unknown") for i, c in user["companies"].items()])
+            asked.extend(c["name"] for c in user["companies"])
+            return Rows(companies=[Row(name=c["name"], sector="foundry" if "Borealis" in c["name"] else "unknown") for c in reversed(user["companies"])])
     assert classify(store, Reader()) == 1 and classify(store, Reader()) == 0
     assert sorted(asked) == ["Borealis Foundry Inc.", "Nvidia"]
     assert {e["sector"] for e in store.snapshot()["entities"]} == {"foundry", None}
@@ -382,3 +382,9 @@ def test_a_truncated_answer_is_asked_once_more(monkeypatch):
                                                    "message": {"content": '{"same": true}'}}]}).encode())
     monkeypatch.setattr(llm, "urlopen", server)
     assert llm.Client(model="m", base_url="http://localhost").ask("", "", Same).same and seeds == [7, 8]
+
+
+def test_a_company_with_and_without_ai_in_its_name_is_one_node(tmp_path):
+    store = Store(tmp_path)
+    assert len({store.resolve(entity(n), article()) for n in ("Mistral AI", "Mistral", "Mistral.ai")}) == 1
+    assert store.resolve(entity("Loyal AI"), article()) != store.resolve(entity("Scale AI"), article())

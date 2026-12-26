@@ -67,6 +67,11 @@ class Store:
         name = self.fixed.get((group, key(name, group)), name)
         k = key(name, group)
         eid = self.index.get((group, k))
+        if eid is None and group == "org":
+            # "Mistral AI" and "Mistral.ai" are Mistral once one of them is known.
+            short = re.sub(r"(?:[ .]ai| labs?)$", "", k)
+            eid = next((self.index[group, v] for v in (short, *(short + end for end in (" ai", ".ai", " lab", " labs")))
+                        if (group, v) in self.index), None)
         if eid is None and group == "thing":
             # "Nvidia Blackwell" and "Blackwell" are one product when the maker is in the story.
             for maker in makers:

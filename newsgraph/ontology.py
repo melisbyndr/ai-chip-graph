@@ -12,8 +12,19 @@ ENTITY_TYPES = {
     "technology": "a named technique, process node, architecture or standard, such as HBM4, 2nm or CUDA",
     "place": "a country, state, region or city",
 }
-SECTORS = ["chip design", "foundry", "memory", "chip equipment", "cloud and data centers", "AI models",
-           "AI applications", "robotics and vehicles", "devices", "investment", "other"]
+SECTORS = {
+    "chip design": "designs its own processors, GPUs or accelerators, also when it makes them itself",
+    "foundry": "makes chips for other companies",
+    "memory": "makes DRAM, HBM, NAND or storage drives",
+    "chip equipment": "sells machines, materials or design software for making chips",
+    "cloud and data centers": "rents out computing power, or builds and runs data centers or networks",
+    "AI models": "trains and releases its own general AI models",
+    "AI applications": "sells software or services built with AI",
+    "robotics and vehicles": "makes robots, cars, spacecraft or satellites",
+    "devices": "makes computers, phones, servers or other hardware",
+    "investment": "venture funds, banks and other investors",
+    "other": "none of these",
+}
 
 
 class Relation(NamedTuple):
