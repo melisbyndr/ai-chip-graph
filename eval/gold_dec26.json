@@ -1,0 +1,1228 @@
+{
+ "about": "Test of the published version: 15 articles from 22 to 26 December 2026 that no earlier version had been tuned on. Facts labelled by reading each article before any model output on it was seen. Labels drafted by Claude, not yet checked by a person. required=false marks facts that are true but too minor to count as missed.",
+ "articles": {
+  "b41328d61c54e820": [
+   {
+    "subject": [
+     "Sam Altman"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "OpenAI"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Dario Amodei"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Anthropic"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Joshua Achiam"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "OpenAI"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Mrinank Sharma"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Anthropic"
+    ],
+    "required": false
+   }
+  ],
+  "a3701bbd8a39787f": [
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Jakub Radkowski"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Pretty Soon"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Daniel Vogel"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Epic Games"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Pretty Soon"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Basement to the Sky"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "xQc"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Claude"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Epic Games"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GTA VI"
+    ],
+    "required": false
+   }
+  ],
+  "ffe6db58d84e6bd3": [
+   {
+    "subject": [
+     "Jensen Huang"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Elon Musk"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "SpaceX"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Tim Sweeney"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Epic Games"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Travis Kalanick"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Uber"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Chris Malachowsky"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Curtis Priem"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Steve Jobs",
+     "Steven Jobs",
+     "Jobs"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Apple"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mark Zuckerberg"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Facebook",
+     "Meta"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Sheryl Sandberg"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Facebook",
+     "Google",
+     "Meta"
+    ],
+    "required": false
+   }
+  ],
+  "576ea6697707df7b": [
+   {
+    "subject": [
+     "Barry Clarke",
+     "Judge Barry Clarke"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Employment Tribunals",
+     "Employment Tribunals in England and Wales",
+     "Tribunals"
+    ],
+    "required": true
+   }
+  ],
+  "8b319abff3fe84dd": [
+   {
+    "subject": [
+     "Megaport"
+    ],
+    "relation": [
+     "ACQUIRES"
+    ],
+    "object": [
+     "Latitude.sh",
+     "Latitude"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Megaport"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Michael Reid"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Megaport"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Megaport",
+     "Latitude.sh"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "unnamed customer",
+     "an unnamed customer"
+    ],
+    "required": false
+   }
+  ],
+  "7c825765ca7384c2": [
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "GPT-Ada"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "OpenAI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "OpenAI Voyager",
+     "Voyager"
+    ],
+    "required": true
+   }
+  ],
+  "880ae4e5da57b40a": [
+   {
+    "subject": [
+     "AMD"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "RX 580",
+     "RX 6700 XT",
+     "RDNA3",
+     "RDNA3 GPUs"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Ampere"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Altra Max",
+     "Ampere Altra Max",
+     "Altra"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Thelio Astra"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Ampere Altra Max",
+     "Altra Max",
+     "Ampere"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Apple"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "macOS",
+     "macOS 27",
+     "Mac Pro",
+     "M4",
+     "M4 Pro",
+     "M4 Mac mini",
+     "M5 Ultra",
+     "M3 Ultra",
+     "Xcode",
+     "Metal",
+     "XNU",
+     "Apple Silicon",
+     "Rosetta",
+     "Safari"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Raspberry Pi 5",
+     "Thelio Astra",
+     "Pi 5"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "macOS",
+     "macOS 27",
+     "VideoCore VII",
+     "RX 580",
+     "RX 6700 XT"
+    ],
+    "required": false
+   }
+  ],
+  "73c102af9ecdce16": [
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Opus 5.6",
+     "Opus 5.6"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Sonnet 5.6",
+     "Sonnet 5.6"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "BenchFlow"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "FrontierPhysics"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Artificial Analysis"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Artificial Analysis Intelligence Index",
+     "Intelligence Index",
+     "Intelligence Index v5.1",
+     "AA-Omniscience"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Artificial Analysis"
+    ],
+    "relation": [
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Handshake AI"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Anthropic"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Claude Fable 5.2",
+     "Fable 5.2",
+     "Opus 5.5",
+     "Sonnet 5.5",
+     "Claude Code"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Zapier"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "AutomationBench-AA",
+     "AutomationBench"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Artificial Analysis"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "VIALS-AA v2",
+     "AA-Briefcase",
+     "AutomationBench-AA",
+     "AA-InboxBench",
+     "Artificial Analysis Coding Agent Index",
+     "DeepRSI v1.1"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Claude Opus 5.6",
+     "Opus 5.6",
+     "Claude Sonnet 5.6"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "GPT-6.3 Astra",
+     "Gemini 4 Neon",
+     "Kimi K3.1 Pro",
+     "Claude Fable 5.2",
+     "GPT-6.2 Sol"
+    ],
+    "required": false
+   }
+  ],
+  "039e875e65cd9b2e": [
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Agent Development Kit",
+     "ADK"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Gemini 4 Hydrogen",
+     "Gemini"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "BigQuery"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Spanner",
+     "Agent Development Kit",
+     "ADK",
+     "Model Context Protocol",
+     "MCP",
+     "Google Cloud",
+     "sqlglot"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Google"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "BigQuery",
+     "Spanner",
+     "Google Cloud",
+     "Gemini 4 Hydrogen",
+     "Gemini"
+    ],
+    "required": false
+   }
+  ],
+  "c05100c725de54f9": [
+   {
+    "subject": [
+     "Melvin Johnson"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Google DeepMind",
+     "Google",
+     "Gemini"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google",
+     "Google DeepMind"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Gemini Titanium",
+     "Titanium"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google",
+     "Google DeepMind"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Gemini Helium",
+     "Helium"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google",
+     "Google DeepMind"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Gemini Neon",
+     "Neon"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Google",
+     "Google DeepMind"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Gemini Argon",
+     "Argon"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Google",
+     "Google DeepMind"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Gemini Carbon",
+     "Carbon"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Google",
+     "Google DeepMind"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Gemini Hydrogen",
+     "Hydrogen"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Google",
+     "Google DeepMind"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Gemini",
+     "Google AI Ultra",
+     "Fairwind Beacon",
+     "TPU",
+     "Gemini 3",
+     "Flash 3.5",
+     "Gemini app",
+     "Google AI Pro"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Gemini app",
+     "Google",
+     "AI Mode"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Gemini Helium",
+     "Helium"
+    ],
+    "required": false
+   }
+  ],
+  "120c0919947a7735": [
+   {
+    "subject": [
+     "Silk Compute"
+    ],
+    "relation": [
+     "LAUNCHES",
+     "USES",
+     "SUPPLIES"
+    ],
+    "object": [
+     "Kimi K3.1 Pro",
+     "DeepSeek V4.1 Flash",
+     "DeepSeek V4.1 Flash 1214",
+     "GLM-5.3",
+     "GLM-5.4",
+     "deepseek-v4.1-flash-1214-uncensored",
+     "kimi-k3.1-pro-uncensored",
+     "glm-5.4-uncensored",
+     "hy4-uncensored"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Silk Compute"
+    ],
+    "relation": [
+     "USES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Stripe",
+     "Okta",
+     "Microsoft Entra",
+     "Splunk",
+     "Datadog",
+     "Elastic"
+    ],
+    "required": false
+   }
+  ],
+  "3ee7f1651226c2d7": [
+   {
+    "subject": [
+     "Mistral",
+     "Mistral AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Vibe",
+     "Vibe",
+     "Mistral Vibe"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral",
+     "Mistral AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Mistral 5 Flash",
+     "5 Flash",
+     "Mistral Mistral 5 Flash"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral",
+     "Mistral AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Mistral 5 Nano",
+     "5 Nano",
+     "Mistral Mistral 5 Nano"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral",
+     "Mistral AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Mistral Large 4",
+     "Large 4",
+     "Mistral Mistral Large 4",
+     "Mistral Large"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral",
+     "Mistral AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "OCR 4.1",
+     "OCR 4.1",
+     "Mistral OCR 4.1"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral",
+     "Mistral AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Voxtral",
+     "Voxtral",
+     "Mistral Voxtral"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral",
+     "Mistral AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Mistral Small",
+     "Small",
+     "Mistral Mistral Small"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral",
+     "Mistral AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Mistral Studio",
+     "Studio",
+     "Mistral Mistral Studio"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Mistral",
+     "Mistral AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Mistral 7B",
+     "Max",
+     "Pro",
+     "Mistral Pro",
+     "Max-Tier",
+     "Team"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Vibe"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Mistral 5 Flash",
+     "Mistral 5 Nano"
+    ],
+    "required": false
+   }
+  ],
+  "4637619f00312d79": [
+   {
+    "subject": [
+     "Loyal AI"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Loyal 6GB",
+     "Loyal"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Loyal 6GB",
+     "Loyal AI",
+     "Loyal"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "Qwen3.8-27B",
+     "Qwen 3.8 27B",
+     "Qwen 3.8"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Qwen team"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Qwen3.8-27B",
+     "Qwen 3.8 27B"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Qwen"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Qwen3.8-27B",
+     "Qwen 3.8 27B"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Loyal 6GB"
+    ],
+    "relation": [
+     "COMPETES_WITH"
+    ],
+    "object": [
+     "Bonsai 2.5 27B",
+     "Qwen 3.8 27B"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Loyal 6GB"
+    ],
+    "relation": [
+     "USES"
+    ],
+    "object": [
+     "llama.cpp",
+     "Apache License 2.0"
+    ],
+    "required": false
+   }
+  ],
+  "a0b0538801174e92": [
+   {
+    "subject": [
+     "Jensen Huang"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Nvidia"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "US's Bureau of Industry and Security",
+     "Bureau of Industry and Security",
+     "BIS",
+     "US",
+     "United States",
+     "U.S."
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "China",
+     "Chinese companies",
+     "Nvidia",
+     "Nvidia chips"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Jack Duhamel"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "GPU Mart"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "CoreWeave"
+    ],
+    "relation": [
+     "SUPPLIES"
+    ],
+    "object": [
+     "OpenAI"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Tony Trzcinka"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Impax Asset Management"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "GPU Mart"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Los Angeles",
+     "LA"
+    ],
+    "required": false
+   }
+  ],
+  "1b78428c69923011": [
+   {
+    "subject": [
+     "FCC",
+     "Federal Communications Commission"
+    ],
+    "relation": [
+     "REGULATES"
+    ],
+    "object": [
+     "SpaceX",
+     "Starmind"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "SpaceX"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Starmind"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "SpaceX"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Starlink"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "Carson Fuls"
+    ],
+    "relation": [
+     "LEADS"
+    ],
+    "object": [
+     "Catalina Sky Survey"
+    ],
+    "required": true
+   },
+   {
+    "subject": [
+     "National Science Foundation",
+     "U.S. National Science Foundation",
+     "U.S. Department of Energy",
+     "Department of Energy",
+     "U.S. Department of Energy's Office of Science"
+    ],
+    "relation": [
+     "INVESTS_IN",
+     "SUPPLIES",
+     "PARTNERS_WITH"
+    ],
+    "object": [
+     "Vera C. Rubin Observatory",
+     "Rubin Observatory"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "Rubin Observatory",
+     "Vera C. Rubin Observatory"
+    ],
+    "relation": [
+     "BUILDS_IN"
+    ],
+    "object": [
+     "Chile",
+     "Atacama Desert"
+    ],
+    "required": false
+   },
+   {
+    "subject": [
+     "University of Arizona"
+    ],
+    "relation": [
+     "LAUNCHES"
+    ],
+    "object": [
+     "Catalina Sky Survey"
+    ],
+    "required": false
+   }
+  ]
+ }
+}
