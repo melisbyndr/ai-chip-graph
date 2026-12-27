@@ -51,7 +51,7 @@ What we decided while building this, which problems we found and what we did abo
 - The published graph was rebuilt from those saved answers with the current merging rules, without new model calls or edits by hand.
 - On a real Neo4j: loading twice changes nothing, new articles add facts, a removed fact disappears.
 - On GitHub with Groq: 15 articles in 16 minutes and 154,000 of the 200,000 free tokens a day. 11 worked, 4 failed on invalid JSON.
-- Not run yet: Aura.
+- On Neo4j Aura: first load on 27 December 2026 with 352 facts, 306 names and 49 articles.
 
 ## Next
 

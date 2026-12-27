@@ -38,7 +38,7 @@ flowchart LR
 
 Every fact has a status (rumoured, announced, in effect, ended), and a date and amount when the article gives them.
 
-The daily run uses GitHub Actions and free services only. The Neo4j load is tested against a real database on every code change. A live Neo4j is not connected yet, so the site reads the JSON files.
+The daily run uses GitHub Actions and free services only. It loads the graph into a live Neo4j Aura database. The site reads the same JSON files, so it needs no server.
 
 ## Results
 
