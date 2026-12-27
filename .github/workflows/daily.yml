@@ -3,6 +3,11 @@ on:
   schedule:
     - cron: "17 5 * * *"  # Every day at 05:17 UTC
   workflow_dispatch:
+    inputs:
+      read:
+        description: Read new articles
+        type: boolean
+        default: true
 permissions:
   contents: write
 concurrency:
@@ -21,6 +26,7 @@ jobs:
       - run: "pip install --require-hashes --only-binary=:all: -r requirements.lock"
       - run: pip install --no-deps --no-build-isolation -e .
       - name: Read today's news
+        if: github.event_name == 'schedule' || inputs.read
         run: newsgraph update --minutes 50
         env:
           LLM_API_KEY: ${{ secrets.GROQ_API_KEY }}
