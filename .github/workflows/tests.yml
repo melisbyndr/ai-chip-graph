@@ -17,11 +17,12 @@ jobs:
         ports: ["7687:7687"]
         options: --health-cmd "wget -q --spider http://localhost:7474 || exit 1" --health-interval 5s --health-retries 30
     steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-python@v6
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09  # v5
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1  # v6
         with:
           python-version: "3.12"
-      - run: pip install -e ".[dev]"
+      - run: pip install --require-hashes --only-binary :all: -r requirements-dev.lock
+      - run: pip install --no-deps --no-build-isolation -e .
       - run: pytest -v
         env:
           NEO4J_TEST_URI: bolt://localhost:7687

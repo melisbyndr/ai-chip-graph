@@ -21,3 +21,12 @@ Three free accounts, no card. About 15 minutes.
 Without the Neo4j secrets the graph and the site still update. Only the Neo4j step is skipped.
 
 Aura pauses a free database after three days without use. GitHub stops scheduled workflows in a public repository after 60 days without activity. The daily commit and the daily load prevent both while the update keeps running.
+
+## Updating the libraries
+
+GitHub installs the exact versions in `requirements.lock` and `requirements-dev.lock`. To renew them, with a date about two weeks ago:
+
+```
+uv pip compile pyproject.toml setup/build.in --python-version 3.12 --python-platform linux --generate-hashes --exclude-newer DATE -o requirements.lock
+uv pip compile pyproject.toml setup/build.in --extra dev -c requirements.lock --python-version 3.12 --python-platform linux --generate-hashes --exclude-newer DATE -o requirements-dev.lock
+```

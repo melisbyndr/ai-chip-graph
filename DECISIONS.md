@@ -42,6 +42,7 @@ What we decided while building this, which problems we found and what we did abo
 | A product line taken for its maker | Gemini 4 Neon `PRODUCT_OF` Gemini | Tried dropping makers whose name starts the product name. Removed again: of the 17 facts it dropped, most were right, such as Mistral 7B `PRODUCT_OF` Mistral | Open |
 | Dropping `USES` between a maker and its own product also drops true facts | Google `USES` BigQuery | Kept, because it also stops invented ones | Open |
 | Groq sometimes refuses its own answer as invalid JSON | 3 articles in a row in the first run on GitHub | Ask again with another seed, up to three times; before, the same request was repeated | Local tests only |
+| The daily run installed the newest version of every library | A hijacked release could read the API key | Exact versions with checksums in `requirements.lock`, at least two weeks old when chosen. Actions are pinned to a commit | Runs on GitHub |
 | Free daily limits | A report of 100 requests a day on Groq, next to 200,000 tokens | 15 articles a day | The first run used 154,000 tokens |
 
 ## What has run where
