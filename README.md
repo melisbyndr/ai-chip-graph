@@ -1,33 +1,16 @@
 # AI & chip news graph
 
-A knowledge graph of the AI and chip industry that builds itself from the news. It finds articles, reads them with an open-weight model, checks every fact against the sentence it came from, and updates a Neo4j database and a public site.
+A knowledge graph of the AI and chip industry that builds itself from the news. Every day it finds new articles, reads them with an open-weight model, checks each fact against the sentence it came from, and updates a public site.
 
-Each fact links two named things and keeps its source:
+**[Open the live graph](https://melisbyndr.github.io/ai-chip-graph/)**
 
-`Founders Fund` → `INVESTS_IN` → `Cognition` → `LAUNCHES` → `Devin`
+[![The graph around ChatGPT for Financial Services, with its facts and sources on the left](docs/graph.png)](https://melisbyndr.github.io/ai-chip-graph/)
 
-**[Open the graph](https://melisbyndr.github.io/ai-chip-graph/)**. It started with 39 articles and grows with a daily run.
+Facts from different articles connect into chains:
 
-## Results so far
+`CoreWeave` → `SUPPLIES` → `OpenAI` → `LAUNCHES` → `ChatGPT for Financial Services` → `USES` → `Nasdaq`
 
-Two tests, each on 15 articles from December 2026 that the reader had never been run on:
-
-| | First test | Second test |
-| --- | --- | --- |
-| Expected facts it found | 43 of 69 (62%) | 30 of 52 (58%) |
-| Facts it added that are right | 86 of 101 (85%) | 80 of 98 (82%) |
-
-So about one fact in five or six in the graph is wrong. Wrong facts are not removed by hand.
-
-- The second test ran on the version published here, with labels [published before the run](eval/gold_dec26.json). Four small fixes came after it and are not measured.
-- Claude drafted the labels from the article text and also judged the facts that had no label. No person has checked either yet.
-- In the first test, described groups such as "Chinese AI firms" were counted as valid after scoring. Without them, 77 of 101 are right.
-- In the second test one article failed completely, and its 3 facts count as missed. Two articles had been edited slightly on their sites after labelling.
-- Events and sectors are not scored.
-- The model is gpt-oss-20b. On five articles it beat Gemma 4 E4B and Qwen 3.5 9B.
-- The first 39 articles were read in a free Colab session. The first run on GitHub with Groq, on 27 December 2026, read 15 more: 11 worked and added 72 facts, 4 failed on invalid JSON. Those facts have not been scored.
-
-[eval/NOTES.md](eval/NOTES.md) shows a case it still gets wrong.
+Each fact keeps the sentence and the link it came from.
 
 ## How it works
 
@@ -55,6 +38,23 @@ flowchart LR
 
 Every fact has a status (rumoured, announced, in effect, ended), and a date and amount when the article gives them.
 
+The daily run uses GitHub Actions and free services only. The Neo4j load is tested against a real database on every code change. A live Neo4j is not connected yet, so the site reads the JSON files.
+
+## Results
+
+On 15 new articles, with the labels published before the run:
+
+| | |
+| --- | --- |
+| Expected facts it found | 30 of 52 (58%) |
+| Facts it added that are right | 80 of 98 (82%) |
+
+So nearly one fact in five is wrong, and wrong facts are not removed by hand. Claude drafted the labels and the judgements, and no person has checked them yet. Events and sectors are not scored.
+
+- [Test details](eval/RESULTS.md), including an earlier test on other articles
+- [Decisions](DECISIONS.md): the choices, the problems found and what fixed them
+- [Error notes](eval/NOTES.md): a case it still gets wrong
+
 ## Run it
 
 ```bash
@@ -62,7 +62,7 @@ pip install -e .
 export LLM_API_KEY=...        # free Groq key
 newsgraph update --limit 5    # read new articles
 newsgraph sync                # load Neo4j, needs NEO4J_URI, NEO4J_USERNAME and NEO4J_PASSWORD
-newsgraph ask "Who invests in Cognition?"
+newsgraph ask "Who supplies OpenAI?"
 ```
 
 Any OpenAI-compatible server works. For Ollama, set `LLM_BASE_URL=http://localhost:11434/v1` and `LLM_MODEL=gpt-oss:20b`.
@@ -70,8 +70,6 @@ Any OpenAI-compatible server works. For Ollama, set `LLM_BASE_URL=http://localho
 [setup/SETUP.md](setup/SETUP.md) turns on the free daily update. The files in `data/` are the source of truth; Neo4j and the site can be rebuilt from them.
 
 Article text is never stored here. The repository keeps links and quotes of at most 25 words.
-
-[DECISIONS.md](DECISIONS.md) lists the choices, the problems found and what fixed them.
 
 ## Background
 
