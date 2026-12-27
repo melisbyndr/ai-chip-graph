@@ -62,6 +62,10 @@
  "company|Gemini": null,
  "company|Genus": null,
  "company|Giga Computing": null,
+ "company|GitHub": {
+  "description": "American software corporation",
+  "qid": "Q28771536"
+ },
  "company|Google": {
   "description": "American multinational technology company, a subsidiary of Alphabet Inc.",
   "qid": "Q95"
@@ -169,6 +173,11 @@
  },
  "company|xAI": null,
  "organization|ASML": null,
+ "organization|Andon Labs": null,
+ "organization|Bureau of Industry and Security": {
+  "description": "federal law enforcement agency of the United States",
+  "qid": "Q455289"
+ },
  "organization|CERN": {
   "description": "international organization which operates the world's largest particle physics laboratory",
   "qid": "Q42944"
@@ -207,8 +216,17 @@
   "description": "US regional transmission organization",
   "qid": "Q25004450"
  },
+ "organization|Pentagon": {
+  "description": "executive department of the United States federal government",
+  "qid": "Q11209"
+ },
  "organization|PitchBook Data Essential Feed": null,
  "organization|Qwen team": null,
+ "organization|US Department of Commerce": {
+  "description": "U.S. federal executive department overseeing commerce",
+  "qid": "Q503577"
+ },
+ "organization|US bill": null,
  "organization|University of Arizona": {
   "description": "public university in Tucson, Arizona, United States",
   "qid": "Q503419"
@@ -221,6 +239,7 @@
   "description": "cultural region, ancient civilization, and nation in East Asia; mostly refers to the People's Republic of China in political situation and rarely refers to the Republic of China",
   "qid": "Q29520"
  },
+ "place|Data centers in Northern Virginia": null,
  "place|Indonesia": {
   "description": "island country in Southeast Asia and Oceania",
   "qid": "Q252"
@@ -245,5 +264,6 @@
  "place|United States": {
   "description": "country located primarily in North America",
   "qid": "Q30"
- }
+ },
+ "place|data centers outside the United States": null
 }

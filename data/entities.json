@@ -14,6 +14,21 @@
   "first_seen": "2026-12-24",
   "description": "security incident"
  },
+ "event:ai-models-hacked-into-hugging-face": {
+  "name": "AI models hacked into Hugging Face",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "ai models hacked into hugging face"
+  ],
+  "names": {
+   "AI models hacked into Hugging Face": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "security incident"
+ },
  "event:builds-internal-supply-chain-ai-platform": {
   "name": "Builds internal supply chain AI platform",
   "group": "event",
@@ -43,6 +58,21 @@
   },
   "first_seen": "2026-12-25",
   "description": "research result"
+ },
+ "event:designates-anthropic-a-supply-chain-risk-and-strikes-deal-with-openai": {
+  "name": "Designates Anthropic a supply chain risk and strikes deal with OpenAI",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "designates anthropic a supply chain risk and strikes deal with openai"
+  ],
+  "names": {
+   "Designates Anthropic a supply chain risk and strikes deal with OpenAI": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "policy change"
  },
  "event:faces-criminal-charges-in-singapore": {
   "name": "Faces criminal charges in Singapore",
@@ -103,6 +133,21 @@
   },
   "first_seen": "2026-12-25",
   "description": "legal development"
+ },
+ "event:leaves-loophole-for-chinese-ai-firms-to-rent-gpus-in-us": {
+  "name": "Leaves loophole for Chinese AI firms to rent GPUs in US",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "leaves loophole for chinese ai firms to rent gpus in us"
+  ],
+  "names": {
+   "Leaves loophole for Chinese AI firms to rent GPUs in US": 1
+  },
+  "first_seen": "2026-12-24",
+  "description": "policy change"
  },
  "event:lobbies-for-frontier-control-of-ai-market": {
   "name": "Lobbies for frontier control of AI market",
@@ -295,6 +340,20 @@
   },
   "first_seen": "2026-12-26"
  },
+ "group:chinese-ai-firms": {
+  "name": "Chinese AI firms",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "chinese ai firms"
+  ],
+  "names": {
+   "Chinese AI firms": 1
+  },
+  "first_seen": "2026-12-24"
+ },
  "group:data-centers": {
   "name": "data centers",
   "group": "group",
@@ -415,13 +474,13 @@
   "name": "Alibaba",
   "group": "org",
   "types": {
-   "company": 1
+   "company": 2
   },
   "keys": [
    "alibaba"
   ],
   "names": {
-   "Alibaba": 1
+   "Alibaba": 2
   },
   "first_seen": "2026-12-26",
   "description": "Chinese multinational technology company",
@@ -481,17 +540,31 @@
   "sector": "AI applications",
   "sector_asked": 5
  },
+ "org:andon-labs": {
+  "name": "Andon Labs",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "andon labs"
+  ],
+  "names": {
+   "Andon Labs": 1
+  },
+  "first_seen": "2026-12-24"
+ },
  "org:anthropic": {
   "name": "Anthropic",
   "group": "org",
   "types": {
-   "company": 8
+   "company": 10
   },
   "keys": [
    "anthropic"
   ],
   "names": {
-   "Anthropic": 8
+   "Anthropic": 10
   },
   "first_seen": "2026-12-25",
   "description": "American artificial intelligence corporation",
@@ -564,6 +637,22 @@
   "first_seen": "2026-12-22",
   "sector": "other",
   "sector_asked": 5
+ },
+ "org:bureau-of-industry-and-security": {
+  "name": "Bureau of Industry and Security",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "bureau of industry and security"
+  ],
+  "names": {
+   "Bureau of Industry and Security": 1
+  },
+  "first_seen": "2026-12-24",
+  "qid": "Q455289",
+  "description": "federal law enforcement agency of the United States"
  },
  "org:cantor-fitzgerald": {
   "name": "Cantor Fitzgerald",
@@ -978,17 +1067,35 @@
   "sector": "devices",
   "sector_asked": 5
  },
+ "org:github": {
+  "name": "GitHub",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "github"
+  ],
+  "names": {
+   "GitHub": 1
+  },
+  "first_seen": "2026-12-26",
+  "qid": "Q28771536",
+  "description": "American software corporation",
+  "sector_asked": 1,
+  "sector": "other"
+ },
  "org:google": {
   "name": "Google",
   "group": "org",
   "types": {
-   "company": 6
+   "company": 7
   },
   "keys": [
    "google"
   ],
   "names": {
-   "Google": 6
+   "Google": 7
   },
   "first_seen": "2026-12-25",
   "description": "American multinational technology company, a subsidiary of Alphabet Inc.",
@@ -1068,15 +1175,18 @@
   "name": "Hugging Face",
   "group": "org",
   "types": {
-   "organization": 1
+   "organization": 1,
+   "company": 2
   },
   "keys": [
    "hugging face"
   ],
   "names": {
-   "Hugging Face": 1
+   "Hugging Face": 3
   },
-  "first_seen": "2026-12-26"
+  "first_seen": "2026-12-26",
+  "sector_asked": 3,
+  "sector": "AI models"
  },
  "org:inria": {
   "name": "INRIA",
@@ -1312,13 +1422,13 @@
   "name": "Meta",
   "group": "org",
   "types": {
-   "company": 2
+   "company": 3
   },
   "keys": [
    "meta"
   ],
   "names": {
-   "Meta": 2
+   "Meta": 3
   },
   "first_seen": "2026-12-26",
   "sector": "AI models",
@@ -1443,13 +1553,13 @@
   "name": "OpenAI",
   "group": "org",
   "types": {
-   "company": 11
+   "company": 13
   },
   "keys": [
    "openai"
   ],
   "names": {
-   "OpenAI": 11
+   "OpenAI": 13
   },
   "first_seen": "2026-12-25",
   "description": "artificial intelligence company, owner and operator of ChatGPT, ChatGPT Enterprise and OpenAI’s API tools",
@@ -1506,6 +1616,22 @@
   "first_seen": "2026-12-25",
   "sector_asked": 1,
   "sector": "other"
+ },
+ "org:pentagon": {
+  "name": "Pentagon",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "pentagon"
+  ],
+  "names": {
+   "Pentagon": 1
+  },
+  "first_seen": "2026-12-24",
+  "qid": "Q11209",
+  "description": "executive department of the United States federal government"
  },
  "org:pitchbook-data-essential-feed": {
   "name": "PitchBook Data Essential Feed",
@@ -1812,6 +1938,37 @@
   "description": "public university in Tucson, Arizona, United States",
   "qid": "Q503419"
  },
+ "org:us-bill": {
+  "name": "US bill",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "us bill"
+  ],
+  "names": {
+   "US bill": 1
+  },
+  "first_seen": "2026-12-26"
+ },
+ "org:us-department-of-commerce": {
+  "name": "US Department of Commerce",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "commerce department",
+   "us department of commerce"
+  ],
+  "names": {
+   "Commerce Department": 1
+  },
+  "first_seen": "2026-12-24",
+  "qid": "Q503577",
+  "description": "U.S. federal executive department overseeing commerce"
+ },
  "org:vistra": {
   "name": "Vistra",
   "group": "org",
@@ -1947,6 +2104,20 @@
    "Daniel Vogel": 1
   },
   "first_seen": "2026-12-25"
+ },
+ "person:dario-amodei": {
+  "name": "Dario Amodei",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "dario amodei"
+  ],
+  "names": {
+   "Dario Amodei": 1
+  },
+  "first_seen": "2026-12-24"
  },
  "person:david-mills": {
   "name": "David Mills",
@@ -2119,6 +2290,34 @@
   "first_seen": "2026-12-26",
   "description": "cultural region, ancient civilization, and nation in East Asia; mostly refers to the People's Republic of China in political situation and rarely refers to the Republic of China",
   "qid": "Q29520"
+ },
+ "place:data-centers-in-northern-virginia": {
+  "name": "Data centers in Northern Virginia",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "data centers in northern virginia"
+  ],
+  "names": {
+   "Data centers in Northern Virginia": 1
+  },
+  "first_seen": "2026-12-24"
+ },
+ "place:data-centers-outside-the-united-states": {
+  "name": "data centers outside the United States",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "data centers outside the united states"
+  ],
+  "names": {
+   "data centers outside the United States": 1
+  },
+  "first_seen": "2026-12-24"
  },
  "place:indonesia": {
   "name": "Indonesia",
@@ -2359,6 +2558,20 @@
   },
   "first_seen": "2026-12-24"
  },
+ "thing:american-ai-compute": {
+  "name": "American AI compute",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "american ai compute"
+  ],
+  "names": {
+   "American AI compute": 1
+  },
+  "first_seen": "2026-12-24"
+ },
  "thing:anthropic-internal": {
   "name": "Anthropic internal",
   "group": "thing",
@@ -2485,6 +2698,20 @@
   },
   "first_seen": "2026-12-26"
  },
+ "thing:chatgpt-branded-basketball": {
+  "name": "ChatGPT-branded basketball",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "chatgpt branded basketball"
+  ],
+  "names": {
+   "ChatGPT-branded basketball": 1
+  },
+  "first_seen": "2026-12-24"
+ },
  "thing:chatgpt-for-financial-services": {
   "name": "ChatGPT for Financial Services",
   "group": "thing",
@@ -2503,15 +2730,29 @@
   "name": "Claude",
   "group": "thing",
   "types": {
-   "product": 4
+   "product": 5
   },
   "keys": [
    "claude"
   ],
   "names": {
-   "Claude": 4
+   "Claude": 5
   },
   "first_seen": "2026-12-25"
+ },
+ "thing:claude-fable-5": {
+  "name": "Claude Fable 5",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "claude fable 5"
+  ],
+  "names": {
+   "Claude Fable 5": 1
+  },
+  "first_seen": "2026-12-24"
  },
  "thing:claude-opus-4-7": {
   "name": "Claude Opus 4.7",
@@ -2526,6 +2767,20 @@
    "Claude Opus 4.7": 1
   },
   "first_seen": "2026-12-26"
+ },
+ "thing:claude-opus-5": {
+  "name": "Claude Opus 5",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "claude opus 5"
+  ],
+  "names": {
+   "Claude Opus 5": 1
+  },
+  "first_seen": "2026-12-24"
  },
  "thing:claude-opus-5-6": {
   "name": "Claude Opus 5.6",
@@ -3172,6 +3427,20 @@
   },
   "first_seen": "2026-12-25"
  },
+ "thing:gpt-5-2-pro": {
+  "name": "GPT-5.2 Pro",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "gpt 5.2 pro"
+  ],
+  "names": {
+   "GPT-5.2 Pro": 1
+  },
+  "first_seen": "2026-12-24"
+ },
  "thing:gpt-5-5": {
   "name": "GPT 5.5",
   "group": "thing",
@@ -3190,13 +3459,13 @@
   "name": "GPT-6.3 Astra",
   "group": "thing",
   "types": {
-   "product": 2
+   "product": 3
   },
   "keys": [
    "gpt 6.3 astra"
   ],
   "names": {
-   "GPT-6.3 Astra": 2
+   "GPT-6.3 Astra": 3
   },
   "first_seen": "2026-12-26"
  },
@@ -3341,6 +3610,20 @@
    "Kimi K3.1 Pro": 1
   },
   "first_seen": "2026-12-26"
+ },
+ "thing:litert-builds-of-qwen4": {
+  "name": "LiteRT builds of Qwen4",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "litert builds of qwen4"
+  ],
+  "names": {
+   "LiteRT builds of Qwen4": 1
+  },
+  "first_seen": "2026-12-24"
  },
  "thing:llama-3": {
   "name": "Llama 3",
@@ -3711,13 +3994,13 @@
   "name": "Muse Glimmer 1.5",
   "group": "thing",
   "types": {
-   "product": 1
+   "product": 2
   },
   "keys": [
    "muse glimmer 1.5"
   ],
   "names": {
-   "Muse Glimmer 1.5": 1
+   "Muse Glimmer 1.5": 2
   },
   "first_seen": "2026-12-26"
  },
@@ -4006,13 +4289,13 @@
   "name": "Qwen4 35B-A3B",
   "group": "thing",
   "types": {
-   "product": 1
+   "product": 2
   },
   "keys": [
    "qwen4 35b a3b"
   ],
   "names": {
-   "Qwen4 35B-A3B": 1
+   "Qwen4 35B-A3B": 2
   },
   "first_seen": "2026-12-26"
  },
@@ -4057,6 +4340,20 @@
    "RTX 20 series": 1
   },
   "first_seen": "2026-12-26"
+ },
+ "thing:rtx-4090": {
+  "name": "RTX 4090",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "rtx 4090"
+  ],
+  "names": {
+   "RTX 4090": 1
+  },
+  "first_seen": "2026-12-24"
  },
  "thing:sanotts": {
   "name": "sanoTTS",

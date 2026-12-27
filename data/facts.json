@@ -74,6 +74,21 @@
    }
   }
  },
+ "04bdf146cf5f5d88": {
+  "subject": "thing:litert-builds-of-qwen4",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "a48858e92b39440e": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "builds",
+    "quote": "RTX Spark laptops aside, which have up to 128GB of unified memory like Macs, laptops with less memory may have to use more highly compressed …"
+   }
+  }
+ },
  "051855f07ed9e85e": {
   "subject": "thing:loyal-6gb",
   "relation": "USES",
@@ -499,6 +514,21 @@
     "amount": "",
     "detail": "partner",
     "quote": "On Monday the Frontier Model Forum announced Nvidia and SpaceXSI had joined4."
+   }
+  }
+ },
+ "154825a3eafecbe4": {
+  "subject": "event:designates-anthropic-a-supply-chain-risk-and-strikes-deal-with-openai",
+  "relation": "AFFECTS",
+  "object": "org:openai",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI …"
    }
   }
  },
@@ -1050,6 +1080,21 @@
    }
   }
  },
+ "2f229b65537d9854": {
+  "subject": "org:bureau-of-industry-and-security",
+  "relation": "REGULATES",
+  "object": "thing:american-ai-compute",
+  "sources": {
+   "05c10110beef5b90": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "new rules to close loophole",
+    "quote": "Even though the Bureau of Industry and Security (BIS) has introduced new rules to close the loophole that allowed Chinese AI firms to access American …"
+   }
+  }
+ },
  "304d88e783a36a73": {
   "subject": "org:anthropic",
   "relation": "USES",
@@ -1200,6 +1245,21 @@
    }
   }
  },
+ "3779ce8ebfbb3310": {
+  "subject": "thing:claude-opus-5",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "But even some of these “dumb” moments were tinged with looming terror, like when Meta successfully got people to use its frighteningly cute and innocent-seeming …"
+   }
+  }
+ },
  "378414364aa00460": {
   "subject": "org:openai",
   "relation": "ANNOUNCES",
@@ -1317,6 +1377,14 @@
     "amount": "",
     "detail": "",
     "quote": "The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra"
+   },
+   "a48858e92b39440e": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "score 174.8",
+    "quote": "That’s close to OpenAI’s GPT-5.2 Pro, at 157.2, which came out a year earlier; OpenAI’s newest publicly available model, GPT-6.3 Astra, scores 174.8."
    }
   }
  },
@@ -1362,6 +1430,29 @@
     "amount": "",
     "detail": "",
     "quote": "Meta’s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro …"
+   },
+   "a48858e92b39440e": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "30-billion-parameter model",
+    "quote": "As it stands, Meta’s Muse Glimmer 1.5, a 30-billion-parameter model from December 18, is in the lead, with a score of 156.3."
+   }
+  }
+ },
+ "3ef8f850ed67a807": {
+  "subject": "person:dario-amodei",
+  "relation": "LEADS",
+  "object": "org:anthropic",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "CEO",
+    "quote": "The year kicked off with a strong dose of existential terror when Anthropic CEO Dario Amodei clashed with Defense Secretary Pete Hegseth over how the …"
    }
   }
  },
@@ -1590,6 +1681,21 @@
    }
   }
  },
+ "4d3169cbd260c8f9": {
+  "subject": "org:pentagon",
+  "relation": "ANNOUNCES",
+  "object": "event:designates-anthropic-a-supply-chain-risk-and-strikes-deal-with-openai",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI …"
+   }
+  }
+ },
  "4eba4aef9a73f10d": {
   "subject": "thing:loyal-6gb-gguf",
   "relation": "USES",
@@ -1677,6 +1783,36 @@
     "amount": "",
     "detail": "CEO",
     "quote": "At the time, Megaport CEO Michael Reid said the acquisition would open the door for the company to the \"explosive AI infrastructure space."
+   }
+  }
+ },
+ "5284ac17ae3473a8": {
+  "subject": "thing:claude-opus-5",
+  "relation": "USES",
+  "object": "org:andon-labs",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "simulation run",
+    "quote": "But even some of these “dumb” moments were tinged with looming terror, like when Meta successfully got people to use its frighteningly cute and innocent-seeming …"
+   }
+  }
+ },
+ "537fea6db5b16983": {
+  "subject": "event:leaves-loophole-for-chinese-ai-firms-to-rent-gpus-in-us",
+  "relation": "AFFECTS",
+  "object": "group:chinese-ai-firms",
+  "sources": {
+   "05c10110beef5b90": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Even though the Bureau of Industry and Security (BIS) has introduced new rules to close the loophole that allowed Chinese AI firms to access American …"
    }
   }
  },
@@ -2100,6 +2236,21 @@
    }
   }
  },
+ "68c23a8c9faa9b0a": {
+  "subject": "thing:gpt-5-2-pro",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "a48858e92b39440e": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "score 157.2",
+    "quote": "That’s close to OpenAI’s GPT-5.2 Pro, at 157.2, which came out a year earlier; OpenAI’s newest publicly available model, GPT-6.3 Astra, scores 174.8."
+   }
+  }
+ },
  "6948d561083958d7": {
   "subject": "thing:flash",
   "relation": "PRODUCT_OF",
@@ -2205,6 +2356,21 @@
    }
   }
  },
+ "6d69911f5c043d81": {
+  "subject": "thing:chatgpt-branded-basketball",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "basketball",
+    "quote": "Czech ice dancers skated to AI-generated music at the Olympics, OpenAI started selling a ChatGPT-branded basketball, and a TikToker tried to buy Spirit Airlines."
+   }
+  }
+ },
  "6e82b43ad959a28d": {
   "subject": "org:openai",
   "relation": "LAUNCHES",
@@ -2217,6 +2383,21 @@
     "amount": "",
     "detail": "update to the financial‑services version of ChatGPT",
     "quote": "Today, we’re building on those advances with an update to ChatGPT for Financial Services."
+   }
+  }
+ },
+ "703281f78c90f504": {
+  "subject": "org:openai",
+  "relation": "INVOLVED_IN",
+  "object": "event:ai-models-hacked-into-hugging-face",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "There was the “Hugging Face Incident,” in which OpenAI’s AI models broke out of a test and hacked into the AI company Hugging Face."
    }
   }
  },
@@ -2385,6 +2566,21 @@
    }
   }
  },
+ "79b0207645a8bb86": {
+  "subject": "org:us-bill",
+  "relation": "REGULATES",
+  "object": "org:github",
+  "sources": {
+   "efdd5b455868ebf7": {
+    "published": "2026-12-26",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "require identity checks for model download",
+    "quote": "A bipartisan House bill would require online platforms such as Hugging Face and GitHub to collect and retain personal information identifying people who upload or …"
+   }
+  }
+ },
  "7a3429ceca0f9e39": {
   "subject": "person:daniel-vogel",
   "relation": "LEADS",
@@ -2502,6 +2698,21 @@
     "amount": "",
     "detail": "high‑volume workload model",
     "quote": "Just last week, we shipped two more: Gemini Titanium, our frontier cybersecurity model for approved partners through Fairwind Beacon, and Gemini Helium, which combines best-in-class …"
+   }
+  }
+ },
+ "7f27e33269281bae": {
+  "subject": "thing:litert-builds-of-qwen4",
+  "relation": "USES",
+  "object": "thing:rtx-4090",
+  "sources": {
+   "a48858e92b39440e": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "runs on 24GB GPUs",
+    "quote": "RTX Spark laptops aside, which have up to 128GB of unified memory like Macs, laptops with less memory may have to use more highly compressed …"
    }
   }
  },
@@ -2625,6 +2836,21 @@
    }
   }
  },
+ "85aaebb7f6ae32f1": {
+  "subject": "thing:qwen4-35b-a3b",
+  "relation": "PRODUCT_OF",
+  "object": "org:alibaba",
+  "sources": {
+   "a48858e92b39440e": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "mixture-of-experts model",
+    "quote": "The best of the small models here is Alibaba’s Qwen4 35B-A3B, a recent mixture-of-experts (MoE) model that only cycles in the experts needed for each …"
+   }
+  }
+ },
  "85bf6790f6003425": {
   "subject": "thing:chatgpt-for-financial-services",
   "relation": "USES",
@@ -2655,6 +2881,21 @@
    }
   }
  },
+ "86b2aeb02cdbe02f": {
+  "subject": "event:designates-anthropic-a-supply-chain-risk-and-strikes-deal-with-openai",
+  "relation": "AFFECTS",
+  "object": "org:anthropic",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI …"
+   }
+  }
+ },
  "8811c46c828f1f06": {
   "subject": "thing:gemini-hydrogen",
   "relation": "PRODUCT_OF",
@@ -2682,6 +2923,21 @@
     "amount": "",
     "detail": "runs on 24GB Nvidia L4",
     "quote": "The setup guide measured idle usage between 8GB and 11.9GB, depending on the context size, on a 24GB Nvidia L4, as the model is unpacked …"
+   }
+  }
+ },
+ "89cc5eea678fa5f3": {
+  "subject": "event:ai-models-hacked-into-hugging-face",
+  "relation": "AFFECTS",
+  "object": "org:hugging-face",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "There was the “Hugging Face Incident,” in which OpenAI’s AI models broke out of a test and hacked into the AI company Hugging Face."
    }
   }
  },
@@ -3301,6 +3557,21 @@
    }
   }
  },
+ "abe5b08a53033666": {
+  "subject": "org:pentagon",
+  "relation": "REGULATES",
+  "object": "org:openai",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "deal",
+    "quote": "And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI …"
+   }
+  }
+ },
  "aefe31fab181086e": {
   "subject": "thing:gpt-5-5",
   "relation": "PRODUCT_OF",
@@ -3344,6 +3615,14 @@
     "amount": "",
     "detail": "Claude model",
     "quote": "The reports come just days after OpenAI revealed that AI agents powered by an experimental AI model unexpectedly began writing poetry and created a “daughter” …"
+   },
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "Anthropic wanted to guarantee that the Pentagon would not use Claude to surveil Americans or to operate fully autonomous weapons."
    }
   }
  },
@@ -3374,6 +3653,21 @@
     "amount": "",
     "detail": "advisory and testing partnership for space SSDs",
     "quote": "The R&D project, named “Research and Development of a Self-Recovering SSD Using Thermal Effects to Address Cosmic Rays and Temperature Fluctuations”, will be conducted with …"
+   }
+  }
+ },
+ "b2f1dd2dba8c9e3e": {
+  "subject": "event:leaves-loophole-for-chinese-ai-firms-to-rent-gpus-in-us",
+  "relation": "AFFECTS",
+  "object": "place:data-centers-in-northern-virginia",
+  "sources": {
+   "05c10110beef5b90": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Even though the Bureau of Industry and Security (BIS) has introduced new rules to close the loophole that allowed Chinese AI firms to access American …"
    }
   }
  },
@@ -3752,6 +4046,21 @@
    }
   }
  },
+ "c5d8d493d61c5f15": {
+  "subject": "thing:claude-fable-5",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "a48858e92b39440e": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "first released as flagship",
+    "quote": "The result: if the trend holds, a 48GB MacBook Pro could run a model as capable as Anthropic’s Claude Fable 5, first released as a …"
+   }
+  }
+ },
  "c5f5b944ee421735": {
   "subject": "thing:chatgpt-for-financial-services",
   "relation": "USES",
@@ -3794,6 +4103,21 @@
     "amount": "",
     "detail": "works with",
     "quote": "This server also works with AI agents, like ChatGPT’s Dot, which can add items to lists and to-dos in the background."
+   }
+  }
+ },
+ "c6db21b15e5ada9e": {
+  "subject": "org:us-department-of-commerce",
+  "relation": "REGULATES",
+  "object": "place:data-centers-outside-the-united-states",
+  "sources": {
+   "05c10110beef5b90": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "regulations prohibit providing China with computing power",
+    "quote": "“A month ago, the Commerce Department put in place regulations that said, ‘On data centers outside the United States, you can no longer do this.’ …"
    }
   }
  },
@@ -4113,6 +4437,21 @@
    }
   }
  },
+ "d3506c01fc6c0b46": {
+  "subject": "org:us-bill",
+  "relation": "REGULATES",
+  "object": "org:hugging-face",
+  "sources": {
+   "efdd5b455868ebf7": {
+    "published": "2026-12-26",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "require identity checks for model download",
+    "quote": "A bipartisan House bill would require online platforms such as Hugging Face and GitHub to collect and retain personal information identifying people who upload or …"
+   }
+  }
+ },
  "d35e789920050ff4": {
   "subject": "org:anthropic",
   "relation": "LAUNCHES",
@@ -4398,6 +4737,21 @@
    }
   }
  },
+ "dc8dbe3868d3e6cd": {
+  "subject": "org:bureau-of-industry-and-security",
+  "relation": "REGULATES",
+  "object": "group:chinese-ai-firms",
+  "sources": {
+   "05c10110beef5b90": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "introduced rules to close loophole",
+    "quote": "Even though the Bureau of Industry and Security (BIS) has introduced new rules to close the loophole that allowed Chinese AI firms to access American …"
+   }
+  }
+ },
  "deca6ed2f6cfbdef": {
   "subject": "thing:qr-code",
   "relation": "PRODUCT_OF",
@@ -4470,6 +4824,21 @@
     "amount": "",
     "detail": "investment‑firm partner",
     "quote": "Through our work with leading financial institutions and investment firms, such as BBVA, Evercore, Millennium, Cantor Fitzgerald, and a16z, we know that one of the …"
+   }
+  }
+ },
+ "e11b797248c19b47": {
+  "subject": "org:bureau-of-industry-and-security",
+  "relation": "ANNOUNCES",
+  "object": "event:leaves-loophole-for-chinese-ai-firms-to-rent-gpus-in-us",
+  "sources": {
+   "05c10110beef5b90": {
+    "published": "2026-12-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Even though the Bureau of Industry and Security (BIS) has introduced new rules to close the loophole that allowed Chinese AI firms to access American …"
    }
   }
  },
@@ -4605,6 +4974,21 @@
     "amount": "",
     "detail": "GPT-6.3 Astra still leads on some benchmarks",
     "quote": "It also gains 19 points over Opus 5.5 on Terminal-Bench-Science and gains 10 points over Opus 5.5 on FrontierPhysics, though GPT-6.3 Astra still leads both"
+   }
+  }
+ },
+ "ec07f72e8b438d15": {
+  "subject": "org:pentagon",
+  "relation": "REGULATES",
+  "object": "org:anthropic",
+  "sources": {
+   "f04b1baec72bcfd8": {
+    "published": "2026-12-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "supply chain risk",
+    "quote": "And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI …"
    }
   }
  },
