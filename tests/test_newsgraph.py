@@ -401,3 +401,20 @@ def test_invalid_json_is_asked_again_in_another_way(monkeypatch):
     monkeypatch.setattr(llm.time, "sleep", lambda s: None)
     assert llm.Client(key="x").ask("s", "u", Extraction).facts == []
     assert [b["seed"] for b in sent] == [7, 7, 8, 9]
+
+
+def test_a_fact_a_person_removed_leaves_and_stays_out(tmp_path):
+    rows = [{"subject": "Quill GPU", "relation": "PRODUCT_OF", "object": "Nvidia", "status": "in_effect", "day": None,
+             "amount": "", "detail": "", "evidence": ["Nvidia said so."]},
+            {"subject": "Lumen Cloud", "relation": "USES", "object": "Quill GPU", "status": "in_effect", "day": None,
+             "amount": "", "detail": "", "evidence": ["Lumen uses it."]}]
+    store = Store(tmp_path, aliases=None, removed=None)
+    store.add(article(), ENTITIES, rows)
+    store.save()
+    wrong = next(f for f in store.facts.values() if f["relation"] == "PRODUCT_OF")
+    listed = tmp_path / "removed.toml"
+    listed.write_text(f'[[fact]]\nsubject = "{wrong["subject"]}"\nrelation = "PRODUCT_OF"\nobject = "{wrong["object"]}"\n')
+    store = Store(tmp_path, aliases=None, removed=listed)
+    assert [f["relation"] for f in store.facts.values()] == ["USES"]
+    assert store.add(article("a2"), ENTITIES, rows) == (0, 1)
+    assert [f["relation"] for f in store.facts.values()] == ["USES"]

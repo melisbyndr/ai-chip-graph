@@ -1,0 +1,9 @@
+# Facts a person found to be wrong. They leave the graph and are not added again.
+# subject and object are the ids in data/entities.json.
+
+[[fact]]
+subject = "thing:claude-opus-5"
+relation = "PRODUCT_OF"
+object = "org:openai"
+reason = "Claude Opus 5 is made by Anthropic. The saved part of the sentence names neither."
+removed = 2026-12-27

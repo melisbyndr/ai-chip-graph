@@ -30,12 +30,19 @@ def short(quote: str) -> str:
     return " ".join(words[:QUOTE_WORDS]) + (" …" if len(words) > QUOTE_WORDS else "")
 
 
+def fact_id(subject: str, relation: str, target: str) -> str:
+    return sha256(f"{subject}|{relation}|{target}".encode()).hexdigest()[:16]
+
+
 class Store:
-    def __init__(self, folder="data", aliases="config/aliases.toml", lookup=None):
+    def __init__(self, folder="data", aliases="config/aliases.toml", lookup=None, removed="config/removed.toml"):
         self.folder, self.lookup = Path(folder), lookup
         self.entities = self._read("entities.json")
         self.facts = self._read("facts.json")
         self.articles = self._read("articles.json")
+        wrong = tomllib.loads(Path(removed).read_text(encoding="utf8")) if removed and Path(removed).exists() else {}
+        self.removed = {fact_id(f["subject"], f["relation"], f["object"]) for f in wrong.get("fact", [])}
+        self.facts = {i: f for i, f in self.facts.items() if i not in self.removed}
         table = tomllib.loads(Path(aliases).read_text(encoding="utf8")) if aliases and Path(aliases).exists() else {}
         self.countries = {key(a, "org"): name for a, name in table.pop("country", {}).items()}
         self.countries |= {key(a, "org"): name for a, name in table.get("place", {}).items()}
@@ -124,7 +131,9 @@ class Store:
                 continue
             if ALL_RELATIONS[fact["relation"]].symmetric:
                 s, o = sorted((s, o))
-            fid = sha256(f"{s}|{fact['relation']}|{o}".encode()).hexdigest()[:16]
+            fid = fact_id(s, fact["relation"], o)
+            if fid in self.removed:
+                continue
             record = self.facts.setdefault(fid, {"subject": s, "relation": fact["relation"], "object": o, "sources": {}})
             if article.id in record["sources"]:
                 continue

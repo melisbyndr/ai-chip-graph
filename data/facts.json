@@ -1290,21 +1290,6 @@
    }
   }
  },
- "3779ce8ebfbb3310": {
-  "subject": "thing:claude-opus-5",
-  "relation": "PRODUCT_OF",
-  "object": "org:openai",
-  "sources": {
-   "f04b1baec72bcfd8": {
-    "published": "2026-12-24",
-    "status": "in_effect",
-    "day": null,
-    "amount": "",
-    "detail": "model",
-    "quote": "But even some of these “dumb” moments were tinged with looming terror, like when Meta successfully got people to use its frighteningly cute and innocent-seeming …"
-   }
-  }
- },
  "378414364aa00460": {
   "subject": "org:openai",
   "relation": "ANNOUNCES",

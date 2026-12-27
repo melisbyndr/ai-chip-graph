@@ -43,12 +43,13 @@ What we decided while building this, which problems we found and what we did abo
 | Dropping `USES` between a maker and its own product also drops true facts | Google `USES` BigQuery | Kept, because it also stops invented ones | Open |
 | Groq sometimes refuses its own answer as invalid JSON | 3 articles in a row in the first run on GitHub | Ask again with another seed, up to three times; before, the same request was repeated | Local tests only |
 | The daily run installed the newest version of every library | A hijacked release could read the API key | Exact versions with checksums in `requirements.lock`, at least two weeks old when chosen. Actions are pinned to a commit | Runs on GitHub |
+| A wrong fact reached the published graph | Claude Opus 5 `PRODUCT_OF` OpenAI, and the saved part of the sentence names neither | Removed by hand on 27 December. `config/removed.toml` lists such facts, and the daily run does not add them again. Why the check let it through is still open | Local tests, and the published graph |
 | Free daily limits | A report of 100 requests a day on Groq, next to 200,000 tokens | 15 articles a day | The first run used 154,000 tokens |
 
 ## What has run where
 
 - With a real model: the whole reader on 39 articles, events included. The sector step ran on the companies of that graph.
-- The published graph was rebuilt from those saved answers with the current merging rules, without new model calls or edits by hand.
+- The published graph was rebuilt from those saved answers with the current merging rules, without new model calls or edits by hand. Since 27 December, facts listed in `config/removed.toml` are taken out.
 - On a real Neo4j: loading twice changes nothing, new articles add facts, a removed fact disappears.
 - On GitHub with Groq: 15 articles in 16 minutes and 154,000 of the 200,000 free tokens a day. 11 worked, 4 failed on invalid JSON.
 - On Neo4j Aura: first load on 27 December 2026 with 352 facts, 306 names and 49 articles.
