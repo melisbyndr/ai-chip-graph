@@ -506,6 +506,22 @@
   "sector_asked": 2,
   "sector": "cloud and data centers"
  },
+ "org:amazon-prime-video": {
+  "name": "Amazon Prime Video",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "amazon prime video"
+  ],
+  "names": {
+   "Amazon Prime Video": 1
+  },
+  "first_seen": "2026-12-27",
+  "sector_asked": 1,
+  "sector": "other"
+ },
  "org:amd": {
   "name": "AMD",
   "group": "org",
@@ -1323,6 +1339,24 @@
   "first_seen": "2026-12-24",
   "sector_asked": 1
  },
+ "org:lg": {
+  "name": "LG",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "lg"
+  ],
+  "names": {
+   "LG": 1
+  },
+  "first_seen": "2026-12-27",
+  "qid": "Q136778",
+  "description": "South Korean multinational conglomerate",
+  "sector_asked": 2,
+  "sector": "devices"
+ },
  "org:loyal-ai": {
   "name": "Loyal AI",
   "group": "org",
@@ -1775,13 +1809,13 @@
   "name": "Samsung",
   "group": "org",
   "types": {
-   "company": 2
+   "company": 3
   },
   "keys": [
    "samsung"
   ],
   "names": {
-   "Samsung": 2
+   "Samsung": 3
   },
   "first_seen": "2026-12-24",
   "description": "South Korean multinational conglomerate",
@@ -2684,6 +2718,20 @@
   },
   "first_seen": "2026-12-24"
  },
+ "thing:c6": {
+  "name": "C6",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "c6"
+  ],
+  "names": {
+   "C6": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "thing:chatgpt": {
   "name": "ChatGPT",
   "group": "thing",
@@ -3427,6 +3475,20 @@
   },
   "first_seen": "2026-12-25"
  },
+ "thing:glare-free-coating": {
+  "name": "Glare Free coating",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "glare free coating"
+  ],
+  "names": {
+   "Glare Free coating": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "thing:gpt-5-2-pro": {
   "name": "GPT-5.2 Pro",
   "group": "thing",
@@ -3524,6 +3586,20 @@
    "Hackintosh": 1
   },
   "first_seen": "2026-12-24"
+ },
+ "thing:hdr10-advanced-content": {
+  "name": "HDR10+ Advanced content",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "hdr10+ advanced content"
+  ],
+  "names": {
+   "HDR10+ Advanced content": 1
+  },
+  "first_seen": "2026-12-27"
  },
  "thing:hpe-spaceborne-computer-2-system": {
   "name": "HPE Spaceborne Computer-2 system",
@@ -4201,6 +4277,20 @@
   },
   "first_seen": "2026-12-24"
  },
+ "thing:primary-rgb-tandem-oled-panel": {
+  "name": "Primary RGB Tandem OLED panel",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "primary rgb tandem oled panel"
+  ],
+  "names": {
+   "Primary RGB Tandem OLED panel": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "thing:pro": {
   "name": "Pro",
   "group": "thing",
@@ -4313,6 +4403,20 @@
   },
   "first_seen": "2026-12-24"
  },
+ "thing:r95h": {
+  "name": "R95H",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "r95h"
+  ],
+  "names": {
+   "R95H": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "thing:rare-earth-administration-regulations": {
   "name": "Rare Earth Administration Regulations",
   "group": "thing",
@@ -4355,6 +4459,20 @@
   },
   "first_seen": "2026-12-24"
  },
+ "thing:s90h": {
+  "name": "S90H",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "s90h"
+  ],
+  "names": {
+   "S90H": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "thing:sanotts": {
   "name": "sanoTTS",
   "group": "thing",
@@ -4396,6 +4514,20 @@
    "Siri AI": 1
   },
   "first_seen": "2026-12-24"
+ },
+ "thing:solar-cell-remote": {
+  "name": "Solar Cell remote",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "solar cell remote"
+  ],
+  "names": {
+   "Solar Cell remote": 1
+  },
+  "first_seen": "2026-12-27"
  },
  "thing:spanner": {
   "name": "Spanner",
@@ -4566,5 +4698,19 @@
    "Voxtral": 1
   },
   "first_seen": "2026-12-22"
+ },
+ "thing:woled-display": {
+  "name": "WOLED display",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "woled display"
+  ],
+  "names": {
+   "WOLED display": 1
+  },
+  "first_seen": "2026-12-27"
  }
 }

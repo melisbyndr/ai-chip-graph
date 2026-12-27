@@ -15,6 +15,7 @@
   "description": "American multinational technology company",
   "qid": "Q3884"
  },
+ "company|Amazon Prime Video": null,
  "company|Ampixa Labs": null,
  "company|Anthropic": {
   "description": "American artificial intelligence corporation",
@@ -91,6 +92,10 @@
  "company|Kodak": {
   "description": "American company",
   "qid": "Q486269"
+ },
+ "company|LG": {
+  "description": "South Korean multinational conglomerate",
+  "qid": "Q136778"
  },
  "company|LSEG": {
   "description": "British multinational stock exchange and financial information company located in City of London, United Kingdom",

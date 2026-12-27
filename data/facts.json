@@ -119,6 +119,21 @@
    }
   }
  },
+ "06d9ff9f06b0dad2": {
+  "subject": "thing:woled-display",
+  "relation": "PRODUCT_OF",
+  "object": "org:samsung",
+  "sources": {
+   "6b97c39ffa1bb0c9": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "While Samsung never confirms exactly which panel it uses in each of its OLED sets, it seems that this model uses a standard WOLED display, …"
+   }
+  }
+ },
  "0700e26f3ca44b83": {
   "subject": "org:anthropic",
   "relation": "PARTNERS_WITH",
@@ -529,6 +544,21 @@
     "amount": "",
     "detail": "",
     "quote": "And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI …"
+   }
+  }
+ },
+ "15ff75570ddf7faf": {
+  "subject": "thing:primary-rgb-tandem-oled-panel",
+  "relation": "PRODUCT_OF",
+  "object": "org:lg",
+  "sources": {
+   "6b97c39ffa1bb0c9": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "While Samsung never confirms exactly which panel it uses in each of its OLED sets, it seems that this model uses a standard WOLED display, …"
    }
   }
  },
@@ -957,6 +987,21 @@
     "amount": "",
     "detail": "virtual‑machine agent versus local agent model",
     "quote": "The crux of Lyu’s new vision for Rabbit is that local agents, running on your device with access to your files, are cheaper, more private, …"
+   }
+  }
+ },
+ "27ef1ca993d48685": {
+  "subject": "thing:c6",
+  "relation": "PRODUCT_OF",
+  "object": "org:lg",
+  "sources": {
+   "6b97c39ffa1bb0c9": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "award-winning OLED TV",
+    "quote": "While we’re eager to find out if the 48-inch S90H is a good TV in its own right, we also need to find out how …"
    }
   }
  },
@@ -1798,6 +1843,21 @@
     "amount": "",
     "detail": "simulation run",
     "quote": "But even some of these “dumb” moments were tinged with looming terror, like when Meta successfully got people to use its frighteningly cute and innocent-seeming …"
+   }
+  }
+ },
+ "5307d111dc03c3cc": {
+  "subject": "thing:glare-free-coating",
+  "relation": "PRODUCT_OF",
+  "object": "org:samsung",
+  "sources": {
+   "6b97c39ffa1bb0c9": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Samsung has applied its Glare Free coating to the panel, which gives it a matte finish, effectively combating reflections and glare from intrusive ambient light."
    }
   }
  },
@@ -3429,6 +3489,21 @@
    }
   }
  },
+ "a29f519c611d094b": {
+  "subject": "org:samsung",
+  "relation": "LAUNCHES",
+  "object": "thing:s90h",
+  "sources": {
+   "6b97c39ffa1bb0c9": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "original launch price £1399 / $1600 / AU$2399",
+    "quote": "Originally launched at £1399 / $1600 / AU$2399, the 48-inch S90H has seen significant discounts throughout the year."
+   }
+  }
+ },
  "a44a0529d2d0a01a": {
   "subject": "thing:starlink",
   "relation": "PRODUCT_OF",
@@ -3698,6 +3773,21 @@
     "amount": "",
     "detail": "open‑weight 7‑billion‑parameter model",
     "quote": "Open-weight models (e.g., Mistral 7B) are Apache 2.0 licensed for research/individual use; while commercial deployments require a Mistral license with separate terms for derivatives and …"
+   }
+  }
+ },
+ "b4e74f81f2dd2f28": {
+  "subject": "thing:solar-cell-remote",
+  "relation": "PRODUCT_OF",
+  "object": "org:samsung",
+  "sources": {
+   "6b97c39ffa1bb0c9": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Included in the box are the same two remotes that we’ve come to expect from Samsung sets; those being a button-heavy “traditional” remote, and Samsung’s …"
    }
   }
  },
@@ -4193,6 +4283,21 @@
     "amount": "",
     "detail": "AI model‑hosting dashboard",
     "quote": "The Mistral Studio dashboard offers detailed tracking of API usage, including metrics for calls, endpoints, and user activity."
+   }
+  }
+ },
+ "c9450dbad591d425": {
+  "subject": "thing:hdr10-advanced-content",
+  "relation": "PRODUCT_OF",
+  "object": "org:amazon-prime-video",
+  "sources": {
+   "6b97c39ffa1bb0c9": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Amazon Prime Video is the only current service to feature dedicated HDR10+ Advanced content at the time of writing, with more services expected to adopt …"
    }
   }
  },
@@ -4992,6 +5097,21 @@
    }
   }
  },
+ "eca874fc7d565dcb": {
+  "subject": "thing:r95h",
+  "relation": "PRODUCT_OF",
+  "object": "org:samsung",
+  "sources": {
+   "6b97c39ffa1bb0c9": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "While Samsung seems to be pouring its efforts into massive TVs – take its gargantuan 130-inch R95H TV, for example – it's easy to overlook …"
+   }
+  }
+ },
  "eec5461b89ca2b4b": {
   "subject": "thing:company-screeners",
   "relation": "PRODUCT_OF",
@@ -5163,6 +5283,21 @@
     "amount": "",
     "detail": "requires Nvidia GPUs",
     "quote": "Luckily, on Windows or Linux, this model will work with Nvidia cards from the RTX 20 series on up with sufficient memory."
+   }
+  }
+ },
+ "f6577f4810271a47": {
+  "subject": "thing:s90h",
+  "relation": "PRODUCT_OF",
+  "object": "org:samsung",
+  "sources": {
+   "6b97c39ffa1bb0c9": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Originally launched at £1399 / $1600 / AU$2399, the 48-inch S90H has seen significant discounts throughout the year."
    }
   }
  },
