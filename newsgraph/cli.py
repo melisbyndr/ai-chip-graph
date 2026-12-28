@@ -1,4 +1,4 @@
-"""newsgraph update | sync | ask"""
+"""newsgraph update | backfill | sync | ask"""
 from __future__ import annotations
 
 import argparse
@@ -110,6 +110,14 @@ def update(args):
         raise SystemExit("Every article failed. Check the model settings.")
 
 
+def backfill(args):
+    from .backfill import load
+    store = Store(args.data)
+    print(json.dumps(load(args.file, store)))
+    store.save()
+    publish(store, args.site)
+
+
 def sync(args):
     from .neo4j_sync import sync as load
     uri = os.getenv("NEO4J_URI")
@@ -138,6 +146,10 @@ def main():
     p.add_argument("--site", default="docs/graph.json")
     p.add_argument("--trace", help="also save article text and raw output here; keep it private")
     p.set_defaults(run=update)
+    p = commands.add_parser("backfill", help="load a file of facts from older news")
+    p.add_argument("file")
+    p.add_argument("--site", default="docs/graph.json")
+    p.set_defaults(run=backfill)
     commands.add_parser("sync", help="load the graph into Neo4j").set_defaults(run=sync)
     p = commands.add_parser("ask", help="answer a question from the graph")
     p.add_argument("question")

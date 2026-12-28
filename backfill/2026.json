@@ -1,0 +1,2360 @@
+{
+ "reader": "claude-opus-5-6",
+ "types": {
+  "42 US state attorneys general": "group",
+  "AI chatbot subscribers": "group",
+  "AMD": "company",
+  "AMD Helios": "product",
+  "AWS": "company",
+  "Alibaba": "company",
+  "Amazon": "company",
+  "Amplify": "company",
+  "Andrew Feldman": "person",
+  "Anthropic": "company",
+  "Arm": "company",
+  "Arm AGI CPU": "product",
+  "Arthur Mensch": "person",
+  "Assured Robot Intelligence": "company",
+  "Atreides Management": "company",
+  "BNP Paribas": "company",
+  "Blackwell": "product",
+  "Borlänge": "place",
+  "Bpifrance": "company",
+  "Bruyères-le-Châtel": "place",
+  "ByteDance": "company",
+  "CS-3": "product",
+  "California Attorney General": "organization",
+  "Caterpillar": "company",
+  "Cerebras": "company",
+  "Charlie Holtz": "person",
+  "China": "place",
+  "Chris Zhu": "person",
+  "Cisco Investments": "company",
+  "Claude": "product",
+  "Claude Fable 5.1": "product",
+  "Claude Mythos 5.1": "product",
+  "Claude Opus 4.6": "product",
+  "Claude Opus 5.6": "product",
+  "Claude Sonnet 5.6": "product",
+  "Conductor": "company",
+  "CoreWeave": "company",
+  "Crédit Agricole CIB": "company",
+  "DeepSeek": "company",
+  "DeepSeek V4 Flash": "product",
+  "DeepSeek V4 Pro": "product",
+  "Dell Technologies Capital": "company",
+  "Deutsche Telekom": "company",
+  "Digital Realty": "company",
+  "EPYC": "product",
+  "Eclairion": "company",
+  "EcoDataCenter": "company",
+  "Epic Microsystems": "company",
+  "Etched": "company",
+  "Federal Trade Commission": "organization",
+  "Fidelity Management & Research": "company",
+  "FuriosaAI": "company",
+  "GB300": "product",
+  "GPT-5.5": "product",
+  "GPT-5.6": "product",
+  "GPT-5.6 Luna": "product",
+  "GPT-5.6 Sol": "product",
+  "GPT-5.6 Terra": "product",
+  "Gavin Uberti": "person",
+  "Gemini 3.5 Flash": "product",
+  "Gemini 3.5 Flash Cyber": "product",
+  "Gemini 3.5 Flash-Lite": "product",
+  "Gemini 3.6 Flash": "product",
+  "Gemini 4 Hydrogen": "product",
+  "Gemini 4 Neon": "product",
+  "Gemini Carbon": "product",
+  "Gemini Omni": "product",
+  "General Atlantic": "company",
+  "General Catalyst": "company",
+  "Google": "company",
+  "Google DeepMind": "company",
+  "Grace Blackwell": "product",
+  "HSBC": "company",
+  "Hiro Finance": "company",
+  "Hugging Face": "company",
+  "Humain": "company",
+  "Infinity": "company",
+  "Instinct": "product",
+  "Instinct MI400": "product",
+  "Intel Capital": "company",
+  "Jensen Huang": "person",
+  "Kentucky": "place",
+  "Kria AI": "product",
+  "Krishna Rangasayee": "person",
+  "La Banque Postale": "company",
+  "Lambda": "company",
+  "Lee Jae Myung": "person",
+  "Les Ulis": "place",
+  "Maginfra": "company",
+  "Meta": "company",
+  "Michael Intrator": "person",
+  "Microsoft": "company",
+  "Mistral": "company",
+  "Mistral 5 Flash": "product",
+  "Mistral 5 Nano": "product",
+  "Moltbook": "company",
+  "National Growth Fund": "organization",
+  "Natixis CIB": "company",
+  "Nebius": "company",
+  "New Matrix": "company",
+  "Nscale": "company",
+  "Nvidia": "company",
+  "Olix": "company",
+  "OnePWR Solutions": "company",
+  "OpenAI": "company",
+  "OpenRouter": "company",
+  "Opus 5.5": "product",
+  "Oracle": "company",
+  "PSG Equity": "company",
+  "Pentagon": "organization",
+  "Peter Thiel": "person",
+  "Poolside": "company",
+  "Pyeongtaek": "place",
+  "Qualcomm": "company",
+  "RNGD": "product",
+  "RTX Pro 5500": "product",
+  "Restive": "company",
+  "Ribbit": "company",
+  "Rodrigo Liang": "person",
+  "Ryzen AI Embedded X100": "product",
+  "SK hynix": "company",
+  "SN50": "product",
+  "SambaNova": "company",
+  "Samsung": "company",
+  "Sarah Friar": "person",
+  "Scaleup Europe Fund": "company",
+  "Seligman Ventures": "company",
+  "SiFive": "company",
+  "SiMa.ai": "company",
+  "Sohu": "product",
+  "South Korea": "place",
+  "Sovereign AI Fund": "organization",
+  "SpaceX": "company",
+  "SpaceXAI": "company",
+  "Stripe": "company",
+  "Stripes": "company",
+  "TPU": "product",
+  "TSMC": "company",
+  "Tencent": "company",
+  "TeraWulf": "company",
+  "Touring Capital": "company",
+  "Trainium": "product",
+  "US Department of Commerce": "organization",
+  "Vera Rubin": "product",
+  "Vineland": "place",
+  "Vultr": "company",
+  "Wayve": "company",
+  "West Virginia": "place",
+  "regional cloud providers": "group",
+  "xAI": "company"
+ },
+ "events": {
+  "Discloses $895.4 billion in compute and infrastructure commitments": "financial result",
+  "Will lease Vera Rubin systems and keep ownership instead of selling them": "policy change"
+ },
+ "sectors": {
+  "AWS": "cloud and data centers",
+  "Amplify": "investment",
+  "Arm": "chip design",
+  "Assured Robot Intelligence": "robotics and vehicles",
+  "Atreides Management": "investment",
+  "BNP Paribas": "investment",
+  "Bpifrance": "investment",
+  "Cerebras": "chip design",
+  "Cisco Investments": "investment",
+  "Conductor": "AI applications",
+  "CoreWeave": "cloud and data centers",
+  "Crédit Agricole CIB": "investment",
+  "Dell Technologies Capital": "investment",
+  "Digital Realty": "cloud and data centers",
+  "Eclairion": "cloud and data centers",
+  "EcoDataCenter": "cloud and data centers",
+  "Etched": "chip design",
+  "Fidelity Management & Research": "investment",
+  "FuriosaAI": "chip design",
+  "General Atlantic": "investment",
+  "General Catalyst": "investment",
+  "HSBC": "investment",
+  "Hiro Finance": "AI applications",
+  "Humain": "cloud and data centers",
+  "Intel Capital": "investment",
+  "La Banque Postale": "investment",
+  "Lambda": "cloud and data centers",
+  "Microsoft": "cloud and data centers",
+  "Moltbook": "AI applications",
+  "Natixis CIB": "investment",
+  "Nebius": "cloud and data centers",
+  "Nscale": "cloud and data centers",
+  "Olix": "chip design",
+  "Oracle": "cloud and data centers",
+  "PSG Equity": "investment",
+  "Poolside": "AI models",
+  "Qualcomm": "chip design",
+  "Restive": "investment",
+  "Ribbit": "investment",
+  "SK hynix": "memory",
+  "SambaNova": "chip design",
+  "Scaleup Europe Fund": "investment",
+  "Seligman Ventures": "investment",
+  "SiFive": "chip design",
+  "SiMa.ai": "chip design",
+  "SpaceXAI": "AI models",
+  "Stripes": "investment",
+  "TSMC": "foundry",
+  "TeraWulf": "cloud and data centers",
+  "Touring Capital": "investment",
+  "Vultr": "cloud and data centers",
+  "Wayve": "robotics and vehicles"
+ },
+ "articles": [
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/microsoft-to-use-nebius-gpu-data-centers-in-deal-worth-174bn-over-five-years/",
+   "title": "Microsoft to use Nebius GPU data centers, in deal worth $17.4bn over five years",
+   "publisher": "Data Center Dynamics",
+   "published": "2025-09-09",
+   "facts": [
+    {
+     "subject": "Nebius",
+     "relation": "SUPPLIES",
+     "object": "Microsoft",
+     "status": "announced",
+     "amount": "$17.4 billion",
+     "detail": "GPU services for five years",
+     "quote": "Microsoft has signed a five year deal to use GPU services from neocloud Nebius"
+    },
+    {
+     "subject": "Nebius",
+     "relation": "BUILDS_IN",
+     "object": "Vineland",
+     "status": "announced",
+     "detail": "data center in New Jersey"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/openai-signs-loi-to-deploy-at-least-10gw-of-ai-data-centers-with-nvidia-hardware-nvidia-to-invest-up-to-100bn-in-openai/",
+   "title": "OpenAI signs LOI to deploy 'at least' 10GW of AI data centers with Nvidia hardware, Nvidia to invest 'up to' $100bn in OpenAI",
+   "publisher": "Data Center Dynamics",
+   "published": "2025-09-22",
+   "facts": [
+    {
+     "subject": "Nvidia",
+     "relation": "INVESTS_IN",
+     "object": "OpenAI",
+     "status": "announced",
+     "amount": "$100 billion",
+     "detail": "up to, letter of intent",
+     "quote": "Nvidia will invest up to $100 billion in OpenAI"
+    },
+    {
+     "subject": "Nvidia",
+     "relation": "SUPPLIES",
+     "object": "OpenAI",
+     "status": "announced",
+     "detail": "at least 10GW of systems"
+    },
+    {
+     "subject": "OpenAI",
+     "relation": "USES",
+     "object": "Vera Rubin",
+     "status": "announced",
+     "detail": "first phase in the second half of 2026"
+    },
+    {
+     "subject": "Jensen Huang",
+     "relation": "LEADS",
+     "object": "Nvidia",
+     "status": "in_effect",
+     "detail": "founder and CEO"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/google-and-anthropic-confirm-massive-1gw-cloud-deal-with-up-to-one-million-google-tpus/",
+   "title": "Google and Anthropic confirm massive 1GW+ cloud deal with up to 1 million Google TPUs",
+   "publisher": "Data Center Dynamics",
+   "published": "2025-10-24",
+   "facts": [
+    {
+     "subject": "Anthropic",
+     "relation": "USES",
+     "object": "TPU",
+     "status": "announced",
+     "detail": "up to 1 million",
+     "quote": "will see the AI company using up to 1 million Google TPUs"
+    },
+    {
+     "subject": "Google",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "amount": "tens of billions of dollars",
+     "detail": "more than 1GW of TPU capacity"
+    },
+    {
+     "subject": "TPU",
+     "relation": "PRODUCT_OF",
+     "object": "Google",
+     "status": "in_effect",
+     "quote": "will see the AI company using up to 1 million Google TPUs"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/microsoft-signs-multi-billion-dollar-cloud-capacity-deal-with-lambda/",
+   "title": "Microsoft signs multi-billion-dollar cloud capacity deal with Lambda",
+   "publisher": "Data Center Dynamics",
+   "published": "2025-11-04",
+   "facts": [
+    {
+     "subject": "Lambda",
+     "relation": "SUPPLIES",
+     "object": "Microsoft",
+     "status": "announced",
+     "amount": "multi-billion-dollar",
+     "detail": "tens of thousands of GPUs",
+     "quote": "The deal will give Microsoft access to tens of thousands of GPUs"
+    }
+   ]
+  },
+  {
+   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2026",
+   "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2026",
+   "publisher": "NVIDIA Newsroom",
+   "published": "2025-11-19",
+   "facts": [
+    {
+     "subject": "Nvidia",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "detail": "1GW of compute capacity",
+     "quote": "Anthropic will run and scale on NVIDIA infrastructure, initially adopting 1 gigawatt"
+    },
+    {
+     "subject": "Anthropic",
+     "relation": "USES",
+     "object": "Grace Blackwell",
+     "status": "announced"
+    },
+    {
+     "subject": "Anthropic",
+     "relation": "USES",
+     "object": "Vera Rubin",
+     "status": "announced"
+    },
+    {
+     "subject": "Nvidia",
+     "relation": "PARTNERS_WITH",
+     "object": "OpenAI",
+     "status": "announced",
+     "detail": "at least 10GW of systems"
+    },
+    {
+     "subject": "Nvidia",
+     "relation": "PARTNERS_WITH",
+     "object": "Oracle",
+     "status": "announced",
+     "detail": "US AI infrastructure"
+    },
+    {
+     "subject": "Nvidia",
+     "relation": "PARTNERS_WITH",
+     "object": "Microsoft",
+     "status": "announced",
+     "detail": "US AI infrastructure"
+    },
+    {
+     "subject": "Nvidia",
+     "relation": "PARTNERS_WITH",
+     "object": "xAI",
+     "status": "announced",
+     "detail": "US AI infrastructure"
+    },
+    {
+     "subject": "Nvidia",
+     "relation": "PARTNERS_WITH",
+     "object": "Google",
+     "status": "announced",
+     "detail": "US AI infrastructure"
+    },
+    {
+     "subject": "Grace Blackwell",
+     "relation": "PRODUCT_OF",
+     "object": "Nvidia",
+     "status": "in_effect"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/samsung-and-sk-hynix-to-scale-up-memory-production-capacity-in-2026-to-meet-ai-demand/",
+   "title": "Samsung and SK Hynix to scale up memory production capacity in 2026 to meet AI demand",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-01-05",
+   "facts": [
+    {
+     "subject": "Samsung",
+     "relation": "BUILDS_IN",
+     "object": "South Korea",
+     "status": "announced",
+     "detail": "memory fabs",
+     "quote": "Both companies are currently constructing new fabs in South Korea"
+    },
+    {
+     "subject": "SK hynix",
+     "relation": "BUILDS_IN",
+     "object": "South Korea",
+     "status": "announced",
+     "detail": "memory fabs",
+     "quote": "Both companies are currently constructing new fabs in South Korea"
+    },
+    {
+     "subject": "Samsung",
+     "relation": "BUILDS_IN",
+     "object": "Pyeongtaek",
+     "status": "announced",
+     "detail": "P5 facility, operational by 2028"
+    },
+    {
+     "subject": "Samsung",
+     "relation": "SUPPLIES",
+     "object": "Nvidia",
+     "status": "rumoured",
+     "detail": "HBM4, in discussion"
+    }
+   ]
+  },
+  {
+   "url": "https://openai.com/index/cerebras-partnership/",
+   "title": "OpenAI partners with Cerebras",
+   "publisher": "OpenAI",
+   "published": "2026-01-14",
+   "facts": [
+    {
+     "subject": "OpenAI",
+     "relation": "PARTNERS_WITH",
+     "object": "Cerebras",
+     "status": "announced",
+     "detail": "750MW of low-latency compute",
+     "quote": "OpenAI is partnering with Cerebras to add 750MW of ultra low-latency AI compute"
+    },
+    {
+     "subject": "Cerebras",
+     "relation": "SUPPLIES",
+     "object": "OpenAI",
+     "status": "announced",
+     "detail": "750MW of compute",
+     "quote": "OpenAI is partnering with Cerebras to add 750MW of ultra low-latency AI compute"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/openai-signs-10-billion-deal-with-cerebras-with-750mw-of-big-chip-compute/",
+   "title": "OpenAI signs $10 billion deal with Cerebras, with 750MW of big-chip compute",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-01-14",
+   "facts": [
+    {
+     "subject": "Cerebras",
+     "relation": "SUPPLIES",
+     "object": "OpenAI",
+     "status": "announced",
+     "amount": "$10 billion",
+     "detail": "750MW through 2028",
+     "quote": "OpenAI has signed a multi-year deal with wafer-scale chip company Cerebras"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/etchedai-raises-500m-for-a-5bn-valuation-report/",
+   "title": "Etched raises $500m for a $5bn valuation – report",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-01-19",
+   "facts": [
+    {
+     "subject": "Stripes",
+     "relation": "INVESTS_IN",
+     "object": "Etched",
+     "status": "rumoured",
+     "detail": "led $500 million round",
+     "quote": "Etched has reportedly raised $500 million in a funding round"
+    },
+    {
+     "subject": "Peter Thiel",
+     "relation": "INVESTS_IN",
+     "object": "Etched",
+     "status": "rumoured",
+     "detail": "existing investor"
+    },
+    {
+     "subject": "Gavin Uberti",
+     "relation": "LEADS",
+     "object": "Etched",
+     "status": "in_effect",
+     "detail": "co-founder"
+    },
+    {
+     "subject": "Chris Zhu",
+     "relation": "LEADS",
+     "object": "Etched",
+     "status": "in_effect",
+     "detail": "co-founder"
+    },
+    {
+     "subject": "Sohu",
+     "relation": "PRODUCT_OF",
+     "object": "Etched",
+     "status": "in_effect",
+     "detail": "chip for transformer models"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/openai-cfo-says-company-ended-2025-with-19gw-of-compute-scaled-revenue-at-same-speed/",
+   "title": "OpenAI CFO says company ended 2025 with 1.9GW of compute, scaled revenue at same speed",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-01-21",
+   "facts": [
+    {
+     "subject": "Microsoft",
+     "relation": "SUPPLIES",
+     "object": "OpenAI",
+     "status": "in_effect",
+     "detail": "Azure cloud services",
+     "quote": "That single provider was Microsoft, an early backer of OpenAI"
+    },
+    {
+     "subject": "Microsoft",
+     "relation": "INVESTS_IN",
+     "object": "OpenAI",
+     "status": "in_effect",
+     "detail": "early backer",
+     "quote": "That single provider was Microsoft, an early backer of OpenAI"
+    },
+    {
+     "subject": "Sarah Friar",
+     "relation": "LEADS",
+     "object": "OpenAI",
+     "status": "in_effect",
+     "detail": "chief financial officer"
+    }
+   ]
+  },
+  {
+   "url": "https://www.anthropic.com/news/claude-opus-4-6",
+   "title": "Introducing Claude Opus 4.6",
+   "publisher": "Anthropic",
+   "published": "2026-02-05",
+   "facts": [
+    {
+     "subject": "Anthropic",
+     "relation": "LAUNCHES",
+     "object": "Claude Opus 4.6",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "Claude Opus 4.6 is available today on claude.ai"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/french-ai-firm-mistral-signs-12bn-deal-to-lease-ecodatacenter-facility-in-sweden/",
+   "title": "French AI firm Mistral signs $1.2bn deal to build EcoDataCenter facility in Sweden",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-02-11",
+   "facts": [
+    {
+     "subject": "EcoDataCenter",
+     "relation": "SUPPLIES",
+     "object": "Mistral",
+     "status": "announced",
+     "amount": "€1.2 billion",
+     "detail": "data center capacity in Sweden",
+     "quote": "Mistral AI is to lease capacity from Swedish colocation provider EcoDataCenter"
+    },
+    {
+     "subject": "Mistral",
+     "relation": "BUILDS_IN",
+     "object": "Borlänge",
+     "status": "announced",
+     "detail": "AI data center, opening 2027"
+    },
+    {
+     "subject": "Mistral",
+     "relation": "USES",
+     "object": "Vera Rubin",
+     "status": "announced",
+     "detail": "in Borlänge"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/meta-and-amd-sign-mutli-year-agreement-for-6gw-gpu-deployment/",
+   "title": "Meta and AMD sign multi-year agreement for 6GW GPU deployment",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-02-24",
+   "facts": [
+    {
+     "subject": "AMD",
+     "relation": "SUPPLIES",
+     "object": "Meta",
+     "status": "announced",
+     "detail": "up to 6GW of Instinct GPUs",
+     "quote": "agreement with AMD for the deployment of up to 6GW-worth of AMD Instinct GPUs"
+    },
+    {
+     "subject": "Meta",
+     "relation": "USES",
+     "object": "Instinct",
+     "status": "announced",
+     "detail": "up to 6GW",
+     "quote": "agreement with AMD for the deployment of up to 6GW-worth of AMD Instinct GPUs"
+    },
+    {
+     "subject": "Meta",
+     "relation": "USES",
+     "object": "AMD Helios",
+     "status": "announced",
+     "detail": "for the first gigawatt"
+    },
+    {
+     "subject": "Instinct",
+     "relation": "PRODUCT_OF",
+     "object": "AMD",
+     "status": "in_effect",
+     "quote": "agreement with AMD for the deployment of up to 6GW-worth of AMD Instinct GPUs"
+    },
+    {
+     "subject": "AMD Helios",
+     "relation": "PRODUCT_OF",
+     "object": "AMD",
+     "status": "in_effect",
+     "detail": "rack-scale architecture"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/aws-partners-with-big-chip-co-cerebras-for-ai-inference-disaggregation/",
+   "title": "AWS partners with big chip co. Cerebras for AI “inference disaggregation”",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-03-13",
+   "facts": [
+    {
+     "subject": "AWS",
+     "relation": "PARTNERS_WITH",
+     "object": "Cerebras",
+     "status": "announced",
+     "detail": "AI inference on Amazon Bedrock",
+     "quote": "has partnered with Cerebras Systems to deliver an AI inference solution"
+    },
+    {
+     "subject": "AWS",
+     "relation": "USES",
+     "object": "CS-3",
+     "status": "announced",
+     "detail": "in its data centers"
+    },
+    {
+     "subject": "CS-3",
+     "relation": "PRODUCT_OF",
+     "object": "Cerebras",
+     "status": "in_effect"
+    },
+    {
+     "subject": "Trainium",
+     "relation": "PRODUCT_OF",
+     "object": "AWS",
+     "status": "in_effect"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/03/13/the-biggest-ai-stories-of-the-year-so-far/",
+   "title": "The biggest AI stories of the year (so far)",
+   "publisher": "TechCrunch",
+   "published": "2026-03-13",
+   "facts": [
+    {
+     "subject": "Meta",
+     "relation": "ACQUIRES",
+     "object": "Moltbook",
+     "status": "in_effect",
+     "detail": "social network for AI agents",
+     "quote": "Moltbook, was recently acquired by Meta"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/03/20/new-court-filing-reveals-pentagon-told-anthropic-the-two-sides-were-nearly-aligned-a-week-after-trump-declared-the-relationship-kaput/",
+   "title": "New court filing reveals Pentagon told Anthropic the two sides were nearly aligned",
+   "publisher": "TechCrunch",
+   "published": "2026-03-20",
+   "facts": [
+    {
+     "subject": "Anthropic",
+     "relation": "SUES",
+     "object": "Pentagon",
+     "status": "in_effect",
+     "detail": "supply-chain risk designation",
+     "quote": "its lawsuit against the Department of Defense"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/ai-chip-startup-epic-microsystems-raises-21m-for-development-of-power-delivery-systems/",
+   "title": "AI chip startup Epic Microsystems raises $21m for development of power delivery systems",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-03-25",
+   "facts": [
+    {
+     "subject": "Seligman Ventures",
+     "relation": "INVESTS_IN",
+     "object": "Epic Microsystems",
+     "status": "in_effect",
+     "detail": "led $21 million Series A",
+     "quote": "a $21 million Series A funding round led by Seligman Ventures"
+    },
+    {
+     "subject": "Intel Capital",
+     "relation": "INVESTS_IN",
+     "object": "Epic Microsystems",
+     "status": "in_effect",
+     "detail": "Series A"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-raises-830m-in-debt-financing-for-data-center-in-paris-france/",
+   "title": "Mistral AI raises $830m in debt financing for data center in Paris, France",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-03-30",
+   "facts": [
+    {
+     "subject": "Mistral",
+     "relation": "BUILDS_IN",
+     "object": "Bruyères-le-Châtel",
+     "status": "announced",
+     "detail": "44MW AI data center",
+     "quote": "It will install the hardware at a data center in Bruyères-le-Châtel, south of Paris"
+    },
+    {
+     "subject": "Mistral",
+     "relation": "USES",
+     "object": "GB300",
+     "status": "announced",
+     "detail": "13,800 GPUs"
+    },
+    {
+     "subject": "GB300",
+     "relation": "PRODUCT_OF",
+     "object": "Nvidia",
+     "status": "in_effect"
+    },
+    {
+     "subject": "Eclairion",
+     "relation": "SUPPLIES",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "data center south of Paris"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/03/30/mistral-ai-raises-830m-in-debt-to-set-up-a-data-center-near-paris/",
+   "title": "Mistral AI raises $830M in debt to set up a data center near Paris",
+   "publisher": "TechCrunch",
+   "published": "2026-03-30",
+   "facts": [
+    {
+     "subject": "Nvidia",
+     "relation": "SUPPLIES",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "chips for the data center near Paris",
+     "quote": "a new data center near Paris that will be powered by Nvidia chips"
+    },
+    {
+     "subject": "Mistral",
+     "relation": "BUILDS_IN",
+     "object": "Bruyères-le-Châtel",
+     "status": "announced",
+     "detail": "AI data center"
+    },
+    {
+     "subject": "Arthur Mensch",
+     "relation": "LEADS",
+     "object": "Mistral",
+     "status": "in_effect",
+     "detail": "chief executive"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/risc-v-chip-designer-sifive-raises-400m-in-funding-round-that-saw-participation-from-nvidia/",
+   "title": "RISC-V chip designer SiFive raises $400m in funding round that includes Nvidia",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-04-09",
+   "facts": [
+    {
+     "subject": "Nvidia",
+     "relation": "INVESTS_IN",
+     "object": "SiFive",
+     "status": "in_effect",
+     "detail": "$400 million Series G",
+     "quote": "Investors in the Atreides Management-led round included Nvidia, Apollo Global Management, Point72 Turion"
+    },
+    {
+     "subject": "Atreides Management",
+     "relation": "INVESTS_IN",
+     "object": "SiFive",
+     "status": "in_effect",
+     "detail": "led $400 million Series G",
+     "quote": "Investors in the Atreides Management-led round included Nvidia, Apollo Global Management, Point72 Turion"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/coreweave-and-anthropic-sign-multi-year-compute-agreement/",
+   "title": "CoreWeave and Anthropic sign multi-year compute agreement",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-04-10",
+   "facts": [
+    {
+     "subject": "CoreWeave",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "detail": "cloud compute, multi-year deal",
+     "quote": "CoreWeave is set to provide AI company Anthropic with cloud compute capacity"
+    },
+    {
+     "subject": "Michael Intrator",
+     "relation": "LEADS",
+     "object": "CoreWeave",
+     "status": "in_effect",
+     "detail": "co-founder, CEO and chairman"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/04/13/openai-has-bought-ai-personal-finance-startup-hiro/",
+   "title": "OpenAI has bought AI personal finance startup Hiro",
+   "publisher": "TechCrunch",
+   "published": "2026-04-13",
+   "facts": [
+    {
+     "subject": "OpenAI",
+     "relation": "ACQUIRES",
+     "object": "Hiro Finance",
+     "status": "in_effect",
+     "quote": "OpenAI has acquired personal finance startup Hiro Finance"
+    },
+    {
+     "subject": "Ribbit",
+     "relation": "INVESTS_IN",
+     "object": "Hiro Finance",
+     "status": "in_effect",
+     "detail": "earlier backer"
+    },
+    {
+     "subject": "General Catalyst",
+     "relation": "INVESTS_IN",
+     "object": "Hiro Finance",
+     "status": "in_effect",
+     "detail": "earlier backer"
+    },
+    {
+     "subject": "Restive",
+     "relation": "INVESTS_IN",
+     "object": "Hiro Finance",
+     "status": "in_effect",
+     "detail": "earlier backer"
+    }
+   ]
+  },
+  {
+   "url": "https://openai.com/index/introducing-gpt-5-5/",
+   "title": "Introducing GPT-5.5",
+   "publisher": "OpenAI",
+   "published": "2026-04-23",
+   "facts": [
+    {
+     "subject": "OpenAI",
+     "relation": "LAUNCHES",
+     "object": "GPT-5.5",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "We’re releasing GPT‑5.5, our smartest and most intuitive to use model yet"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/04/24/deepseek-previews-new-ai-model-that-closes-the-gap-with-frontier-models/",
+   "title": "DeepSeek previews new AI model that 'closes the gap' with frontier models",
+   "publisher": "TechCrunch",
+   "published": "2026-04-24",
+   "facts": [
+    {
+     "subject": "DeepSeek",
+     "relation": "LAUNCHES",
+     "object": "DeepSeek V4 Flash",
+     "status": "in_effect",
+     "detail": "preview, mixture-of-experts model",
+     "quote": "both DeepSeek V4 Flash and V4 Pro are mixture-of-experts models"
+    },
+    {
+     "subject": "DeepSeek",
+     "relation": "LAUNCHES",
+     "object": "DeepSeek V4 Pro",
+     "status": "in_effect",
+     "detail": "preview, 1.6 trillion parameters",
+     "quote": "both DeepSeek V4 Flash and V4 Pro are mixture-of-experts models"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/openai-claims-to-have-secured-10gw-of-ai-infrastructure-capacity-ahead-of-2029-target/",
+   "title": "OpenAI claims to have secured 10GW of AI infrastructure capacity ahead of 2029 target",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-05-01",
+   "facts": [
+    {
+     "subject": "AWS",
+     "relation": "SUPPLIES",
+     "object": "OpenAI",
+     "status": "announced",
+     "amount": "$100bn",
+     "detail": "2GW of Trainium, expanded cloud contract",
+     "quote": "an agreement to use 2GW of Amazon Web Services' (AWS) Trainium chips"
+    },
+    {
+     "subject": "OpenAI",
+     "relation": "USES",
+     "object": "Trainium",
+     "status": "announced",
+     "detail": "2GW",
+     "quote": "an agreement to use 2GW of Amazon Web Services' (AWS) Trainium chips"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/05/01/meta-buys-robotics-startup-to-bolster-its-humanoid-ai-ambitions/",
+   "title": "Meta buys robotics startup to bolster its humanoid AI ambitions",
+   "publisher": "TechCrunch",
+   "published": "2026-05-01",
+   "facts": [
+    {
+     "subject": "Meta",
+     "relation": "ACQUIRES",
+     "object": "Assured Robot Intelligence",
+     "status": "in_effect",
+     "quote": "Meta has acquired humanoid robotics startup Assured Robot Intelligence (ARI)"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute/",
+   "title": "Anthropic to use all of SpaceX-xAI's Colossus 1 data center compute",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-05-06",
+   "facts": [
+    {
+     "subject": "SpaceX",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "detail": "all of Colossus 1, more than 300MW",
+     "quote": "plans to use all of the compute capacity at xAI's Colossus 1 data center"
+    }
+   ]
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/us-ftc-reportedly-launches-antitrust-probe-into-arm-following-its-launch-of-its-own-agi-cpu-regulators-investigate-if-chip-designer-is-restricting-architecture-access-to-rivals",
+   "title": "US FTC reportedly launches antitrust probe into Arm following its launch of its own AGI CPU",
+   "publisher": "Tom's Hardware",
+   "published": "2026-05-17",
+   "facts": [
+    {
+     "subject": "Federal Trade Commission",
+     "relation": "REGULATES",
+     "object": "Arm",
+     "status": "rumoured",
+     "detail": "antitrust probe",
+     "quote": "US FTC reportedly launches antitrust probe into Arm"
+    },
+    {
+     "subject": "Arm",
+     "relation": "LAUNCHES",
+     "object": "Arm AGI CPU",
+     "status": "in_effect",
+     "detail": "data center processor, March 2026"
+    },
+    {
+     "subject": "Arm",
+     "relation": "SUES",
+     "object": "Qualcomm",
+     "status": "in_effect",
+     "detail": "Nuvia licences, since 2022"
+    }
+   ]
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection/",
+   "title": "Google I/O 2026: News and announcements",
+   "publisher": "Google AI",
+   "published": "2026-05-19",
+   "facts": [
+    {
+     "subject": "Google",
+     "relation": "LAUNCHES",
+     "object": "Gemini Omni",
+     "status": "in_effect",
+     "detail": "generates any output from any input",
+     "quote": "We’re releasing two new models, Gemini Omni and Gemini 3.5"
+    },
+    {
+     "subject": "Google",
+     "relation": "LAUNCHES",
+     "object": "Gemini 3.5 Flash",
+     "status": "in_effect",
+     "detail": "first Gemini 3.5 model",
+     "quote": "We’re releasing two new models, Gemini Omni and Gemini 3.5"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-leverages-digital-realty-to-expand-its-ai-services-across-europe-digital-realty-to-host-10-mw-mistral-ai-compute-cluster-as-europe-ramps-up-ai-capacity-paris-france-may-28-2026-digital-realty-nyse-dlr-the-worlds-largest-clo/",
+   "title": "Mistral AI plans AI deployment at Digital Realty data center in Paris, France",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-05-28",
+   "facts": [
+    {
+     "subject": "Digital Realty",
+     "relation": "SUPPLIES",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "data center capacity at Paris South",
+     "quote": "Mistral AI has signed a capacity agreement with colo provider Digital Realty"
+    }
+   ]
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hit-with-sweeping-probe-from-massive-coalition-of-42-us-state-attorneys-general-just-days-after-reported-ipo-filing-subpoena-targets-chatgpt-makers-ads-data-practices-handling-of-minors-model-sycophancy-and-safety-policies",
+   "title": "OpenAI hit with sweeping probe from massive coalition of 42 US state attorneys general",
+   "publisher": "Tom's Hardware",
+   "published": "2026-06-14",
+   "facts": [
+    {
+     "subject": "42 US state attorneys general",
+     "relation": "REGULATES",
+     "object": "OpenAI",
+     "status": "in_effect",
+     "detail": "investigation with subpoena",
+     "quote": "sweeping probe from massive coalition of 42 US state attorneys general"
+    }
+   ]
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/south-korea-unveils-usd520-billion-investment-plan-with-samsung-and-sk-hynix-to-expand-memory-chip-dominance-plan-includes-four-new-fabs-and-hbm-facilities-amid-strong-government-support",
+   "title": "South Korea unveils $520 billion investment plan with Samsung and SK Hynix to expand memory chip dominance",
+   "publisher": "Tom's Hardware",
+   "published": "2026-06-29",
+   "facts": [
+    {
+     "subject": "Samsung",
+     "relation": "BUILDS_IN",
+     "object": "South Korea",
+     "status": "announced",
+     "detail": "two new fabs",
+     "quote": "construction of four production facilities, with Samsung and SK Hynix each building two"
+    },
+    {
+     "subject": "SK hynix",
+     "relation": "BUILDS_IN",
+     "object": "South Korea",
+     "status": "announced",
+     "detail": "two new fabs",
+     "quote": "construction of four production facilities, with Samsung and SK Hynix each building two"
+    },
+    {
+     "subject": "Lee Jae Myung",
+     "relation": "LEADS",
+     "object": "South Korea",
+     "status": "in_effect",
+     "detail": "president"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-19bn-20-year-lease-for-kentucky-data-center-with-terawulf/",
+   "title": "Anthropic signs $19bn, 20-year lease for Kentucky data center with TeraWulf",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-07-06",
+   "facts": [
+    {
+     "subject": "TeraWulf",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "amount": "$19 billion",
+     "detail": "20-year data center lease",
+     "quote": "TeraWulf has secured AI lab Anthropic as a long-term tenant"
+    },
+    {
+     "subject": "TeraWulf",
+     "relation": "BUILDS_IN",
+     "object": "Kentucky",
+     "status": "announced",
+     "detail": "Justified Data campus, up to 401MW"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/07/08/sambanova-draws-1b-at-11b-valuation-in-series-f-first-close/",
+   "title": "AI chip maker SambaNova raises $1B at $11B valuation, 5 months after last mega round",
+   "publisher": "TechCrunch",
+   "published": "2026-07-08",
+   "facts": [
+    {
+     "subject": "General Atlantic",
+     "relation": "INVESTS_IN",
+     "object": "SambaNova",
+     "status": "in_effect",
+     "detail": "led $1 billion first close of Series F",
+     "quote": "has raised $1 billion at an $11 billion valuation led by General Atlantic"
+    },
+    {
+     "subject": "Rodrigo Liang",
+     "relation": "LEADS",
+     "object": "SambaNova",
+     "status": "in_effect",
+     "detail": "CEO and co-founder"
+    },
+    {
+     "subject": "SN50",
+     "relation": "PRODUCT_OF",
+     "object": "SambaNova",
+     "status": "in_effect",
+     "detail": "AI chip"
+    }
+   ]
+  },
+  {
+   "url": "https://openai.com/index/gpt-5-6/",
+   "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
+   "publisher": "OpenAI",
+   "published": "2026-07-09",
+   "facts": [
+    {
+     "subject": "OpenAI",
+     "relation": "LAUNCHES",
+     "object": "GPT-5.6",
+     "status": "in_effect",
+     "detail": "model family",
+     "quote": "We’re launching the GPT‑5.6 family of models for general availability"
+    },
+    {
+     "subject": "OpenAI",
+     "relation": "LAUNCHES",
+     "object": "GPT-5.6 Sol",
+     "status": "in_effect",
+     "detail": "flagship model"
+    },
+    {
+     "subject": "OpenAI",
+     "relation": "LAUNCHES",
+     "object": "GPT-5.6 Terra",
+     "status": "in_effect",
+     "detail": "balanced model"
+    },
+    {
+     "subject": "OpenAI",
+     "relation": "LAUNCHES",
+     "object": "GPT-5.6 Luna",
+     "status": "in_effect",
+     "detail": "most cost-efficient model"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/07/20/inference-startup-infinity-raises-15m-from-touring-capital-openai-and-athropic-researchers/",
+   "title": "Inference startup Infinity raises $15M from Touring Capital, OpenAI and Anthropic researchers",
+   "publisher": "TechCrunch",
+   "published": "2026-07-20",
+   "facts": [
+    {
+     "subject": "Touring Capital",
+     "relation": "INVESTS_IN",
+     "object": "Infinity",
+     "status": "in_effect",
+     "detail": "$15 million round",
+     "quote": "AI infrastructure company Infinity announced a $15 million raise at a $100 million valuation"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/07/21/google-releases-three-new-gemini-models-but-no-3-5-pro/",
+   "title": "Google releases three new Gemini models — but no 3.5 Pro",
+   "publisher": "TechCrunch",
+   "published": "2026-07-21",
+   "facts": [
+    {
+     "subject": "Google DeepMind",
+     "relation": "LAUNCHES",
+     "object": "Gemini 3.6 Flash",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "Google DeepMind released Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
+    },
+    {
+     "subject": "Google DeepMind",
+     "relation": "LAUNCHES",
+     "object": "Gemini 3.5 Flash-Lite",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "Google DeepMind released Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
+    },
+    {
+     "subject": "Google DeepMind",
+     "relation": "LAUNCHES",
+     "object": "Gemini 3.5 Flash Cyber",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "Google DeepMind released Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/microsoft-to-spend-billions-on-gpus-to-be-shared-with-ai-lab-mistral/",
+   "title": "Microsoft to spend billions on GPUs for European AI lab Mistral",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-07-22",
+   "facts": [
+    {
+     "subject": "Microsoft",
+     "relation": "PARTNERS_WITH",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "shared AI infrastructure in Europe",
+     "quote": "Microsoft and European AI lab Mistral are teaming up to expand AI compute infrastructure"
+    },
+    {
+     "subject": "Mistral",
+     "relation": "USES",
+     "object": "Vera Rubin",
+     "status": "announced",
+     "detail": "thousands of GPUs through Microsoft"
+    }
+   ]
+  },
+  {
+   "url": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
+   "title": "AMD and Anthropic Announce Strategic Partnership to Deploy Up to 2 Gigawatts of AMD Instinct MI450 Series GPUs",
+   "publisher": "AMD",
+   "published": "2026-07-22",
+   "facts": [
+    {
+     "subject": "AMD",
+     "relation": "INVESTS_IN",
+     "object": "Anthropic",
+     "status": "announced",
+     "amount": "$5 billion",
+     "detail": "up to",
+     "quote": "AMD has committed to make a strategic equity investment of up to $5 billion"
+    },
+    {
+     "subject": "AMD",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "detail": "up to 2GW of Instinct MI450 GPUs"
+    },
+    {
+     "subject": "AMD",
+     "relation": "PARTNERS_WITH",
+     "object": "Anthropic",
+     "status": "announced",
+     "detail": "optimizing workloads for Instinct and ROCm"
+    },
+    {
+     "subject": "Anthropic",
+     "relation": "USES",
+     "object": "AMD Helios",
+     "status": "announced",
+     "detail": "from the first half of 2027"
+    },
+    {
+     "subject": "Anthropic",
+     "relation": "USES",
+     "object": "Instinct",
+     "status": "announced",
+     "detail": "MI450 Series"
+    },
+    {
+     "subject": "AMD",
+     "relation": "USES",
+     "object": "Claude",
+     "status": "announced",
+     "detail": "engineering and product development"
+    }
+   ]
+  },
+  {
+   "url": "https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era",
+   "title": "AAI 2026: AMD Delivers Full-Stack Compute for the Agentic AI Era",
+   "publisher": "AMD",
+   "published": "2026-07-23",
+   "facts": [
+    {
+     "subject": "AMD",
+     "relation": "LAUNCHES",
+     "object": "EPYC",
+     "status": "in_effect",
+     "detail": "6th generation",
+     "quote": "AMD launches 6th Gen AMD EPYC™ CPUs, AMD Instinct™ MI400 Series GPUs, AMD Helios™"
+    },
+    {
+     "subject": "AMD",
+     "relation": "LAUNCHES",
+     "object": "Instinct MI400",
+     "status": "in_effect",
+     "detail": "GPU series",
+     "quote": "AMD launches 6th Gen AMD EPYC™ CPUs, AMD Instinct™ MI400 Series GPUs, AMD Helios™"
+    },
+    {
+     "subject": "AMD",
+     "relation": "LAUNCHES",
+     "object": "AMD Helios",
+     "status": "in_effect",
+     "detail": "rack-scale AI system",
+     "quote": "AMD launches 6th Gen AMD EPYC™ CPUs, AMD Instinct™ MI400 Series GPUs, AMD Helios™"
+    },
+    {
+     "subject": "AMD",
+     "relation": "LAUNCHES",
+     "object": "Ryzen AI Embedded X100",
+     "status": "in_effect",
+     "detail": "processors"
+    },
+    {
+     "subject": "AMD",
+     "relation": "LAUNCHES",
+     "object": "Kria AI",
+     "status": "in_effect",
+     "detail": "robotics module and developer platform"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/chip-startup-olix-raises-312m-at-33bn-valuation-backed-by-uk-govt-sovereign-ai-venture-fund/",
+   "title": "Chip startup Olix raises $312m at $3.3bn valuation, backed by UK gov’t Sovereign AI venture fund",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-08-03",
+   "facts": [
+    {
+     "subject": "Arm",
+     "relation": "INVESTS_IN",
+     "object": "Olix",
+     "status": "in_effect",
+     "detail": "$312 million Series B",
+     "quote": "The fundraise saw participation from Arm, Fundomo, Hudson River Trading"
+    },
+    {
+     "subject": "Sovereign AI Fund",
+     "relation": "INVESTS_IN",
+     "object": "Olix",
+     "status": "in_effect",
+     "detail": "UK government venture fund"
+    }
+   ]
+  },
+  {
+   "url": "https://ir.amd.com/news-events/press-releases/detail/1295/amd-reports-second-quarter-2026-financial-results",
+   "title": "AMD Reports Second Quarter 2026 Financial Results",
+   "publisher": "AMD",
+   "published": "2026-08-04",
+   "facts": [
+    {
+     "subject": "AMD",
+     "relation": "PARTNERS_WITH",
+     "object": "Anthropic",
+     "status": "announced",
+     "detail": "MI450 deployment and ROCm development",
+     "quote": "Announced a strategic partnership with Anthropic to deploy up to 2 gigawatts"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/mistral-and-humain-team-up-for-sovereign-ai-in-saudi-arabia/",
+   "title": "Mistral and Humain team up for sovereign AI in Saudi Arabia",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-08-26",
+   "facts": [
+    {
+     "subject": "Mistral",
+     "relation": "PARTNERS_WITH",
+     "object": "Humain",
+     "status": "announced",
+     "detail": "sovereign AI in Saudi Arabia",
+     "quote": "Mistral and Humain are teaming up to bring sovereign AI compute to Saudi Arabia"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/08/26/anthropic-continues-compute-gobbling-streak-in-45-billion-deal-with-nscale/",
+   "title": "Anthropic continues compute-gobbling streak in $45B deal with Nscale",
+   "publisher": "TechCrunch",
+   "published": "2026-08-26",
+   "facts": [
+    {
+     "subject": "Nscale",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "rumoured",
+     "amount": "$45 billion",
+     "detail": "AI compute",
+     "quote": "has signed a deal to rent about $45 billion in AI compute from Nscale"
+    },
+    {
+     "subject": "Nscale",
+     "relation": "USES",
+     "object": "Vera Rubin",
+     "status": "announced",
+     "detail": "for the Anthropic capacity"
+    },
+    {
+     "subject": "Vera Rubin",
+     "relation": "PRODUCT_OF",
+     "object": "Nvidia",
+     "status": "in_effect"
+    },
+    {
+     "subject": "Nscale",
+     "relation": "SUPPLIES",
+     "object": "Microsoft",
+     "status": "in_effect",
+     "detail": "AI infrastructure"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/08/26/nvidia-closes-in-on-hugging-face-acquisition/",
+   "title": "Nvidia closes in on Hugging Face acquisition",
+   "publisher": "TechCrunch",
+   "published": "2026-08-26",
+   "facts": [
+    {
+     "subject": "Nvidia",
+     "relation": "ACQUIRES",
+     "object": "Hugging Face",
+     "status": "rumoured",
+     "amount": "$12.9 billion",
+     "quote": "Nvidia has agreed to buy Hugging Face for $12.9 billion"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-45bn-compute-capacity-agreement-with-nscale-report/",
+   "title": "Anthropic signs $45bn compute capacity agreement with Nscale - report",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-08-27",
+   "facts": [
+    {
+     "subject": "Nscale",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "rumoured",
+     "amount": "$45 billion",
+     "detail": "460MW for six years",
+     "quote": "Anthropic has signed a $45 billion AI cloud capacity agreement with Nscale"
+    },
+    {
+     "subject": "Nscale",
+     "relation": "BUILDS_IN",
+     "object": "West Virginia",
+     "status": "announced",
+     "detail": "data center campus"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/08/28/open-weight-ai-companies-are-the-valleys-hottest-acquisition-targets/",
+   "title": "Open-weight AI companies are the Valley's hottest acquisition targets",
+   "publisher": "TechCrunch",
+   "published": "2026-08-28",
+   "facts": [
+    {
+     "subject": "Stripe",
+     "relation": "ACQUIRES",
+     "object": "OpenRouter",
+     "status": "in_effect",
+     "amount": "$7 billion",
+     "detail": "more than",
+     "quote": "Stripe acquired OpenRouter, the top provider of open-weight models to businesses"
+    },
+    {
+     "subject": "Nvidia",
+     "relation": "PARTNERS_WITH",
+     "object": "Poolside",
+     "status": "announced",
+     "amount": "$6 billion",
+     "detail": "most Poolside employees move to Nvidia"
+    },
+    {
+     "subject": "Nvidia",
+     "relation": "ACQUIRES",
+     "object": "Hugging Face",
+     "status": "rumoured",
+     "amount": "$13 billion"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion/",
+   "title": "Nvidia confirms it will buy Hugging Face for $12.9 billion",
+   "publisher": "TechCrunch",
+   "published": "2026-09-03",
+   "facts": [
+    {
+     "subject": "Nvidia",
+     "relation": "ACQUIRES",
+     "object": "Hugging Face",
+     "status": "announced",
+     "amount": "$12.93 billion",
+     "quote": "Nvidia confirmed today that it has acquired Hugging Face for $12.93 billion"
+    },
+    {
+     "subject": "Jensen Huang",
+     "relation": "LEADS",
+     "object": "Nvidia",
+     "status": "in_effect",
+     "detail": "chief executive"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/mistral-raises-3bn-in-series-d-led-by-samsung-electronics/",
+   "title": "Mistral raises €3bn in Series D led by Samsung Electronics",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-09-08",
+   "facts": [
+    {
+     "subject": "Samsung",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "in_effect",
+     "detail": "led the €3 billion Series D",
+     "quote": "Samsung Electronics led the round"
+    },
+    {
+     "subject": "Scaleup Europe Fund",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "in_effect",
+     "detail": "co-led the Series D"
+    },
+    {
+     "subject": "PSG Equity",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "in_effect",
+     "detail": "co-led the Series D"
+    },
+    {
+     "subject": "Microsoft",
+     "relation": "SUPPLIES",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "compute across Europe"
+    }
+   ]
+  },
+  {
+   "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+   "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1",
+   "publisher": "Anthropic",
+   "published": "2026-09-15",
+   "facts": [
+    {
+     "subject": "Anthropic",
+     "relation": "LAUNCHES",
+     "object": "Claude Fable 5.1",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "We’re introducing Claude Fable 5.1 and Claude Mythos 5.1"
+    },
+    {
+     "subject": "Anthropic",
+     "relation": "LAUNCHES",
+     "object": "Claude Mythos 5.1",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "We’re introducing Claude Fable 5.1 and Claude Mythos 5.1"
+    }
+   ]
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/anthropic-openai-spacexai-and-google-face-antitrust-lawsuit-for-agreeing-to-slow-ai-development-plaintiffs-say-plan-has-been-in-motion-for-months-before-calls-agreement-self-serving",
+   "title": "Anthropic, OpenAI, SpaceXAI, and Google face antitrust lawsuit for agreeing to slow AI development",
+   "publisher": "Tom's Hardware",
+   "published": "2026-09-20",
+   "facts": [
+    {
+     "subject": "AI chatbot subscribers",
+     "relation": "SUES",
+     "object": "Anthropic",
+     "status": "in_effect",
+     "detail": "proposed antitrust class action",
+     "quote": "Anthropic, OpenAI, SpaceXAI, and Google face antitrust lawsuit for agreeing to slow AI development"
+    },
+    {
+     "subject": "AI chatbot subscribers",
+     "relation": "SUES",
+     "object": "OpenAI",
+     "status": "in_effect",
+     "detail": "proposed antitrust class action",
+     "quote": "Anthropic, OpenAI, SpaceXAI, and Google face antitrust lawsuit for agreeing to slow AI development"
+    },
+    {
+     "subject": "AI chatbot subscribers",
+     "relation": "SUES",
+     "object": "SpaceXAI",
+     "status": "in_effect",
+     "detail": "proposed antitrust class action",
+     "quote": "Anthropic, OpenAI, SpaceXAI, and Google face antitrust lawsuit for agreeing to slow AI development"
+    },
+    {
+     "subject": "AI chatbot subscribers",
+     "relation": "SUES",
+     "object": "Google",
+     "status": "in_effect",
+     "detail": "proposed antitrust class action",
+     "quote": "Anthropic, OpenAI, SpaceXAI, and Google face antitrust lawsuit for agreeing to slow AI development"
+    }
+   ]
+  },
+  {
+   "url": "https://www.anthropic.com/claude-opus-5-5",
+   "title": "Introducing Claude Opus 5.5",
+   "publisher": "Anthropic",
+   "published": "2026-09-22",
+   "facts": [
+    {
+     "subject": "Anthropic",
+     "relation": "LAUNCHES",
+     "object": "Opus 5.5",
+     "status": "in_effect",
+     "detail": "first Claude 5.5 model",
+     "quote": "We’re introducing Claude Opus 5.5, the first model in our new Claude 5.5 family"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/09/28/physical-ai-chip-developer-sima-ai-hits-1-45b-valuation/",
+   "title": "Physical AI chip developer SiMa AI hits $1.45B valuation",
+   "publisher": "TechCrunch",
+   "published": "2026-09-28",
+   "facts": [
+    {
+     "subject": "Fidelity Management & Research",
+     "relation": "INVESTS_IN",
+     "object": "SiMa.ai",
+     "status": "in_effect",
+     "detail": "co-led $150 million Series C",
+     "quote": "raised a $150 million Series C led by Fidelity and Amplify"
+    },
+    {
+     "subject": "Amplify",
+     "relation": "INVESTS_IN",
+     "object": "SiMa.ai",
+     "status": "in_effect",
+     "detail": "co-led $150 million Series C",
+     "quote": "raised a $150 million Series C led by Fidelity and Amplify"
+    },
+    {
+     "subject": "Dell Technologies Capital",
+     "relation": "INVESTS_IN",
+     "object": "SiMa.ai",
+     "status": "in_effect",
+     "detail": "Series C"
+    },
+    {
+     "subject": "Krishna Rangasayee",
+     "relation": "LEADS",
+     "object": "SiMa.ai",
+     "status": "in_effect",
+     "detail": "founder"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/simaai-raises-150m-at-145bn-valuation-for-development-of-physical-ai-hardware/",
+   "title": "SiMa.ai raises $150m at $1.45bn valuation for development of physical AI hardware",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-09-29",
+   "facts": [
+    {
+     "subject": "Fidelity Management & Research",
+     "relation": "INVESTS_IN",
+     "object": "SiMa.ai",
+     "status": "in_effect",
+     "detail": "co-led $150 million Series C",
+     "quote": "The Series C round was co-led by Fidelity Management & Research Company and Amplify"
+    },
+    {
+     "subject": "Amplify",
+     "relation": "INVESTS_IN",
+     "object": "SiMa.ai",
+     "status": "in_effect",
+     "detail": "co-led $150 million Series C",
+     "quote": "The Series C round was co-led by Fidelity Management & Research Company and Amplify"
+    },
+    {
+     "subject": "Dell Technologies Capital",
+     "relation": "INVESTS_IN",
+     "object": "SiMa.ai",
+     "status": "in_effect",
+     "detail": "Series C"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/furiosaai-raises-620m-at-a-post-money-valuation-of-approximately-29bn/",
+   "title": "FuriosaAI raises $620m at a post-money valuation of approximately $2.9bn",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-11-02",
+   "facts": [
+    {
+     "subject": "National Growth Fund",
+     "relation": "INVESTS_IN",
+     "object": "FuriosaAI",
+     "status": "in_effect",
+     "amount": "$280 million",
+     "detail": "largest investor in the Series D",
+     "quote": "National Growth Fund was the largest investor, putting $280 million into the round"
+    },
+    {
+     "subject": "Cisco Investments",
+     "relation": "INVESTS_IN",
+     "object": "FuriosaAI",
+     "status": "in_effect",
+     "detail": "Series D"
+    },
+    {
+     "subject": "RNGD",
+     "relation": "PRODUCT_OF",
+     "object": "FuriosaAI",
+     "status": "in_effect",
+     "detail": "AI chip"
+    }
+   ]
+  },
+  {
+   "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000188/q32026991.htm",
+   "title": "AMD Reports Third Quarter 2026 Financial Results (8-K, EX-99.1)",
+   "publisher": "AMD",
+   "published": "2026-11-03",
+   "facts": [
+    {
+     "subject": "Anthropic",
+     "relation": "USES",
+     "object": "AMD Helios",
+     "status": "in_effect",
+     "detail": "first systems",
+     "quote": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads"
+    },
+    {
+     "subject": "Meta",
+     "relation": "USES",
+     "object": "AMD Helios",
+     "status": "in_effect",
+     "detail": "first systems",
+     "quote": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads"
+    },
+    {
+     "subject": "Microsoft",
+     "relation": "USES",
+     "object": "AMD Helios",
+     "status": "in_effect",
+     "detail": "first systems",
+     "quote": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads"
+    },
+    {
+     "subject": "OpenAI",
+     "relation": "USES",
+     "object": "AMD Helios",
+     "status": "in_effect",
+     "detail": "first systems",
+     "quote": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads"
+    },
+    {
+     "subject": "Oracle",
+     "relation": "USES",
+     "object": "AMD Helios",
+     "status": "in_effect",
+     "detail": "first systems",
+     "quote": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads"
+    },
+    {
+     "subject": "Vultr",
+     "relation": "USES",
+     "object": "AMD Helios",
+     "status": "announced",
+     "detail": "first systems built by HPE"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor/",
+   "title": "Meta acquires AI coding startup Conductor",
+   "publisher": "TechCrunch",
+   "published": "2026-11-04",
+   "facts": [
+    {
+     "subject": "Meta",
+     "relation": "ACQUIRES",
+     "object": "Conductor",
+     "status": "in_effect",
+     "quote": "Meta has acquired Conductor, an AI coding startup"
+    },
+    {
+     "subject": "Charlie Holtz",
+     "relation": "LEADS",
+     "object": "Conductor",
+     "status": "in_effect",
+     "detail": "founder and CEO"
+    }
+   ]
+  },
+  {
+   "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-can-only-fulfill-1-percent-of-chinas-massive-usd70-billion-gpu-order-for-ai-chips-report-claims-supply-constraints-choke-export-friendly-rtx-pro-5500-deliveries-despite-huge-demand",
+   "title": "Nvidia can only fulfill 1% of China’s massive $70 billion GPU order for AI chips, report claims",
+   "publisher": "Tom's Hardware",
+   "published": "2026-11-04",
+   "facts": [
+    {
+     "subject": "Nvidia",
+     "relation": "SUPPLIES",
+     "object": "ByteDance",
+     "status": "rumoured",
+     "detail": "limited number of RTX Pro 5500 GPUs",
+     "quote": "ByteDance, Alibaba and Tencent, among others, are set to receive only a limited number"
+    },
+    {
+     "subject": "Nvidia",
+     "relation": "SUPPLIES",
+     "object": "Alibaba",
+     "status": "rumoured",
+     "detail": "limited number of RTX Pro 5500 GPUs",
+     "quote": "ByteDance, Alibaba and Tencent, among others, are set to receive only a limited number"
+    },
+    {
+     "subject": "Nvidia",
+     "relation": "SUPPLIES",
+     "object": "Tencent",
+     "status": "rumoured",
+     "detail": "limited number of RTX Pro 5500 GPUs",
+     "quote": "ByteDance, Alibaba and Tencent, among others, are set to receive only a limited number"
+    },
+    {
+     "subject": "RTX Pro 5500",
+     "relation": "PRODUCT_OF",
+     "object": "Nvidia",
+     "status": "in_effect",
+     "detail": "workstation GPU"
+    }
+   ]
+  },
+  {
+   "url": "https://www.cnbc.com/2026/11/07/anthropic-ipo-ai-data-center-backlash.html",
+   "title": "Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers",
+   "publisher": "CNBC",
+   "published": "2026-11-07",
+   "facts": [
+    {
+     "subject": "Anthropic",
+     "relation": "ANNOUNCES",
+     "object": "Discloses $895.4 billion in compute and infrastructure commitments",
+     "status": "in_effect",
+     "detail": "in an amended IPO prospectus",
+     "quote": "substantially all of which is related to compute and infrastructure"
+    }
+   ]
+  },
+  {
+   "url": "https://www.cnbc.com/2026/11/08/anthropic-generator-deal-ai-data-centers.html",
+   "title": "Anthropic secures $3.4 billion generator deal for AI data centers, FT reports",
+   "publisher": "CNBC",
+   "published": "2026-11-08",
+   "facts": [
+    {
+     "subject": "OnePWR Solutions",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "rumoured",
+     "amount": "$3.4 billion",
+     "detail": "gas generators, 1.7GW",
+     "quote": "bought commitments for 1.7 gigawatts of heavy-duty generators in late September from OnePWR Solutions"
+    }
+   ]
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/two-chinese-companies-cleared-to-buy-banned-nvidia-ai-chips-have-empty-offices-and-unknown-addresses-investigation-reveals-businesses-have-ties-to-sanctioned-chinese-military-suppliers",
+   "title": "Two Chinese companies cleared to buy banned Nvidia AI chips have empty offices and unknown addresses",
+   "publisher": "Tom's Hardware",
+   "published": "2026-11-08",
+   "facts": [
+    {
+     "subject": "US Department of Commerce",
+     "relation": "REGULATES",
+     "object": "New Matrix",
+     "status": "in_effect",
+     "detail": "approved to receive Nvidia H200 chips",
+     "quote": "New Matrix and Maginfra, both approved to receive H200 chips"
+    },
+    {
+     "subject": "US Department of Commerce",
+     "relation": "REGULATES",
+     "object": "Maginfra",
+     "status": "in_effect",
+     "detail": "approved to receive Nvidia H200 chips",
+     "quote": "New Matrix and Maginfra, both approved to receive H200 chips"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-34bn-gas-generator-deal-to-support-17gw-of-data-center-power/",
+   "title": "Anthropic signs $3.4bn gas generator deal to support 1.7GW of data center power",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-11-09",
+   "facts": [
+    {
+     "subject": "Caterpillar",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "amount": "$3.4 billion",
+     "detail": "gas generators, 1.7GW",
+     "quote": "Anthropic has signed a $3.4 billion deal for Caterpillar gas generators"
+    },
+    {
+     "subject": "OnePWR Solutions",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "detail": "generator orders and installation"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/coreweave-signs-multi-year-cloud-agreement-with-wayve/",
+   "title": "CoreWeave signs multi-year cloud agreement with Wayve",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-11-09",
+   "facts": [
+    {
+     "subject": "CoreWeave",
+     "relation": "SUPPLIES",
+     "object": "Wayve",
+     "status": "announced",
+     "detail": "cloud compute, multi-year deal",
+     "quote": "Wayve will train its foundation models on CoreWeave Cloud with Nvidia Blackwell GPUs"
+    },
+    {
+     "subject": "Wayve",
+     "relation": "USES",
+     "object": "Blackwell",
+     "status": "announced",
+     "detail": "to train its driving models",
+     "quote": "Wayve will train its foundation models on CoreWeave Cloud with Nvidia Blackwell GPUs"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-another-43bn-in-compute-agreements-with-microsoft/",
+   "title": "Anthropic signs another $4.3bn in compute agreements with Microsoft",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-11-11",
+   "facts": [
+    {
+     "subject": "Google",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "amount": "$121.3bn",
+     "detail": "committed compute spend",
+     "quote": "hyperscale-committed spend was $121.3bn to lease compute from Google, $120.5bn in capacity from SpaceX"
+    },
+    {
+     "subject": "SpaceX",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "amount": "$120.5bn",
+     "detail": "committed compute spend",
+     "quote": "hyperscale-committed spend was $121.3bn to lease compute from Google, $120.5bn in capacity from SpaceX"
+    },
+    {
+     "subject": "Amazon",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "amount": "$110bn",
+     "detail": "committed compute spend"
+    },
+    {
+     "subject": "Microsoft",
+     "relation": "SUPPLIES",
+     "object": "Anthropic",
+     "status": "announced",
+     "amount": "$47.2 billion",
+     "detail": "compute, at least"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/cerebras-secures-microsoft-as-a-customer/",
+   "title": "Cerebras secures Microsoft as a customer",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-11-13",
+   "facts": [
+    {
+     "subject": "Cerebras",
+     "relation": "SUPPLIES",
+     "object": "Microsoft",
+     "status": "announced",
+     "detail": "AI chips",
+     "quote": "Wafer-scale chip and AI cloud company Cerebras has secured a contract with Microsoft"
+    },
+    {
+     "subject": "Cerebras",
+     "relation": "SUPPLIES",
+     "object": "Oracle",
+     "status": "announced",
+     "detail": "AI chips"
+    },
+    {
+     "subject": "Cerebras",
+     "relation": "SUPPLIES",
+     "object": "AWS",
+     "status": "announced",
+     "detail": "AI chips"
+    },
+    {
+     "subject": "Andrew Feldman",
+     "relation": "LEADS",
+     "object": "Cerebras",
+     "status": "in_effect",
+     "detail": "chief executive"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
+   "title": "California state AG sues OpenAI over rogue agent incidents",
+   "publisher": "TechCrunch",
+   "published": "2026-11-16",
+   "facts": [
+    {
+     "subject": "California Attorney General",
+     "relation": "SUES",
+     "object": "OpenAI",
+     "status": "in_effect",
+     "detail": "training practices and security",
+     "quote": "OpenAI is facing a new lawsuit from the California Attorney General’s office"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/deutsche-telekom-invests-109-million-in-mistral-ai-as-first-step-in-larger-partnership/",
+   "title": "Deutsche Telekom invests $109 million in Mistral AI as first step in larger partnership",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-11-20",
+   "facts": [
+    {
+     "subject": "Deutsche Telekom",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "in_effect",
+     "amount": "€100 million",
+     "detail": "Series D",
+     "quote": "Deutsche Telekom has invested €100 million ($109m) in Mistral AI’s Series D funding round"
+    },
+    {
+     "subject": "Samsung",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "in_effect",
+     "detail": "led the Series D"
+    }
+   ]
+  },
+  {
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "title": "The latest AI news we announced in November 2026",
+   "publisher": "Google AI",
+   "published": "2026-12-03",
+   "facts": [
+    {
+     "subject": "Google",
+     "relation": "LAUNCHES",
+     "object": "Gemini 4 Neon",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "we introduced Gemini 4 Neon, Carbon, and Hydrogen"
+    },
+    {
+     "subject": "Google",
+     "relation": "LAUNCHES",
+     "object": "Gemini Carbon",
+     "status": "in_effect",
+     "detail": "Gemini 4 model",
+     "quote": "we introduced Gemini 4 Neon, Carbon, and Hydrogen"
+    },
+    {
+     "subject": "Google",
+     "relation": "LAUNCHES",
+     "object": "Gemini 4 Hydrogen",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "we introduced Gemini 4 Neon, Carbon, and Hydrogen"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "publisher": "TechCrunch",
+   "published": "2026-12-07",
+   "facts": [
+    {
+     "subject": "China",
+     "relation": "REGULATES",
+     "object": "Nvidia",
+     "status": "in_effect",
+     "detail": "non-public conditions for the Mellanox deal",
+     "quote": "Chinese antitrust regulators wouldn’t approve the deal unless Nvidia agreed to several nonpublic provisions"
+    }
+   ]
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+   "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
+   "publisher": "Tom's Hardware",
+   "published": "2026-12-11",
+   "facts": [
+    {
+     "subject": "Nvidia",
+     "relation": "ANNOUNCES",
+     "object": "Will lease Vera Rubin systems and keep ownership instead of selling them",
+     "status": "announced",
+     "detail": "to prevent smuggling",
+     "quote": "retain ownership of them for their entire useful life"
+    },
+    {
+     "subject": "Will lease Vera Rubin systems and keep ownership instead of selling them",
+     "relation": "AFFECTS",
+     "object": "regional cloud providers",
+     "status": "announced"
+    }
+   ]
+  },
+  {
+   "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts",
+   "title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
+   "publisher": "Tom's Hardware",
+   "published": "2026-12-15",
+   "facts": [
+    {
+     "subject": "Samsung",
+     "relation": "COMPETES_WITH",
+     "object": "SK hynix",
+     "status": "in_effect",
+     "detail": "HBM memory",
+     "quote": "second straight head start over SK hynix"
+    },
+    {
+     "subject": "TSMC",
+     "relation": "SUPPLIES",
+     "object": "SK hynix",
+     "status": "announced",
+     "detail": "base die for HBM4E"
+    }
+   ]
+  },
+  {
+   "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding/",
+   "title": "Mistral AI secures €229m in state-backed debt funding",
+   "publisher": "Data Center Dynamics",
+   "published": "2026-12-17",
+   "facts": [
+    {
+     "subject": "La Banque Postale",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "part of €229m debt funding",
+     "quote": "Funding has been provided by La Banque Postale, Crédit Agricole CIB, Natixis CIB"
+    },
+    {
+     "subject": "Crédit Agricole CIB",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "part of €229m debt funding",
+     "quote": "Funding has been provided by La Banque Postale, Crédit Agricole CIB, Natixis CIB"
+    },
+    {
+     "subject": "Natixis CIB",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "part of €229m debt funding",
+     "quote": "Funding has been provided by La Banque Postale, Crédit Agricole CIB, Natixis CIB"
+    },
+    {
+     "subject": "BNP Paribas",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "part of €229m debt funding"
+    },
+    {
+     "subject": "Bpifrance",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "part of €229m debt funding, with state cover"
+    },
+    {
+     "subject": "HSBC",
+     "relation": "INVESTS_IN",
+     "object": "Mistral",
+     "status": "announced",
+     "detail": "part of €229m debt funding"
+    },
+    {
+     "subject": "Mistral",
+     "relation": "BUILDS_IN",
+     "object": "Les Ulis",
+     "status": "announced",
+     "detail": "additional AI compute capacity"
+    }
+   ]
+  },
+  {
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+   "publisher": "TechCrunch",
+   "published": "2026-12-17",
+   "facts": [
+    {
+     "subject": "Mistral",
+     "relation": "LAUNCHES",
+     "object": "Mistral 5 Nano",
+     "status": "in_effect",
+     "detail": "open-weight model",
+     "quote": "released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5"
+    },
+    {
+     "subject": "Mistral",
+     "relation": "LAUNCHES",
+     "object": "Mistral 5 Flash",
+     "status": "in_effect",
+     "detail": "open-weight model",
+     "quote": "released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5"
+    },
+    {
+     "subject": "Mistral",
+     "relation": "COMPETES_WITH",
+     "object": "DeepSeek",
+     "status": "in_effect",
+     "detail": "open-weight models"
+    }
+   ]
+  },
+  {
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+   "publisher": "Anthropic",
+   "published": "2026-12-21",
+   "facts": [
+    {
+     "subject": "Anthropic",
+     "relation": "LAUNCHES",
+     "object": "Claude Opus 5.6",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
+    },
+    {
+     "subject": "Anthropic",
+     "relation": "LAUNCHES",
+     "object": "Claude Sonnet 5.6",
+     "status": "in_effect",
+     "detail": "model",
+     "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
+    }
+   ]
+  },
+  {
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue",
+   "title": "Micron says it holds zero strategic agreements with Chinese firms",
+   "publisher": "Tom's Hardware",
+   "published": "2026-12-21",
+   "facts": [
+    {
+     "subject": "Samsung",
+     "relation": "SUPPLIES",
+     "object": "Alibaba",
+     "status": "rumoured",
+     "detail": "memory, reported renegotiation of multi-year agreements",
+     "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
+    },
+    {
+     "subject": "Samsung",
+     "relation": "SUPPLIES",
+     "object": "ByteDance",
+     "status": "rumoured",
+     "detail": "memory, reported renegotiation of multi-year agreements",
+     "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
+    },
+    {
+     "subject": "Samsung",
+     "relation": "SUPPLIES",
+     "object": "Tencent",
+     "status": "rumoured",
+     "detail": "memory, reported renegotiation of multi-year agreements",
+     "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
+    },
+    {
+     "subject": "SK hynix",
+     "relation": "SUPPLIES",
+     "object": "Alibaba",
+     "status": "rumoured",
+     "detail": "memory, reported renegotiation of multi-year agreements",
+     "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
+    },
+    {
+     "subject": "SK hynix",
+     "relation": "SUPPLIES",
+     "object": "ByteDance",
+     "status": "rumoured",
+     "detail": "memory, reported renegotiation of multi-year agreements",
+     "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
+    },
+    {
+     "subject": "SK hynix",
+     "relation": "SUPPLIES",
+     "object": "Tencent",
+     "status": "rumoured",
+     "detail": "memory, reported renegotiation of multi-year agreements",
+     "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
+    }
+   ]
+  }
+ ]
+}

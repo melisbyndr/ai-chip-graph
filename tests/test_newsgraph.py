@@ -418,3 +418,35 @@ def test_a_fact_a_person_removed_leaves_and_stays_out(tmp_path):
     assert [f["relation"] for f in store.facts.values()] == ["USES"]
     assert store.add(article("a2"), ENTITIES, rows) == (0, 1)
     assert [f["relation"] for f in store.facts.values()] == ["USES"]
+
+
+def backfill_file(tmp_path, **changes):
+    row = {"subject": "Nvidia", "relation": "SUPPLIES", "object": "Lumen Cloud", "status": "announced", "quote": "Nvidia supplies Lumen"}
+    path = tmp_path / "old.json"
+    path.write_text(json.dumps({"reader": "test", "types": {"Nvidia": "company", "Lumen Cloud": "company"},
+                                "sectors": {"Nvidia": "chip design"},
+                                "articles": [{"url": "https://example.invalid/old?x=1", "title": "Old", "publisher": "P",
+                                              "published": "2026-02-01", "facts": [row | changes]}]}), encoding="utf8")
+    return path
+
+
+def test_backfill_adds_older_news_once(tmp_path):
+    from newsgraph.backfill import load
+    store = Store(tmp_path / "data", aliases=None)
+    store.add(article(), [entity("Nvidia"), entity("Lumen Cloud")],
+              [{"subject": "Nvidia", "relation": "SUPPLIES", "object": "Lumen Cloud", "status": "in_effect", "day": None,
+                "amount": "", "detail": "", "evidence": ["new"]}])
+    path = backfill_file(tmp_path)
+    assert load(path, store) == {"articles": 1, "new_facts": 0, "confirmed_facts": 1}
+    assert load(path, store)["articles"] == 0
+    only = store.snapshot()["facts"][0]
+    assert only["status"] == "in_effect" and only["first_seen"] == "2026-02-01"  # The newest report still decides.
+    assert store.entities["org:nvidia"]["first_seen"] == "2026-02-01" and store.entities["org:nvidia"]["sector"] == "chip design"
+
+
+def test_backfill_refuses_a_file_with_a_wrong_fact(tmp_path):
+    from newsgraph.backfill import load
+    store = Store(tmp_path / "data", aliases=None)
+    with pytest.raises(ValueError, match="types do not fit"):
+        load(backfill_file(tmp_path, relation="LEADS"), store)
+    assert not store.articles

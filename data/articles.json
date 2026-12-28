@@ -1,4 +1,11 @@
 {
+ "02eac558b02e5480": {
+  "url": "https://techcrunch.com/2026/07/08/sambanova-draws-1b-at-11b-valuation-in-series-f-first-close",
+  "title": "AI chip maker SambaNova raises $1B at $11B valuation, 5 months after last mega round",
+  "publisher": "TechCrunch",
+  "published": "2026-07-08",
+  "reader": "claude-opus-5-6"
+ },
  "039e875e65cd9b2e": {
   "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
   "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
@@ -17,6 +24,13 @@
   "publisher": "Tom's Hardware",
   "published": "2026-12-24"
  },
+ "06922eb80e77f6f5": {
+  "url": "https://www.datacenterdynamics.com/en/news/coreweave-and-anthropic-sign-multi-year-compute-agreement",
+  "title": "CoreWeave and Anthropic sign multi-year compute agreement",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-04-10",
+  "reader": "claude-opus-5-6"
+ },
  "0bea91639f90bd10": {
   "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
   "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
@@ -28,6 +42,20 @@
   "title": "China threatens shutdowns and 10x fines for rare earth quota violators as it girds for retaliation against US chip curbs",
   "publisher": "Tom's Hardware Chips",
   "published": "2026-12-26"
+ },
+ "0dd3bed5c7dd1c27": {
+  "url": "https://www.anthropic.com/claude-opus-5-5",
+  "title": "Introducing Claude Opus 5.5",
+  "publisher": "Anthropic",
+  "published": "2026-09-22",
+  "reader": "claude-opus-5-6"
+ },
+ "102f784c679e8faf": {
+  "url": "https://www.datacenterdynamics.com/en/news/furiosaai-raises-620m-at-a-post-money-valuation-of-approximately-29bn",
+  "title": "FuriosaAI raises $620m at a post-money valuation of approximately $2.9bn",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-11-02",
+  "reader": "claude-opus-5-6"
  },
  "120c0919947a7735": {
   "url": "https://silkcompute.com",
@@ -41,6 +69,20 @@
   "publisher": "TechCrunch",
   "published": "2026-12-24"
  },
+ "1738f67eaaddba29": {
+  "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents",
+  "title": "California state AG sues OpenAI over rogue agent incidents",
+  "publisher": "TechCrunch",
+  "published": "2026-11-16",
+  "reader": "claude-opus-5-6"
+ },
+ "1b7672bf9fec85be": {
+  "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-another-43bn-in-compute-agreements-with-microsoft",
+  "title": "Anthropic signs another $4.3bn in compute agreements with Microsoft",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-11-11",
+  "reader": "claude-opus-5-6"
+ },
  "1b78428c69923011": {
   "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
   "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
@@ -52,6 +94,20 @@
   "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
   "publisher": "TechCrunch",
   "published": "2026-12-27"
+ },
+ "2432e3e46a6d9349": {
+  "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-leverages-digital-realty-to-expand-its-ai-services-across-europe-digital-realty-to-host-10-mw-mistral-ai-compute-cluster-as-europe-ramps-up-ai-capacity-paris-france-may-28-2026-digital-realty-nyse-dlr-the-worlds-largest-clo",
+  "title": "Mistral AI plans AI deployment at Digital Realty data center in Paris, France",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-05-28",
+  "reader": "claude-opus-5-6"
+ },
+ "283dfc85c3c340ff": {
+  "url": "https://www.datacenterdynamics.com/en/news/aws-partners-with-big-chip-co-cerebras-for-ai-inference-disaggregation",
+  "title": "AWS partners with big chip co. Cerebras for AI “inference disaggregation”",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-03-13",
+  "reader": "claude-opus-5-6"
  },
  "296876172feaad39": {
   "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
@@ -71,17 +127,52 @@
   "publisher": "mistral.ai",
   "published": "2026-12-22"
  },
+ "2a9f2fde13e761a7": {
+  "url": "https://www.datacenterdynamics.com/en/news/microsoft-signs-multi-billion-dollar-cloud-capacity-deal-with-lambda",
+  "title": "Microsoft signs multi-billion-dollar cloud capacity deal with Lambda",
+  "publisher": "Data Center Dynamics",
+  "published": "2025-11-04",
+  "reader": "claude-opus-5-6"
+ },
  "2b7fbe630093fd6a": {
   "url": "https://www.datacenterdynamics.com/en/news/kioxia-studying-cosmic-radiation-fault-tolerance-firmware-for-ssds-in-low-earth-orbit",
   "title": "Kioxia studying cosmic radiation fault tolerance firmware for SSDs in low Earth orbit",
   "publisher": "Data Center Dynamics",
   "published": "2026-12-24"
  },
+ "2c661e6a17e849ae": {
+  "url": "https://techcrunch.com/2026/07/21/google-releases-three-new-gemini-models-but-no-3-5-pro",
+  "title": "Google releases three new Gemini models — but no 3.5 Pro",
+  "publisher": "TechCrunch",
+  "published": "2026-07-21",
+  "reader": "claude-opus-5-6"
+ },
+ "2d6eedf71207d009": {
+  "url": "https://techcrunch.com/2026/05/01/meta-buys-robotics-startup-to-bolster-its-humanoid-ai-ambitions",
+  "title": "Meta buys robotics startup to bolster its humanoid AI ambitions",
+  "publisher": "TechCrunch",
+  "published": "2026-05-01",
+  "reader": "claude-opus-5-6"
+ },
+ "2f7abd088fe66e28": {
+  "url": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor",
+  "title": "Meta acquires AI coding startup Conductor",
+  "publisher": "TechCrunch",
+  "published": "2026-11-04",
+  "reader": "claude-opus-5-6"
+ },
  "3613a8758a6dce12": {
   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
   "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
   "publisher": "Tom's Hardware",
   "published": "2026-12-25"
+ },
+ "36a165c93981d413": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/two-chinese-companies-cleared-to-buy-banned-nvidia-ai-chips-have-empty-offices-and-unknown-addresses-investigation-reveals-businesses-have-ties-to-sanctioned-chinese-military-suppliers",
+  "title": "Two Chinese companies cleared to buy banned Nvidia AI chips have empty offices and unknown addresses",
+  "publisher": "Tom's Hardware",
+  "published": "2026-11-08",
+  "reader": "claude-opus-5-6"
  },
  "3a72219d3dbc15ac": {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -95,11 +186,25 @@
   "publisher": "huggingface.co",
   "published": "2026-12-24"
  },
+ "3c03693e99bba65c": {
+  "url": "https://techcrunch.com/2026/03/20/new-court-filing-reveals-pentagon-told-anthropic-the-two-sides-were-nearly-aligned-a-week-after-trump-declared-the-relationship-kaput",
+  "title": "New court filing reveals Pentagon told Anthropic the two sides were nearly aligned",
+  "publisher": "TechCrunch",
+  "published": "2026-03-20",
+  "reader": "claude-opus-5-6"
+ },
  "3c448bae191dbbb2": {
   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-startup-crams-26-4b-reasoning-model-into-4-8gb-file-for-fanless-macbook-air-and-8gb-nvidia-gpus-neutrino-2-hits-102-tokens-per-second-but-early-testers-report-endless-loops",
   "title": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs",
   "publisher": "Tom's Hardware",
   "published": "2026-12-26"
+ },
+ "3ce8d434ad1f2e8f": {
+  "url": "https://www.datacenterdynamics.com/en/news/samsung-and-sk-hynix-to-scale-up-memory-production-capacity-in-2026-to-meet-ai-demand",
+  "title": "Samsung and SK Hynix to scale up memory production capacity in 2026 to meet AI demand",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-01-05",
+  "reader": "claude-opus-5-6"
  },
  "3e1c2dd971bb3af5": {
   "url": "https://www.tomshardware.com/pc-components/cpus/amds-decade-old-piledriver-and-excavator-cpus-get-up-to-6-5x-performance-boosts-after-ai-uncovers-code-compiler-optimizations-pending-ai-assisted-gcc-patches-fix-four-missed-optimizations",
@@ -119,6 +224,13 @@
   "publisher": "storagereview.com",
   "published": "2026-12-23"
  },
+ "44821988862f0998": {
+  "url": "https://www.datacenterdynamics.com/en/news/openai-signs-10-billion-deal-with-cerebras-with-750mw-of-big-chip-compute",
+  "title": "OpenAI signs $10 billion deal with Cerebras, with 750MW of big-chip compute",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-01-14",
+  "reader": "claude-opus-5-6"
+ },
  "45cdc552181d9f31": {
   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -136,6 +248,20 @@
   "title": "A 6.16 GB 27B ternary model for local AI and personal assistants",
   "publisher": "huggingface.co",
   "published": "2026-12-25"
+ },
+ "47112a31dd861591": {
+  "url": "https://techcrunch.com/2026/07/20/inference-startup-infinity-raises-15m-from-touring-capital-openai-and-athropic-researchers",
+  "title": "Inference startup Infinity raises $15M from Touring Capital, OpenAI and Anthropic researchers",
+  "publisher": "TechCrunch",
+  "published": "2026-07-20",
+  "reader": "claude-opus-5-6"
+ },
+ "472b1bfca8c2944f": {
+  "url": "https://www.datacenterdynamics.com/en/news/etchedai-raises-500m-for-a-5bn-valuation-report",
+  "title": "Etched raises $500m for a $5bn valuation – report",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-01-19",
+  "reader": "claude-opus-5-6"
  },
  "485b3725f878d0a2": {
   "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -155,11 +281,46 @@
   "publisher": "naturalnews.com",
   "published": "2026-12-27"
  },
+ "536d8c4e8d0d2f35": {
+  "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-can-only-fulfill-1-percent-of-chinas-massive-usd70-billion-gpu-order-for-ai-chips-report-claims-supply-constraints-choke-export-friendly-rtx-pro-5500-deliveries-despite-huge-demand",
+  "title": "Nvidia can only fulfill 1% of China’s massive $70 billion GPU order for AI chips, report claims",
+  "publisher": "Tom's Hardware",
+  "published": "2026-11-04",
+  "reader": "claude-opus-5-6"
+ },
+ "55693c7653cce8b0": {
+  "url": "https://techcrunch.com/2026/03/13/the-biggest-ai-stories-of-the-year-so-far",
+  "title": "The biggest AI stories of the year (so far)",
+  "publisher": "TechCrunch",
+  "published": "2026-03-13",
+  "reader": "claude-opus-5-6"
+ },
+ "5685e97eef09b169": {
+  "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+  "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+  "publisher": "Anthropic",
+  "published": "2026-12-21",
+  "reader": "claude-opus-5-6"
+ },
+ "574c83d08b03d1ff": {
+  "url": "https://techcrunch.com/2026/04/13/openai-has-bought-ai-personal-finance-startup-hiro",
+  "title": "OpenAI has bought AI personal finance startup Hiro",
+  "publisher": "TechCrunch",
+  "published": "2026-04-13",
+  "reader": "claude-opus-5-6"
+ },
  "576ea6697707df7b": {
   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
   "publisher": "Ars Technica",
   "published": "2026-12-23"
+ },
+ "58388053e5309f75": {
+  "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-raises-830m-in-debt-financing-for-data-center-in-paris-france",
+  "title": "Mistral AI raises $830m in debt financing for data center in Paris, France",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-03-30",
+  "reader": "claude-opus-5-6"
  },
  "5a5a3ce35c17703f": {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
@@ -167,11 +328,25 @@
   "publisher": "The Verge",
   "published": "2026-12-28"
  },
+ "5ae50be87ca866b3": {
+  "url": "https://www.datacenterdynamics.com/en/news/chip-startup-olix-raises-312m-at-33bn-valuation-backed-by-uk-govt-sovereign-ai-venture-fund",
+  "title": "Chip startup Olix raises $312m at $3.3bn valuation, backed by UK gov’t Sovereign AI venture fund",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-08-03",
+  "reader": "claude-opus-5-6"
+ },
  "5c4337b9d6c7c91e": {
   "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
   "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
   "publisher": "Tom's Hardware Chips",
   "published": "2026-12-24"
+ },
+ "5eba3c438f5c5ab8": {
+  "url": "https://www.datacenterdynamics.com/en/news/simaai-raises-150m-at-145bn-valuation-for-development-of-physical-ai-hardware",
+  "title": "SiMa.ai raises $150m at $1.45bn valuation for development of physical AI hardware",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-09-29",
+  "reader": "claude-opus-5-6"
  },
  "5fdbf79dcc2fcba2": {
   "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
@@ -184,6 +359,13 @@
   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
   "publisher": "TechCrunch",
   "published": "2026-12-26"
+ },
+ "6233540d51065bc7": {
+  "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-45bn-compute-capacity-agreement-with-nscale-report",
+  "title": "Anthropic signs $45bn compute capacity agreement with Nscale - report",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-08-27",
+  "reader": "claude-opus-5-6"
  },
  "64ecd315639274b2": {
   "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
@@ -203,17 +385,73 @@
   "publisher": "futurism.com",
   "published": "2026-12-26"
  },
+ "6986a13abe8dd9bc": {
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/south-korea-unveils-usd520-billion-investment-plan-with-samsung-and-sk-hynix-to-expand-memory-chip-dominance-plan-includes-four-new-fabs-and-hbm-facilities-amid-strong-government-support",
+  "title": "South Korea unveils $520 billion investment plan with Samsung and SK Hynix to expand memory chip dominance",
+  "publisher": "Tom's Hardware",
+  "published": "2026-06-29",
+  "reader": "claude-opus-5-6"
+ },
+ "6a5e41b9516ee4fa": {
+  "url": "https://ir.amd.com/news-events/press-releases/detail/1294/aai-2026-amd-delivers-full-stack-compute-for-the-agentic-ai-era",
+  "title": "AAI 2026: AMD Delivers Full-Stack Compute for the Agentic AI Era",
+  "publisher": "AMD",
+  "published": "2026-07-23",
+  "reader": "claude-opus-5-6"
+ },
  "6b97c39ffa1bb0c9": {
   "url": "https://www.whathifi.com/tv-home-cinema/televisions/samsung-s90h-48-inch-qe48s90h",
   "title": "Samsung S90H 48 - inch review : another excellent scaled - down OLED",
   "publisher": "whathifi.com",
   "published": "2026-12-27"
  },
+ "6bfdc6b44c330a99": {
+  "url": "https://www.datacenterdynamics.com/en/news/mistral-raises-3bn-in-series-d-led-by-samsung-electronics",
+  "title": "Mistral raises €3bn in Series D led by Samsung Electronics",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-09-08",
+  "reader": "claude-opus-5-6"
+ },
+ "6c20810f6d90adf9": {
+  "url": "https://www.anthropic.com/news/claude-opus-4-6",
+  "title": "Introducing Claude Opus 4.6",
+  "publisher": "Anthropic",
+  "published": "2026-02-05",
+  "reader": "claude-opus-5-6"
+ },
+ "6d0a1e03ff729075": {
+  "url": "https://www.tomshardware.com/tech-industry/big-tech/us-ftc-reportedly-launches-antitrust-probe-into-arm-following-its-launch-of-its-own-agi-cpu-regulators-investigate-if-chip-designer-is-restricting-architecture-access-to-rivals",
+  "title": "US FTC reportedly launches antitrust probe into Arm following its launch of its own AGI CPU",
+  "publisher": "Tom's Hardware",
+  "published": "2026-05-17",
+  "reader": "claude-opus-5-6"
+ },
  "70b6a6367853d148": {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
   "publisher": "The Verge",
   "published": "2026-12-24"
+ },
+ "71558f7ef7f54ade": {
+  "url": "https://www.datacenterdynamics.com/en/news/deutsche-telekom-invests-109-million-in-mistral-ai-as-first-step-in-larger-partnership",
+  "title": "Deutsche Telekom invests $109 million in Mistral AI as first step in larger partnership",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-11-20",
+  "reader": "claude-opus-5-6"
+ },
+ "72adc1c0aa03ea5b": {
+  "url": "https://techcrunch.com/2026/09/28/physical-ai-chip-developer-sima-ai-hits-1-45b-valuation",
+  "title": "Physical AI chip developer SiMa AI hits $1.45B valuation",
+  "publisher": "TechCrunch",
+  "published": "2026-09-28",
+  "reader": "claude-opus-5-6"
+ },
+ "732b12ed7e9a098d": {
+  "url": "https://www.datacenterdynamics.com/en/news/microsoft-to-spend-billions-on-gpus-to-be-shared-with-ai-lab-mistral",
+  "title": "Microsoft to spend billions on GPUs for European AI lab Mistral",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-07-22",
+  "reader": "claude-opus-5-6"
  },
  "73c102af9ecdce16": {
   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
@@ -227,6 +465,13 @@
   "publisher": "mutable.cc",
   "published": "2026-12-22"
  },
+ "7bbb293c57c5ff6b": {
+  "url": "https://techcrunch.com/2026/08/28/open-weight-ai-companies-are-the-valleys-hottest-acquisition-targets",
+  "title": "Open-weight AI companies are the Valley's hottest acquisition targets",
+  "publisher": "TechCrunch",
+  "published": "2026-08-28",
+  "reader": "claude-opus-5-6"
+ },
  "7c825765ca7384c2": {
   "url": "https://openai.com/index/animating-worlds",
   "title": "Animating worlds",
@@ -238,6 +483,20 @@
   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
   "publisher": "TechCrunch",
   "published": "2026-12-27"
+ },
+ "80130d4119fc4aac": {
+  "url": "https://www.tomshardware.com/pc-components/dram/samsung-reportedly-fast-tracks-48gb-hbm4e-to-march-2027-second-straight-head-start-over-sk-hynix-despite-nvidias-reported-rubin-ultra-cuts",
+  "title": "Samsung reportedly fast-tracks 48GB HBM4E to March 2027",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-15",
+  "reader": "claude-opus-5-6"
+ },
+ "80607c6dd9d7c0f6": {
+  "url": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
+  "title": "AMD and Anthropic Announce Strategic Partnership to Deploy Up to 2 Gigawatts of AMD Instinct MI450 Series GPUs",
+  "publisher": "AMD",
+  "published": "2026-07-22",
+  "reader": "claude-opus-5-6"
  },
  "80a48f888933360d": {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
@@ -257,11 +516,53 @@
   "publisher": "The Verge",
   "published": "2026-12-24"
  },
+ "8335331bc7576864": {
+  "url": "https://techcrunch.com/2026/09/03/nvidia-confirms-it-will-buy-hugging-face-for-12-9-billion",
+  "title": "Nvidia confirms it will buy Hugging Face for $12.9 billion",
+  "publisher": "TechCrunch",
+  "published": "2026-09-03",
+  "reader": "claude-opus-5-6"
+ },
+ "833f21d04afa9e5b": {
+  "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+  "title": "Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up",
+  "publisher": "TechCrunch",
+  "published": "2026-12-07",
+  "reader": "claude-opus-5-6"
+ },
+ "859f8c4f4e5a7fc0": {
+  "url": "https://techcrunch.com/2026/08/26/anthropic-continues-compute-gobbling-streak-in-45-billion-deal-with-nscale",
+  "title": "Anthropic continues compute-gobbling streak in $45B deal with Nscale",
+  "publisher": "TechCrunch",
+  "published": "2026-08-26",
+  "reader": "claude-opus-5-6"
+ },
+ "87209406e274eae9": {
+  "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2026",
+  "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2026",
+  "publisher": "NVIDIA Newsroom",
+  "published": "2025-11-19",
+  "reader": "claude-opus-5-6"
+ },
+ "876a2d2205265de6": {
+  "url": "https://www.datacenterdynamics.com/en/news/microsoft-to-use-nebius-gpu-data-centers-in-deal-worth-174bn-over-five-years",
+  "title": "Microsoft to use Nebius GPU data centers, in deal worth $17.4bn over five years",
+  "publisher": "Data Center Dynamics",
+  "published": "2025-09-09",
+  "reader": "claude-opus-5-6"
+ },
  "880ae4e5da57b40a": {
   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
   "publisher": "jeffgeerling.com",
   "published": "2026-12-24"
+ },
+ "88a1fe9e66d38e8b": {
+  "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-34bn-gas-generator-deal-to-support-17gw-of-data-center-power",
+  "title": "Anthropic signs $3.4bn gas generator deal to support 1.7GW of data center power",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-11-09",
+  "reader": "claude-opus-5-6"
  },
  "8b319abff3fe84dd": {
   "url": "https://www.datacenterdynamics.com/en/news/megaport-in-talks-to-supply-140m-worth-of-ai-infrastructure-through-latitudesh",
@@ -281,17 +582,52 @@
   "publisher": "Data Center Dynamics",
   "published": "2026-12-24"
  },
+ "8f5b62202792cb59": {
+  "url": "https://techcrunch.com/2026/03/30/mistral-ai-raises-830m-in-debt-to-set-up-a-data-center-near-paris",
+  "title": "Mistral AI raises $830M in debt to set up a data center near Paris",
+  "publisher": "TechCrunch",
+  "published": "2026-03-30",
+  "reader": "claude-opus-5-6"
+ },
+ "96003a95fd488511": {
+  "url": "https://www.cnbc.com/2026/11/08/anthropic-generator-deal-ai-data-centers.html",
+  "title": "Anthropic secures $3.4 billion generator deal for AI data centers, FT reports",
+  "publisher": "CNBC",
+  "published": "2026-11-08",
+  "reader": "claude-opus-5-6"
+ },
+ "9a7b12514815e06e": {
+  "url": "https://www.datacenterdynamics.com/en/news/cerebras-secures-microsoft-as-a-customer",
+  "title": "Cerebras secures Microsoft as a customer",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-11-13",
+  "reader": "claude-opus-5-6"
+ },
  "9c2a573a316959e0": {
   "url": "https://gpumart.com/listings",
   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
   "publisher": "gpumart.com",
   "published": "2026-12-23"
  },
+ "9c348b525929a889": {
+  "url": "https://www.datacenterdynamics.com/en/news/ai-chip-startup-epic-microsystems-raises-21m-for-development-of-power-delivery-systems",
+  "title": "AI chip startup Epic Microsystems raises $21m for development of power delivery systems",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-03-25",
+  "reader": "claude-opus-5-6"
+ },
  "9cddf240f6998b29": {
   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
   "title": "The year AI broke our faith in the written world",
   "publisher": "The Verge",
   "published": "2026-12-28"
+ },
+ "9efbcfcba76c2a0a": {
+  "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding",
+  "title": "Mistral AI secures €229m in state-backed debt funding",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-12-17",
+  "reader": "claude-opus-5-6"
  },
  "a0a40e8c52968f4b": {
   "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand",
@@ -304,6 +640,13 @@
   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
   "publisher": "theguardian.com",
   "published": "2026-12-23"
+ },
+ "a14d07f8efbd33f9": {
+  "url": "https://techcrunch.com/2026/04/24/deepseek-previews-new-ai-model-that-closes-the-gap-with-frontier-models",
+  "title": "DeepSeek previews new AI model that 'closes the gap' with frontier models",
+  "publisher": "TechCrunch",
+  "published": "2026-04-24",
+  "reader": "claude-opus-5-6"
  },
  "a185b8617d747410": {
   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
@@ -329,17 +672,66 @@
   "publisher": "momandpop.network",
   "published": "2026-12-27"
  },
+ "ab7a8171fb948d47": {
+  "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000188/q32026991.htm",
+  "title": "AMD Reports Third Quarter 2026 Financial Results (8-K, EX-99.1)",
+  "publisher": "AMD",
+  "published": "2026-11-03",
+  "reader": "claude-opus-5-6"
+ },
+ "ac58f30e0bcea783": {
+  "url": "https://www.datacenterdynamics.com/en/news/openai-cfo-says-company-ended-2025-with-19gw-of-compute-scaled-revenue-at-same-speed",
+  "title": "OpenAI CFO says company ended 2025 with 1.9GW of compute, scaled revenue at same speed",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-01-21",
+  "reader": "claude-opus-5-6"
+ },
  "ac92d9bcd184c0b2": {
   "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
   "title": "Update: Google took down the blog post on AI search and traffic declines",
   "publisher": "techcrunch.com",
   "published": "2026-12-23"
  },
+ "b0bf0255caf22a04": {
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-says-it-holds-zero-strategic-agreements-with-chinese-firms-company-says-china-expected-to-account-for-less-than-10-percent-of-2027-revenue",
+  "title": "Micron says it holds zero strategic agreements with Chinese firms",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-21",
+  "reader": "claude-opus-5-6"
+ },
  "b41328d61c54e820": {
   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
   "title": "2026 was the year AI pace-quitting became a thing",
   "publisher": "TechCrunch",
   "published": "2026-12-25"
+ },
+ "b609acd62fea2333": {
+  "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+  "title": "The latest AI news we announced in November 2026",
+  "publisher": "Google AI",
+  "published": "2026-12-03",
+  "reader": "claude-opus-5-6"
+ },
+ "b73cdb658b2e970f": {
+  "url": "https://www.datacenterdynamics.com/en/news/mistral-and-humain-team-up-for-sovereign-ai-in-saudi-arabia",
+  "title": "Mistral and Humain team up for sovereign AI in Saudi Arabia",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-08-26",
+  "reader": "claude-opus-5-6"
+ },
+ "b9ad67d80b8b208c": {
+  "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-19bn-20-year-lease-for-kentucky-data-center-with-terawulf",
+  "title": "Anthropic signs $19bn, 20-year lease for Kentucky data center with TeraWulf",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-07-06",
+  "reader": "claude-opus-5-6"
+ },
+ "bac405b6a5de549c": {
+  "url": "https://www.datacenterdynamics.com/en/news/coreweave-signs-multi-year-cloud-agreement-with-wayve",
+  "title": "CoreWeave signs multi-year cloud agreement with Wayve",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-11-09",
+  "reader": "claude-opus-5-6"
  },
  "bc88c15abc79d81e": {
   "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report",
@@ -353,6 +745,13 @@
   "publisher": "blog.google",
   "published": "2026-12-22"
  },
+ "c0fe121c0d6454c5": {
+  "url": "https://www.datacenterdynamics.com/en/news/anthropic-to-use-all-of-spacex-xais-colossus-1-data-center-compute",
+  "title": "Anthropic to use all of SpaceX-xAI's Colossus 1 data center compute",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-05-06",
+  "reader": "claude-opus-5-6"
+ },
  "c342217317bff1db": {
   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -365,6 +764,97 @@
   "publisher": "Tom's Hardware",
   "published": "2026-12-25"
  },
+ "d243891b591e4d05": {
+  "url": "https://www.cnbc.com/2026/11/07/anthropic-ipo-ai-data-center-backlash.html",
+  "title": "Anthropic IPO meets AI backlash after midterms show stinging rebuke of data centers",
+  "publisher": "CNBC",
+  "published": "2026-11-07",
+  "reader": "claude-opus-5-6"
+ },
+ "d29ba31e882ca4ca": {
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-collection",
+  "title": "Google I/O 2026: News and announcements",
+  "publisher": "Google AI",
+  "published": "2026-05-19",
+  "reader": "claude-opus-5-6"
+ },
+ "d2dd9d7283fd9130": {
+  "url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-to-tackle-chip-smuggling-by-leasing-advanced-ai-chips-to-regional-cloud-providers-rather-than-selling-them-end-to-end-compliance-business-model-means-nvidia-will-retain-ownership-of-chips-for-entire-useful-lifespan-starting-with-vera-rubin",
+  "title": "Nvidia to tackle chip smuggling by leasing advanced AI chips to regional cloud providers, rather than selling them",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-11",
+  "reader": "claude-opus-5-6"
+ },
+ "d80318ff2a45a33a": {
+  "url": "https://www.datacenterdynamics.com/en/news/meta-and-amd-sign-mutli-year-agreement-for-6gw-gpu-deployment",
+  "title": "Meta and AMD sign multi-year agreement for 6GW GPU deployment",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-02-24",
+  "reader": "claude-opus-5-6"
+ },
+ "dab2a335b9a73af0": {
+  "url": "https://openai.com/index/cerebras-partnership",
+  "title": "OpenAI partners with Cerebras",
+  "publisher": "OpenAI",
+  "published": "2026-01-14",
+  "reader": "claude-opus-5-6"
+ },
+ "dab2aba705069665": {
+  "url": "https://www.datacenterdynamics.com/en/news/risc-v-chip-designer-sifive-raises-400m-in-funding-round-that-saw-participation-from-nvidia",
+  "title": "RISC-V chip designer SiFive raises $400m in funding round that includes Nvidia",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-04-09",
+  "reader": "claude-opus-5-6"
+ },
+ "dae7d1b0dd034e13": {
+  "url": "https://ir.amd.com/news-events/press-releases/detail/1295/amd-reports-second-quarter-2026-financial-results",
+  "title": "AMD Reports Second Quarter 2026 Financial Results",
+  "publisher": "AMD",
+  "published": "2026-08-04",
+  "reader": "claude-opus-5-6"
+ },
+ "db07ba8912bf9b1d": {
+  "url": "https://www.datacenterdynamics.com/en/news/openai-signs-loi-to-deploy-at-least-10gw-of-ai-data-centers-with-nvidia-hardware-nvidia-to-invest-up-to-100bn-in-openai",
+  "title": "OpenAI signs LOI to deploy 'at least' 10GW of AI data centers with Nvidia hardware, Nvidia to invest 'up to' $100bn in OpenAI",
+  "publisher": "Data Center Dynamics",
+  "published": "2025-09-22",
+  "reader": "claude-opus-5-6"
+ },
+ "db43ed1930fb3fcd": {
+  "url": "https://www.datacenterdynamics.com/en/news/french-ai-firm-mistral-signs-12bn-deal-to-lease-ecodatacenter-facility-in-sweden",
+  "title": "French AI firm Mistral signs $1.2bn deal to build EcoDataCenter facility in Sweden",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-02-11",
+  "reader": "claude-opus-5-6"
+ },
+ "dfe7e0c6ff398140": {
+  "url": "https://openai.com/index/introducing-gpt-5-5",
+  "title": "Introducing GPT-5.5",
+  "publisher": "OpenAI",
+  "published": "2026-04-23",
+  "reader": "claude-opus-5-6"
+ },
+ "e0af4b3dd3b25e59": {
+  "url": "https://www.datacenterdynamics.com/en/news/google-and-anthropic-confirm-massive-1gw-cloud-deal-with-up-to-one-million-google-tpus",
+  "title": "Google and Anthropic confirm massive 1GW+ cloud deal with up to 1 million Google TPUs",
+  "publisher": "Data Center Dynamics",
+  "published": "2025-10-24",
+  "reader": "claude-opus-5-6"
+ },
+ "e19fbb75eb44457e": {
+  "url": "https://openai.com/index/gpt-5-6",
+  "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
+  "publisher": "OpenAI",
+  "published": "2026-07-09",
+  "reader": "claude-opus-5-6"
+ },
+ "e2003d266f91e78e": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/openai-hit-with-sweeping-probe-from-massive-coalition-of-42-us-state-attorneys-general-just-days-after-reported-ipo-filing-subpoena-targets-chatgpt-makers-ads-data-practices-handling-of-minors-model-sycophancy-and-safety-policies",
+  "title": "OpenAI hit with sweeping probe from massive coalition of 42 US state attorneys general",
+  "publisher": "Tom's Hardware",
+  "published": "2026-06-14",
+  "reader": "claude-opus-5-6"
+ },
  "e6443627d00b7d4c": {
   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
   "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
@@ -376,6 +866,13 @@
   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
   "publisher": "metr.org",
   "published": "2026-12-23"
+ },
+ "e7232d52f37fd859": {
+  "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+  "title": "Introducing Claude Fable 5.1 and Claude Mythos 5.1",
+  "publisher": "Anthropic",
+  "published": "2026-09-15",
+  "reader": "claude-opus-5-6"
  },
  "e7ad1fd9e4fe6988": {
   "url": "https://coldwar2.org/report-nvidia-chips-found-in",
@@ -400,6 +897,34 @@
   "title": "Why tech made us feel insane this year",
   "publisher": "TechCrunch",
   "published": "2026-12-24"
+ },
+ "f102e443156ffdb4": {
+  "url": "https://techcrunch.com/2026/08/26/nvidia-closes-in-on-hugging-face-acquisition",
+  "title": "Nvidia closes in on Hugging Face acquisition",
+  "publisher": "TechCrunch",
+  "published": "2026-08-26",
+  "reader": "claude-opus-5-6"
+ },
+ "f4456307be822ea8": {
+  "url": "https://www.datacenterdynamics.com/en/news/openai-claims-to-have-secured-10gw-of-ai-infrastructure-capacity-ahead-of-2029-target",
+  "title": "OpenAI claims to have secured 10GW of AI infrastructure capacity ahead of 2029 target",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-05-01",
+  "reader": "claude-opus-5-6"
+ },
+ "fa4fe6f1d0157298": {
+  "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",
+  "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
+  "publisher": "TechCrunch",
+  "published": "2026-12-17",
+  "reader": "claude-opus-5-6"
+ },
+ "fd9501555129fca1": {
+  "url": "https://www.tomshardware.com/tech-industry/big-tech/anthropic-openai-spacexai-and-google-face-antitrust-lawsuit-for-agreeing-to-slow-ai-development-plaintiffs-say-plan-has-been-in-motion-for-months-before-calls-agreement-self-serving",
+  "title": "Anthropic, OpenAI, SpaceXAI, and Google face antitrust lawsuit for agreeing to slow AI development",
+  "publisher": "Tom's Hardware",
+  "published": "2026-09-20",
+  "reader": "claude-opus-5-6"
  },
  "fd9eeb21f7a3e12f": {
   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",

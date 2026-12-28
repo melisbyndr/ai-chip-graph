@@ -101,6 +101,7 @@ class Store:
             if match:
                 self.by_qid[match["qid"]] = eid
         entity = self.entities[eid]
+        entity["first_seen"] = min(entity["first_seen"], article.published.isoformat())  # Older news can arrive later.
         for spelling in {k, key(raw.name, group)}:
             if spelling not in entity["keys"] and self.index.get((group, spelling), eid) == eid:
                 entity["keys"].append(spelling)

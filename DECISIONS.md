@@ -16,6 +16,7 @@ What we decided while building this, which problems we found and what we did abo
 | A product mentioned only for comparison still enters with its maker | The link is stated and useful |
 | Described groups such as "Chinese AI firms" enter as `group` | The fact is valuable even without a proper name. Single vague words such as "customers" stay out |
 | Developments such as new terms of service enter as `event` | They matter and are not a link between two names |
+| Older news was added once, read by Claude and not by the daily open-weight model | The daily run only sees the last 3 days, and its free tokens are needed for new articles. The rules on names, types and direction are the same, but no second reading ran. Three of the 75 sources were opened to check: two needed corrections, made before loading |
 
 ## Problems and fixes
 

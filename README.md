@@ -12,6 +12,8 @@ Facts from different articles connect into chains:
 
 Each fact keeps the sentence and the link it came from.
 
+The daily run began on 26 December 2026. Older news, from September 2025 on, was [added afterwards](backfill/2026.json) by Claude from search excerpts, mostly the opening of each article. Those articles are marked `reader` in `data/articles.json`. Their facts always keep the link, but not always a quote, and are not part of the results below.
+
 ## How it works
 
 ```mermaid
@@ -61,6 +63,7 @@ So nearly one fact in five is wrong, and wrong facts are not removed by hand. Cl
 pip install -e .
 export LLM_API_KEY=...        # free Groq key
 newsgraph update --limit 5    # read new articles
+newsgraph backfill backfill/2026.json  # add older news from a file
 newsgraph sync                # load Neo4j, needs NEO4J_URI, NEO4J_USERNAME and NEO4J_PASSWORD
 newsgraph ask "Who supplies OpenAI?"
 ```

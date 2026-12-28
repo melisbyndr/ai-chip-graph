@@ -14,6 +14,21 @@
    }
   }
  },
+ "01e8b3927c583bed": {
+  "subject": "person:charlie-holtz",
+  "relation": "LEADS",
+  "object": "org:conductor",
+  "sources": {
+   "2f7abd088fe66e28": {
+    "published": "2026-11-04",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "founder and CEO",
+    "quote": ""
+   }
+  }
+ },
  "02a95498ee09f8a6": {
   "subject": "org:google",
   "relation": "USES",
@@ -44,6 +59,36 @@
    }
   }
  },
+ "0335119e4310fae3": {
+  "subject": "org:bpifrance",
+  "relation": "INVESTS_IN",
+  "object": "org:mistral",
+  "sources": {
+   "9efbcfcba76c2a0a": {
+    "published": "2026-12-17",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "part of €229m debt funding, with state cover",
+    "quote": ""
+   }
+  }
+ },
+ "03c9d416a4bf3934": {
+  "subject": "org:anthropic",
+  "relation": "LAUNCHES",
+  "object": "thing:claude-opus-4-6",
+  "sources": {
+   "6c20810f6d90adf9": {
+    "published": "2026-02-05",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "Claude Opus 4.6 is available today on claude.ai"
+   }
+  }
+ },
  "03e552abade0606b": {
   "subject": "thing:opus-5-5",
   "relation": "PRODUCT_OF",
@@ -56,6 +101,14 @@
     "amount": "",
     "detail": "",
     "quote": "Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus …"
+   },
+   "0dd3bed5c7dd1c27": {
+    "published": "2026-09-22",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "We’re introducing Claude Opus 5.5, the first model in our new Claude 5.5 family"
    }
   }
  },
@@ -74,6 +127,21 @@
    }
   }
  },
+ "045d146b5d4611ed": {
+  "subject": "group:ai-chatbot-subscribers",
+  "relation": "SUES",
+  "object": "org:google",
+  "sources": {
+   "fd9501555129fca1": {
+    "published": "2026-09-20",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "proposed antitrust class action",
+    "quote": "Anthropic, OpenAI, SpaceXAI, and Google face antitrust lawsuit for agreeing to slow AI development"
+   }
+  }
+ },
  "04bdf146cf5f5d88": {
   "subject": "thing:litert-builds-of-qwen4",
   "relation": "PRODUCT_OF",
@@ -86,6 +154,21 @@
     "amount": "",
     "detail": "builds",
     "quote": "RTX Spark laptops aside, which have up to 128GB of unified memory like Macs, laptops with less memory may have to use more highly compressed …"
+   }
+  }
+ },
+ "04fe03774a550601": {
+  "subject": "org:ribbit",
+  "relation": "INVESTS_IN",
+  "object": "org:hiro-finance",
+  "sources": {
+   "574c83d08b03d1ff": {
+    "published": "2026-04-13",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "earlier backer",
+    "quote": ""
    }
   }
  },
@@ -154,6 +237,21 @@
     "amount": "",
     "detail": "embedded evaluators program",
     "quote": "Between Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to investigate misalignment in Anthropic models."
+   }
+  }
+ },
+ "077b75b0c44d8091": {
+  "subject": "thing:gemini-3-5-flash-lite",
+  "relation": "PRODUCT_OF",
+  "object": "org:google-deepmind",
+  "sources": {
+   "2c661e6a17e849ae": {
+    "published": "2026-07-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google DeepMind released Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
    }
   }
  },
@@ -259,6 +357,14 @@
     "amount": "",
     "detail": "wafer‑scale AI chip",
     "quote": "The researchers at Harvard and Meta, who reported their idle power measurements back in April, showed that the CS-3 idles at 80% of its rated …"
+   },
+   "283dfc85c3c340ff": {
+    "published": "2026-03-13",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
    }
   }
  },
@@ -274,6 +380,36 @@
     "amount": "",
     "detail": "large language model",
     "quote": "Conducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with …"
+   }
+  }
+ },
+ "0bec68dd7404a424": {
+  "subject": "org:oracle",
+  "relation": "USES",
+  "object": "thing:amd-helios",
+  "sources": {
+   "ab7a8171fb948d47": {
+    "published": "2026-11-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "first systems",
+    "quote": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads"
+   }
+  }
+ },
+ "0c1de81904d873fa": {
+  "subject": "org:humain",
+  "relation": "PARTNERS_WITH",
+  "object": "org:mistral",
+  "sources": {
+   "b73cdb658b2e970f": {
+    "published": "2026-08-26",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "sovereign AI in Saudi Arabia",
+    "quote": "Mistral and Humain are teaming up to bring sovereign AI compute to Saudi Arabia"
    }
   }
  },
@@ -337,6 +473,44 @@
    }
   }
  },
+ "0e318be38a2ad68d": {
+  "subject": "org:samsung",
+  "relation": "BUILDS_IN",
+  "object": "place:south-korea",
+  "sources": {
+   "3ce8d434ad1f2e8f": {
+    "published": "2026-01-05",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "memory fabs",
+    "quote": "Both companies are currently constructing new fabs in South Korea"
+   },
+   "6986a13abe8dd9bc": {
+    "published": "2026-06-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "two new fabs",
+    "quote": "construction of four production facilities, with Samsung and SK Hynix each building two"
+   }
+  }
+ },
+ "0e43b9960ef6428b": {
+  "subject": "org:samsung",
+  "relation": "SUPPLIES",
+  "object": "org:nvidia",
+  "sources": {
+   "3ce8d434ad1f2e8f": {
+    "published": "2026-01-05",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "HBM4, in discussion",
+    "quote": ""
+   }
+  }
+ },
  "0fa1094dc67c7298": {
   "subject": "org:nvidia",
   "relation": "USES",
@@ -349,6 +523,21 @@
     "amount": "",
     "detail": "6–9% of world EUV capacity",
     "quote": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
+   }
+  }
+ },
+ "0fa28f09a0c36257": {
+  "subject": "group:ai-chatbot-subscribers",
+  "relation": "SUES",
+  "object": "org:anthropic",
+  "sources": {
+   "fd9501555129fca1": {
+    "published": "2026-09-20",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "proposed antitrust class action",
+    "quote": "Anthropic, OpenAI, SpaceXAI, and Google face antitrust lawsuit for agreeing to slow AI development"
    }
   }
  },
@@ -409,6 +598,36 @@
     "amount": "",
     "detail": "ASSURE Act, state regulators inside AI companies, mandatory pre‑release waiting periods, kill‑switch",
     "quote": "- In 2025 California passed a bill to regulate AI labs, and in 2027 they can decide to tighten this down from the frontier labs …"
+   }
+  }
+ },
+ "11418858b27b1843": {
+  "subject": "org:aws",
+  "relation": "SUPPLIES",
+  "object": "org:openai",
+  "sources": {
+   "f4456307be822ea8": {
+    "published": "2026-05-01",
+    "status": "announced",
+    "day": null,
+    "amount": "$100bn",
+    "detail": "2GW of Trainium, expanded cloud contract",
+    "quote": "an agreement to use 2GW of Amazon Web Services' (AWS) Trainium chips"
+   }
+  }
+ },
+ "1171181cff77295b": {
+  "subject": "org:openai",
+  "relation": "USES",
+  "object": "thing:trainium",
+  "sources": {
+   "f4456307be822ea8": {
+    "published": "2026-05-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "2GW",
+    "quote": "an agreement to use 2GW of Amazon Web Services' (AWS) Trainium chips"
    }
   }
  },
@@ -502,6 +721,21 @@
    }
   }
  },
+ "122577ff0e93efe2": {
+  "subject": "org:coreweave",
+  "relation": "SUPPLIES",
+  "object": "org:wayve",
+  "sources": {
+   "bac405b6a5de549c": {
+    "published": "2026-11-09",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "cloud compute, multi-year deal",
+    "quote": "Wayve will train its foundation models on CoreWeave Cloud with Nvidia Blackwell GPUs"
+   }
+  }
+ },
  "1228568b9682b6ac": {
   "subject": "thing:max",
   "relation": "PRODUCT_OF",
@@ -559,6 +793,21 @@
     "amount": "",
     "detail": "",
     "quote": "He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — …"
+   }
+  }
+ },
+ "141bbd58dcf26028": {
+  "subject": "org:meta",
+  "relation": "ACQUIRES",
+  "object": "org:moltbook",
+  "sources": {
+   "55693c7653cce8b0": {
+    "published": "2026-03-13",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "social network for AI agents",
+    "quote": "Moltbook, was recently acquired by Meta"
    }
   }
  },
@@ -712,6 +961,36 @@
    }
   }
  },
+ "1aa59355e1dc6fbb": {
+  "subject": "thing:rtx-pro-5500",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "536d8c4e8d0d2f35": {
+    "published": "2026-11-04",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "workstation GPU",
+    "quote": ""
+   }
+  }
+ },
+ "1b1e1d0af96dc877": {
+  "subject": "org:mistral",
+  "relation": "BUILDS_IN",
+  "object": "place:borlange",
+  "sources": {
+   "db43ed1930fb3fcd": {
+    "published": "2026-02-11",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI data center, opening 2027",
+    "quote": ""
+   }
+  }
+ },
  "1b66b572edac8e10": {
   "subject": "thing:free",
   "relation": "PRODUCT_OF",
@@ -724,6 +1003,36 @@
     "amount": "",
     "detail": "",
     "quote": "Free"
+   }
+  }
+ },
+ "1b882bde1915b373": {
+  "subject": "thing:gemini-omni",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "d29ba31e882ca4ca": {
+    "published": "2026-05-19",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "We’re releasing two new models, Gemini Omni and Gemini 3.5"
+   }
+  }
+ },
+ "1c53875fa917a5cc": {
+  "subject": "org:microsoft",
+  "relation": "USES",
+  "object": "thing:amd-helios",
+  "sources": {
+   "ab7a8171fb948d47": {
+    "published": "2026-11-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "first systems",
+    "quote": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads"
    }
   }
  },
@@ -784,6 +1093,21 @@
     "amount": "",
     "detail": "performance comparison",
     "quote": "The comparison uses SPECrate 2026 int_base, where AMD estimates a score of 1,219 for two EPYC 9746 processors from internal testing, against 1,120 for two …"
+   }
+  }
+ },
+ "1ef063be63c1a472": {
+  "subject": "org:nvidia",
+  "relation": "SUPPLIES",
+  "object": "org:alibaba",
+  "sources": {
+   "536d8c4e8d0d2f35": {
+    "published": "2026-11-04",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "limited number of RTX Pro 5500 GPUs",
+    "quote": "ByteDance, Alibaba and Tencent, among others, are set to receive only a limited number"
    }
   }
  },
@@ -877,6 +1201,21 @@
    }
   }
  },
+ "2154c46e859ca32a": {
+  "subject": "group:ai-chatbot-subscribers",
+  "relation": "SUES",
+  "object": "org:openai",
+  "sources": {
+   "fd9501555129fca1": {
+    "published": "2026-09-20",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "proposed antitrust class action",
+    "quote": "Anthropic, OpenAI, SpaceXAI, and Google face antitrust lawsuit for agreeing to slow AI development"
+   }
+  }
+ },
  "2171dbeb73cf25c5": {
   "subject": "thing:nvidia-nemotron-labs-dory2-0-4b-gguf",
   "relation": "PRODUCT_OF",
@@ -889,6 +1228,36 @@
     "amount": "",
     "detail": "",
     "quote": "This is the BF16 GGUF version of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp."
+   }
+  }
+ },
+ "21fb737476979a3b": {
+  "subject": "org:restive",
+  "relation": "INVESTS_IN",
+  "object": "org:hiro-finance",
+  "sources": {
+   "574c83d08b03d1ff": {
+    "published": "2026-04-13",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "earlier backer",
+    "quote": ""
+   }
+  }
+ },
+ "222a411dd398a315": {
+  "subject": "org:google",
+  "relation": "LAUNCHES",
+  "object": "thing:gemini-omni",
+  "sources": {
+   "d29ba31e882ca4ca": {
+    "published": "2026-05-19",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "generates any output from any input",
+    "quote": "We’re releasing two new models, Gemini Omni and Gemini 3.5"
    }
   }
  },
@@ -922,6 +1291,59 @@
    }
   }
  },
+ "22e1f4ca377719a2": {
+  "subject": "org:cerebras",
+  "relation": "SUPPLIES",
+  "object": "org:openai",
+  "sources": {
+   "dab2a335b9a73af0": {
+    "published": "2026-01-14",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "750MW of compute",
+    "quote": "OpenAI is partnering with Cerebras to add 750MW of ultra low-latency AI compute"
+   },
+   "44821988862f0998": {
+    "published": "2026-01-14",
+    "status": "announced",
+    "day": null,
+    "amount": "$10 billion",
+    "detail": "750MW through 2028",
+    "quote": "OpenAI has signed a multi-year deal with wafer-scale chip company Cerebras"
+   }
+  }
+ },
+ "22f0f42122206989": {
+  "subject": "org:samsung",
+  "relation": "BUILDS_IN",
+  "object": "place:pyeongtaek",
+  "sources": {
+   "3ce8d434ad1f2e8f": {
+    "published": "2026-01-05",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "P5 facility, operational by 2028",
+    "quote": ""
+   }
+  }
+ },
+ "23e348d6d60b67f3": {
+  "subject": "thing:claude-mythos-5-1",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "e7232d52f37fd859": {
+    "published": "2026-09-15",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "We’re introducing Claude Fable 5.1 and Claude Mythos 5.1"
+   }
+  }
+ },
  "240f0d4d5cb8bb3e": {
   "subject": "thing:nemotron-dory2-0-4b",
   "relation": "USES",
@@ -952,6 +1374,21 @@
    }
   }
  },
+ "24610ba04c607145": {
+  "subject": "org:microsoft",
+  "relation": "PARTNERS_WITH",
+  "object": "org:nvidia",
+  "sources": {
+   "87209406e274eae9": {
+    "published": "2025-11-19",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "US AI infrastructure",
+    "quote": ""
+   }
+  }
+ },
  "2544d819b06e31f0": {
   "subject": "thing:mistral-5-flash",
   "relation": "PRODUCT_OF",
@@ -972,6 +1409,29 @@
     "amount": "",
     "detail": "AI model",
     "quote": "Starting from a paper describing a stochastic hydrodynamics algorithm and a teammate's CUDA implementation, a statistical physics PhD student used Mistral 5 Flash through vibe-cli …"
+   },
+   "fa4fe6f1d0157298": {
+    "published": "2026-12-17",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5"
+   }
+  }
+ },
+ "2645e82ff25f2a97": {
+  "subject": "thing:instinct-mi400",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "6a5e41b9516ee4fa": {
+    "published": "2026-07-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "AMD launches 6th Gen AMD EPYC™ CPUs, AMD Instinct™ MI400 Series GPUs, AMD Helios™"
    }
   }
  },
@@ -1095,6 +1555,29 @@
    }
   }
  },
+ "297dee3540a41983": {
+  "subject": "org:dell-technologies-capital",
+  "relation": "INVESTS_IN",
+  "object": "org:sima-ai",
+  "sources": {
+   "72adc1c0aa03ea5b": {
+    "published": "2026-09-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "Series C",
+    "quote": ""
+   },
+   "5eba3c438f5c5ab8": {
+    "published": "2026-09-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "Series C",
+    "quote": ""
+   }
+  }
+ },
  "29cd4f86b1c7bc61": {
   "subject": "org:ampixa-labs",
   "relation": "ANNOUNCES",
@@ -1170,6 +1653,21 @@
    }
   }
  },
+ "2c87ee7fe53116bf": {
+  "subject": "thing:kria-ai",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "6a5e41b9516ee4fa": {
+    "published": "2026-07-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
+   }
+  }
+ },
  "2ca924e2258ac0cd": {
   "subject": "person:stu-bresler",
   "relation": "LEADS",
@@ -1182,6 +1680,21 @@
     "amount": "",
     "detail": "chief operating officer",
     "quote": "During the announcement, PJM chief operating officer Stu Bresler criticized the growing trend of large electricity users contracting directly with existing generators, arguing that such …"
+   }
+  }
+ },
+ "2db92fed6ad9686b": {
+  "subject": "org:microsoft",
+  "relation": "SUPPLIES",
+  "object": "org:openai",
+  "sources": {
+   "ac58f30e0bcea783": {
+    "published": "2026-01-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "Azure cloud services",
+    "quote": "That single provider was Microsoft, an early backer of OpenAI"
    }
   }
  },
@@ -1230,6 +1743,29 @@
    }
   }
  },
+ "2fdd4505eafe78bc": {
+  "subject": "org:meta",
+  "relation": "USES",
+  "object": "thing:amd-helios",
+  "sources": {
+   "d80318ff2a45a33a": {
+    "published": "2026-02-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "for the first gigawatt",
+    "quote": ""
+   },
+   "ab7a8171fb948d47": {
+    "published": "2026-11-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "first systems",
+    "quote": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads"
+   }
+  }
+ },
  "304d88e783a36a73": {
   "subject": "org:anthropic",
   "relation": "USES",
@@ -1242,6 +1778,21 @@
     "amount": "",
     "detail": "Anthropic uses Claudish language in agent logs",
     "quote": "- Their logs are filled with made-up terms written in dense \"Claudish,\" making it difficult for both external auditor METR and Anthropic itself to understand …"
+   }
+  }
+ },
+ "30604f0fef4da3e1": {
+  "subject": "org:amd",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "80607c6dd9d7c0f6": {
+    "published": "2026-07-22",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "up to 2GW of Instinct MI450 GPUs",
+    "quote": ""
    }
   }
  },
@@ -1305,6 +1856,21 @@
    }
   }
  },
+ "31b015d174b1d9ef": {
+  "subject": "org:google-deepmind",
+  "relation": "LAUNCHES",
+  "object": "thing:gemini-3-5-flash-cyber",
+  "sources": {
+   "2c661e6a17e849ae": {
+    "published": "2026-07-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "Google DeepMind released Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
+   }
+  }
+ },
  "3244bfd30b5a312c": {
   "subject": "org:google-deepmind",
   "relation": "LAUNCHES",
@@ -1317,6 +1883,36 @@
     "amount": "",
     "detail": "new Gemini models shipped starting October",
     "quote": "Starting in October, we’ve been shipping new models at a fast clip."
+   }
+  }
+ },
+ "32ee1f34346bc7e8": {
+  "subject": "org:aws",
+  "relation": "USES",
+  "object": "thing:cs-3",
+  "sources": {
+   "283dfc85c3c340ff": {
+    "published": "2026-03-13",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "in its data centers",
+    "quote": ""
+   }
+  }
+ },
+ "334644baf6a8b759": {
+  "subject": "org:amd",
+  "relation": "INVESTS_IN",
+  "object": "org:anthropic",
+  "sources": {
+   "80607c6dd9d7c0f6": {
+    "published": "2026-07-22",
+    "status": "announced",
+    "day": null,
+    "amount": "$5 billion",
+    "detail": "up to",
+    "quote": "AMD has committed to make a strategic equity investment of up to $5 billion"
    }
   }
  },
@@ -1377,6 +1973,14 @@
     "amount": "",
     "detail": "model developed by Anthropic",
     "quote": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less …"
+   },
+   "5685e97eef09b169": {
+    "published": "2026-12-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
    }
   }
  },
@@ -1425,6 +2029,36 @@
    }
   }
  },
+ "37f7af68deec846b": {
+  "subject": "org:credit-agricole-cib",
+  "relation": "INVESTS_IN",
+  "object": "org:mistral",
+  "sources": {
+   "9efbcfcba76c2a0a": {
+    "published": "2026-12-17",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "part of €229m debt funding",
+    "quote": "Funding has been provided by La Banque Postale, Crédit Agricole CIB, Natixis CIB"
+   }
+  }
+ },
+ "381a82209bfe13df": {
+  "subject": "org:anthropic",
+  "relation": "LAUNCHES",
+  "object": "thing:opus-5-5",
+  "sources": {
+   "0dd3bed5c7dd1c27": {
+    "published": "2026-09-22",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "first Claude 5.5 model",
+    "quote": "We’re introducing Claude Opus 5.5, the first model in our new Claude 5.5 family"
+   }
+  }
+ },
  "39082159143e9b55": {
   "subject": "org:hpe",
   "relation": "USES",
@@ -1452,6 +2086,21 @@
     "amount": "",
     "detail": "president and CEO",
     "quote": "“New demand for electricity for data centers and electrification is happening twice as fast as the infrastructure can be built to serve it,” said David …"
+   }
+  }
+ },
+ "3abec12f76ab7933": {
+  "subject": "thing:rngd",
+  "relation": "PRODUCT_OF",
+  "object": "org:furiosaai",
+  "sources": {
+   "102f784c679e8faf": {
+    "published": "2026-11-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI chip",
+    "quote": ""
    }
   }
  },
@@ -1553,6 +2202,21 @@
    }
   }
  },
+ "3e056f387cd73b20": {
+  "subject": "org:anthropic",
+  "relation": "ANNOUNCES",
+  "object": "event:discloses-895-4-billion-in-compute-and-infrastructure-commitments",
+  "sources": {
+   "d243891b591e4d05": {
+    "published": "2026-11-07",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "in an amended IPO prospectus",
+    "quote": "substantially all of which is related to compute and infrastructure"
+   }
+  }
+ },
  "3e06459e55e29fe0": {
   "subject": "thing:hackintosh",
   "relation": "USES",
@@ -1565,6 +2229,44 @@
     "amount": "",
     "detail": "uses Metal driver for AMD RDNA3 GPUs",
     "quote": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
+   }
+  }
+ },
+ "3e084a9aa5a437fb": {
+  "subject": "thing:amd-helios",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "d80318ff2a45a33a": {
+    "published": "2026-02-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "rack-scale architecture",
+    "quote": ""
+   },
+   "6a5e41b9516ee4fa": {
+    "published": "2026-07-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "AMD launches 6th Gen AMD EPYC™ CPUs, AMD Instinct™ MI400 Series GPUs, AMD Helios™"
+   }
+  }
+ },
+ "3e613dfe691d9112": {
+  "subject": "org:mistral",
+  "relation": "BUILDS_IN",
+  "object": "place:les-ulis",
+  "sources": {
+   "9efbcfcba76c2a0a": {
+    "published": "2026-12-17",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "additional AI compute capacity",
+    "quote": ""
    }
   }
  },
@@ -1621,6 +2323,21 @@
    }
   }
  },
+ "417bf7b91eaf8b9b": {
+  "subject": "org:deepseek",
+  "relation": "COMPETES_WITH",
+  "object": "org:mistral",
+  "sources": {
+   "fa4fe6f1d0157298": {
+    "published": "2026-12-17",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "open-weight models",
+    "quote": ""
+   }
+  }
+ },
  "42022ad404737587": {
   "subject": "thing:mistral-large-4",
   "relation": "PRODUCT_OF",
@@ -1651,6 +2368,21 @@
    }
   }
  },
+ "43937d684ec64719": {
+  "subject": "thing:arm-agi",
+  "relation": "PRODUCT_OF",
+  "object": "org:arm",
+  "sources": {
+   "6d0a1e03ff729075": {
+    "published": "2026-05-17",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
+   }
+  }
+ },
  "43a27c789d51d7c5": {
   "subject": "org:google-deepmind",
   "relation": "LAUNCHES",
@@ -1678,6 +2410,51 @@
     "amount": "",
     "detail": "",
     "quote": "- Anthropic's Claude Pro $20 monthly subscription provides ~$888/month of API usage."
+   }
+  }
+ },
+ "43b5a393e03aa1a3": {
+  "subject": "thing:sohu",
+  "relation": "PRODUCT_OF",
+  "object": "org:etched",
+  "sources": {
+   "472b1bfca8c2944f": {
+    "published": "2026-01-19",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "chip for transformer models",
+    "quote": ""
+   }
+  }
+ },
+ "43ba3e97d284a9fb": {
+  "subject": "org:google",
+  "relation": "LAUNCHES",
+  "object": "thing:gemini-3-5-flash",
+  "sources": {
+   "d29ba31e882ca4ca": {
+    "published": "2026-05-19",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "first Gemini 3.5 model",
+    "quote": "We’re releasing two new models, Gemini Omni and Gemini 3.5"
+   }
+  }
+ },
+ "43e743b484455a8c": {
+  "subject": "org:cerebras",
+  "relation": "SUPPLIES",
+  "object": "org:oracle",
+  "sources": {
+   "9a7b12514815e06e": {
+    "published": "2026-11-13",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI chips",
+    "quote": ""
    }
   }
  },
@@ -1726,6 +2503,44 @@
    }
   }
  },
+ "4635e09c062b9593": {
+  "subject": "org:sk-hynix",
+  "relation": "BUILDS_IN",
+  "object": "place:south-korea",
+  "sources": {
+   "3ce8d434ad1f2e8f": {
+    "published": "2026-01-05",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "memory fabs",
+    "quote": "Both companies are currently constructing new fabs in South Korea"
+   },
+   "6986a13abe8dd9bc": {
+    "published": "2026-06-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "two new fabs",
+    "quote": "construction of four production facilities, with Samsung and SK Hynix each building two"
+   }
+  }
+ },
+ "46a601f5c3318f78": {
+  "subject": "org:mistral",
+  "relation": "LAUNCHES",
+  "object": "thing:mistral-5-flash",
+  "sources": {
+   "fa4fe6f1d0157298": {
+    "published": "2026-12-17",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "open-weight model",
+    "quote": "released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5"
+   }
+  }
+ },
  "46cec32fe0e924a0": {
   "subject": "org:mistral",
   "relation": "LAUNCHES",
@@ -1738,6 +2553,21 @@
     "amount": "",
     "detail": "higher limits and full Vibe access",
     "quote": "Mistral Pro offers higher limits across chat plus full access to coding with Mistral Vibe."
+   }
+  }
+ },
+ "4772575ab3cb2213": {
+  "subject": "org:samsung",
+  "relation": "SUPPLIES",
+  "object": "org:alibaba",
+  "sources": {
+   "b0bf0255caf22a04": {
+    "published": "2026-12-21",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "memory, reported renegotiation of multi-year agreements",
+    "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
    }
   }
  },
@@ -1861,6 +2691,21 @@
    }
   }
  },
+ "4c060e8bca0a6c20": {
+  "subject": "org:intel-capital",
+  "relation": "INVESTS_IN",
+  "object": "org:epic-microsystems",
+  "sources": {
+   "9c348b525929a889": {
+    "published": "2026-03-25",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "Series A",
+    "quote": ""
+   }
+  }
+ },
  "4d3169cbd260c8f9": {
   "subject": "org:pentagon",
   "relation": "ANNOUNCES",
@@ -1906,6 +2751,36 @@
    }
   }
  },
+ "4fa782cf0608d139": {
+  "subject": "org:aws",
+  "relation": "PARTNERS_WITH",
+  "object": "org:cerebras",
+  "sources": {
+   "283dfc85c3c340ff": {
+    "published": "2026-03-13",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI inference on Amazon Bedrock",
+    "quote": "has partnered with Cerebras Systems to deliver an AI inference solution"
+   }
+  }
+ },
+ "502e1ebf070fcd23": {
+  "subject": "org:arm",
+  "relation": "LAUNCHES",
+  "object": "thing:arm-agi",
+  "sources": {
+   "6d0a1e03ff729075": {
+    "published": "2026-05-17",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "data center processor, March 2026",
+    "quote": ""
+   }
+  }
+ },
  "505d3e3527dc591a": {
   "subject": "event:shares-climb-110-as-investors-bet-on-printers-to-protect-records",
   "relation": "AFFECTS",
@@ -1933,6 +2808,21 @@
     "amount": "",
     "detail": "AI data‑center satellite program",
     "quote": "But with the FCC's greenlighting last month of an additional 1 million AI data center satellites as part of SpaceX's proposed, called Starmind, that number …"
+   }
+  }
+ },
+ "51d14f2df4400447": {
+  "subject": "thing:gemini-3-5-flash",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "d29ba31e882ca4ca": {
+    "published": "2026-05-19",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "We’re releasing two new models, Gemini Omni and Gemini 3.5"
    }
   }
  },
@@ -2071,6 +2961,51 @@
    }
   }
  },
+ "556ca935f0cd36f6": {
+  "subject": "org:nvidia",
+  "relation": "INVESTS_IN",
+  "object": "org:sifive",
+  "sources": {
+   "dab2aba705069665": {
+    "published": "2026-04-09",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "$400 million Series G",
+    "quote": "Investors in the Atreides Management-led round included Nvidia, Apollo Global Management, Point72 Turion"
+   }
+  }
+ },
+ "55c5963f672df265": {
+  "subject": "group:42-us-state-attorneys-general",
+  "relation": "REGULATES",
+  "object": "org:openai",
+  "sources": {
+   "e2003d266f91e78e": {
+    "published": "2026-06-14",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "investigation with subpoena",
+    "quote": "sweeping probe from massive coalition of 42 US state attorneys general"
+   }
+  }
+ },
+ "56004925d423962d": {
+  "subject": "org:scaleup-europe-fund",
+  "relation": "INVESTS_IN",
+  "object": "org:mistral",
+  "sources": {
+   "6bfdc6b44c330a99": {
+    "published": "2026-09-08",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "co-led the Series D",
+    "quote": ""
+   }
+  }
+ },
  "563c19457d436dc1": {
   "subject": "thing:mcp-server",
   "relation": "PRODUCT_OF",
@@ -2086,6 +3021,44 @@
    }
   }
  },
+ "56d4e6f311678278": {
+  "subject": "org:natixis-cib",
+  "relation": "INVESTS_IN",
+  "object": "org:mistral",
+  "sources": {
+   "9efbcfcba76c2a0a": {
+    "published": "2026-12-17",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "part of €229m debt funding",
+    "quote": "Funding has been provided by La Banque Postale, Crédit Agricole CIB, Natixis CIB"
+   }
+  }
+ },
+ "576daf995adff844": {
+  "subject": "org:mistral",
+  "relation": "BUILDS_IN",
+  "object": "place:bruyeres-le-chatel",
+  "sources": {
+   "58388053e5309f75": {
+    "published": "2026-03-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "44MW AI data center",
+    "quote": "It will install the hardware at a data center in Bruyères-le-Châtel, south of Paris"
+   },
+   "8f5b62202792cb59": {
+    "published": "2026-03-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI data center",
+    "quote": ""
+   }
+  }
+ },
  "577bd12d92d9b9ea": {
   "subject": "org:mistral",
   "relation": "LAUNCHES",
@@ -2098,6 +3071,36 @@
     "amount": "",
     "detail": "paid tier of Vibe",
     "quote": "Mistral Pro offers higher limits across chat plus full access to coding with Mistral Vibe."
+   }
+  }
+ },
+ "577f5093904dd2d2": {
+  "subject": "org:anthropic",
+  "relation": "USES",
+  "object": "thing:instinct",
+  "sources": {
+   "80607c6dd9d7c0f6": {
+    "published": "2026-07-22",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "MI450 Series",
+    "quote": ""
+   }
+  }
+ },
+ "5783cb006c4e4e7b": {
+  "subject": "person:gavin-uberti",
+  "relation": "LEADS",
+  "object": "org:etched",
+  "sources": {
+   "472b1bfca8c2944f": {
+    "published": "2026-01-19",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "co-founder",
+    "quote": ""
    }
   }
  },
@@ -2176,6 +3179,36 @@
    }
   }
  },
+ "5b6b9d903939f1d3": {
+  "subject": "person:rodrigo-liang",
+  "relation": "LEADS",
+  "object": "org:sambanova",
+  "sources": {
+   "02eac558b02e5480": {
+    "published": "2026-07-08",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "CEO and co-founder",
+    "quote": ""
+   }
+  }
+ },
+ "5c25ba088a3dafd6": {
+  "subject": "thing:ryzen-ai-embedded-x100",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "6a5e41b9516ee4fa": {
+    "published": "2026-07-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
+   }
+  }
+ },
  "5c6d7426e555d995": {
   "subject": "org:meta",
   "relation": "LAUNCHES",
@@ -2206,6 +3239,21 @@
    }
   }
  },
+ "5e7e882b4de54c03": {
+  "subject": "org:google",
+  "relation": "LAUNCHES",
+  "object": "thing:gemini-4-hydrogen",
+  "sources": {
+   "b609acd62fea2333": {
+    "published": "2026-12-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "we introduced Gemini 4 Neon, Carbon, and Hydrogen"
+   }
+  }
+ },
  "5e9219fe58e670a2": {
   "subject": "org:ampixa-labs",
   "relation": "USES",
@@ -2233,6 +3281,21 @@
     "amount": "",
     "detail": "",
     "quote": "It also gains 19 points over Opus 5.5 on Terminal-Bench-Science and gains 10 points over Opus 5.5 on FrontierPhysics, though GPT-6.3 Astra still leads both"
+   }
+  }
+ },
+ "5ee0640257920df4": {
+  "subject": "person:lee-jae-myung",
+  "relation": "LEADS",
+  "object": "place:south-korea",
+  "sources": {
+   "6986a13abe8dd9bc": {
+    "published": "2026-06-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "president",
+    "quote": ""
    }
   }
  },
@@ -2356,6 +3419,21 @@
    }
   }
  },
+ "639fa9a72bc03e2a": {
+  "subject": "thing:claude-opus-4-6",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "6c20810f6d90adf9": {
+    "published": "2026-02-05",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Claude Opus 4.6 is available today on claude.ai"
+   }
+  }
+ },
  "63c107fc7bc560a8": {
   "subject": "org:asus",
   "relation": "USES",
@@ -2386,6 +3464,66 @@
    }
   }
  },
+ "645db1c9be3e9c7f": {
+  "subject": "org:openai",
+  "relation": "LAUNCHES",
+  "object": "thing:gpt-5-6-luna",
+  "sources": {
+   "e19fbb75eb44457e": {
+    "published": "2026-07-09",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "most cost-efficient model",
+    "quote": ""
+   }
+  }
+ },
+ "646f6756ef6dbe6e": {
+  "subject": "org:nvidia",
+  "relation": "INVESTS_IN",
+  "object": "org:openai",
+  "sources": {
+   "db07ba8912bf9b1d": {
+    "published": "2025-09-22",
+    "status": "announced",
+    "day": null,
+    "amount": "$100 billion",
+    "detail": "up to, letter of intent",
+    "quote": "Nvidia will invest up to $100 billion in OpenAI"
+   }
+  }
+ },
+ "651322200064a380": {
+  "subject": "org:google",
+  "relation": "PARTNERS_WITH",
+  "object": "org:nvidia",
+  "sources": {
+   "87209406e274eae9": {
+    "published": "2025-11-19",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "US AI infrastructure",
+    "quote": ""
+   }
+  }
+ },
+ "651fb975ef4d530f": {
+  "subject": "org:atreides-management",
+  "relation": "INVESTS_IN",
+  "object": "org:sifive",
+  "sources": {
+   "dab2aba705069665": {
+    "published": "2026-04-09",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "led $400 million Series G",
+    "quote": "Investors in the Atreides Management-led round included Nvidia, Apollo Global Management, Point72 Turion"
+   }
+  }
+ },
  "65305e3365230e60": {
   "subject": "thing:nemotron",
   "relation": "PRODUCT_OF",
@@ -2398,6 +3536,21 @@
     "amount": "",
     "detail": "",
     "quote": "He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — …"
+   }
+  }
+ },
+ "6752d38884a3990d": {
+  "subject": "org:cerebras",
+  "relation": "PARTNERS_WITH",
+  "object": "org:openai",
+  "sources": {
+   "dab2a335b9a73af0": {
+    "published": "2026-01-14",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "750MW of low-latency compute",
+    "quote": "OpenAI is partnering with Cerebras to add 750MW of ultra low-latency AI compute"
    }
   }
  },
@@ -2536,6 +3689,21 @@
    }
   }
  },
+ "6abc12864d1f6840": {
+  "subject": "org:nscale",
+  "relation": "SUPPLIES",
+  "object": "org:microsoft",
+  "sources": {
+   "859f8c4f4e5a7fc0": {
+    "published": "2026-08-26",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI infrastructure",
+    "quote": ""
+   }
+  }
+ },
  "6ad66142e7c0fa70": {
   "subject": "thing:pariposer",
   "relation": "PRODUCT_OF",
@@ -2551,6 +3719,44 @@
    }
   }
  },
+ "6b45cb7cd06cd67d": {
+  "subject": "person:michael-intrator",
+  "relation": "LEADS",
+  "object": "org:coreweave",
+  "sources": {
+   "06922eb80e77f6f5": {
+    "published": "2026-04-10",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "co-founder, CEO and chairman",
+    "quote": ""
+   }
+  }
+ },
+ "6c3af6b1820aae12": {
+  "subject": "org:samsung",
+  "relation": "INVESTS_IN",
+  "object": "org:mistral",
+  "sources": {
+   "6bfdc6b44c330a99": {
+    "published": "2026-09-08",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "led the €3 billion Series D",
+    "quote": "Samsung Electronics led the round"
+   },
+   "71558f7ef7f54ade": {
+    "published": "2026-11-20",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "led the Series D",
+    "quote": ""
+   }
+  }
+ },
  "6c77004958474fac": {
   "subject": "thing:bulldozer",
   "relation": "PRODUCT_OF",
@@ -2563,6 +3769,21 @@
     "amount": "",
     "detail": "AMD CPU",
     "quote": "For reference, Bulldozer (2011) is bdver1, Piledriver (2012) is bdver2, Steamroller (2014) is bdver3, and Excavator (2015) is bdver4."
+   }
+  }
+ },
+ "6c9709e2f49eb7b7": {
+  "subject": "org:nvidia",
+  "relation": "ANNOUNCES",
+  "object": "event:will-lease-vera-rubin-systems-and-keep-ownership-instead-of-selling-them",
+  "sources": {
+   "d2dd9d7283fd9130": {
+    "published": "2026-12-11",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "to prevent smuggling",
+    "quote": "retain ownership of them for their entire useful life"
    }
   }
  },
@@ -2611,6 +3832,44 @@
    }
   }
  },
+ "6d7f0fa9b973318e": {
+  "subject": "org:amplify",
+  "relation": "INVESTS_IN",
+  "object": "org:sima-ai",
+  "sources": {
+   "72adc1c0aa03ea5b": {
+    "published": "2026-09-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "co-led $150 million Series C",
+    "quote": "raised a $150 million Series C led by Fidelity and Amplify"
+   },
+   "5eba3c438f5c5ab8": {
+    "published": "2026-09-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "co-led $150 million Series C",
+    "quote": "The Series C round was co-led by Fidelity Management & Research Company and Amplify"
+   }
+  }
+ },
+ "6df5796c1b989670": {
+  "subject": "org:amd",
+  "relation": "LAUNCHES",
+  "object": "thing:instinct-mi400",
+  "sources": {
+   "6a5e41b9516ee4fa": {
+    "published": "2026-07-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "GPU series",
+    "quote": "AMD launches 6th Gen AMD EPYC™ CPUs, AMD Instinct™ MI400 Series GPUs, AMD Helios™"
+   }
+  }
+ },
  "6e82b43ad959a28d": {
   "subject": "org:openai",
   "relation": "LAUNCHES",
@@ -2623,6 +3882,36 @@
     "amount": "",
     "detail": "update to the financial‑services version of ChatGPT",
     "quote": "Today, we’re building on those advances with an update to ChatGPT for Financial Services."
+   }
+  }
+ },
+ "6edf5621454050fe": {
+  "subject": "thing:gemini-4-neon",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "b609acd62fea2333": {
+    "published": "2026-12-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "we introduced Gemini 4 Neon, Carbon, and Hydrogen"
+   }
+  }
+ },
+ "6f00943d3b8ec237": {
+  "subject": "org:nvidia",
+  "relation": "PARTNERS_WITH",
+  "object": "org:openai",
+  "sources": {
+   "87209406e274eae9": {
+    "published": "2025-11-19",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "at least 10GW of systems",
+    "quote": ""
    }
   }
  },
@@ -2656,6 +3945,21 @@
    }
   }
  },
+ "7117e77048a99078": {
+  "subject": "org:touring-capital",
+  "relation": "INVESTS_IN",
+  "object": "org:infinity",
+  "sources": {
+   "47112a31dd861591": {
+    "published": "2026-07-20",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "$15 million round",
+    "quote": "AI infrastructure company Infinity announced a $15 million raise at a $100 million valuation"
+   }
+  }
+ },
  "713f445fa0175aa6": {
   "subject": "thing:model-4",
   "relation": "PRODUCT_OF",
@@ -2683,6 +3987,81 @@
     "amount": "",
     "detail": "internal AI models",
     "quote": "So it’s pervasive; the earlier contexts wrote code with [redacted software name]-style naming from memory."
+   }
+  }
+ },
+ "71503c800e842896": {
+  "subject": "place:china",
+  "relation": "REGULATES",
+  "object": "org:nvidia",
+  "sources": {
+   "833f21d04afa9e5b": {
+    "published": "2026-12-07",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "non-public conditions for the Mellanox deal",
+    "quote": "Chinese antitrust regulators wouldn’t approve the deal unless Nvidia agreed to several nonpublic provisions"
+   }
+  }
+ },
+ "7210453e2983e7fb": {
+  "subject": "thing:gemini-3-5-flash-cyber",
+  "relation": "PRODUCT_OF",
+  "object": "org:google-deepmind",
+  "sources": {
+   "2c661e6a17e849ae": {
+    "published": "2026-07-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google DeepMind released Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
+   }
+  }
+ },
+ "7329f3c021d4d601": {
+  "subject": "org:tsmc",
+  "relation": "SUPPLIES",
+  "object": "org:sk-hynix",
+  "sources": {
+   "80130d4119fc4aac": {
+    "published": "2026-12-15",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "base die for HBM4E",
+    "quote": ""
+   }
+  }
+ },
+ "73909ade59cecdb8": {
+  "subject": "person:sarah-friar",
+  "relation": "LEADS",
+  "object": "org:openai",
+  "sources": {
+   "ac58f30e0bcea783": {
+    "published": "2026-01-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "chief financial officer",
+    "quote": ""
+   }
+  }
+ },
+ "73bc3384437de62e": {
+  "subject": "org:nvidia",
+  "relation": "SUPPLIES",
+  "object": "org:bytedance",
+  "sources": {
+   "536d8c4e8d0d2f35": {
+    "published": "2026-11-04",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "limited number of RTX Pro 5500 GPUs",
+    "quote": "ByteDance, Alibaba and Tencent, among others, are set to receive only a limited number"
    }
   }
  },
@@ -2731,6 +4110,29 @@
    }
   }
  },
+ "7566e3f79e339345": {
+  "subject": "org:nscale",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "859f8c4f4e5a7fc0": {
+    "published": "2026-08-26",
+    "status": "rumoured",
+    "day": null,
+    "amount": "$45 billion",
+    "detail": "AI compute",
+    "quote": "has signed a deal to rent about $45 billion in AI compute from Nscale"
+   },
+   "6233540d51065bc7": {
+    "published": "2026-08-27",
+    "status": "rumoured",
+    "day": null,
+    "amount": "$45 billion",
+    "detail": "460MW for six years",
+    "quote": "Anthropic has signed a $45 billion AI cloud capacity agreement with Nscale"
+   }
+  }
+ },
  "7567a6814f7cbc09": {
   "subject": "org:anthropic",
   "relation": "LAUNCHES",
@@ -2743,6 +4145,14 @@
     "amount": "",
     "detail": "release of new AI model",
     "quote": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less …"
+   },
+   "5685e97eef09b169": {
+    "published": "2026-12-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
    }
   }
  },
@@ -2776,6 +4186,51 @@
    }
   }
  },
+ "77c91a3025529301": {
+  "subject": "org:sk-hynix",
+  "relation": "SUPPLIES",
+  "object": "org:bytedance",
+  "sources": {
+   "b0bf0255caf22a04": {
+    "published": "2026-12-21",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "memory, reported renegotiation of multi-year agreements",
+    "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
+   }
+  }
+ },
+ "783cafad6c27802c": {
+  "subject": "org:cerebras",
+  "relation": "SUPPLIES",
+  "object": "org:microsoft",
+  "sources": {
+   "9a7b12514815e06e": {
+    "published": "2026-11-13",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI chips",
+    "quote": "Wafer-scale chip and AI cloud company Cerebras has secured a contract with Microsoft"
+   }
+  }
+ },
+ "7840cb910ca072ff": {
+  "subject": "thing:epyc",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "6a5e41b9516ee4fa": {
+    "published": "2026-07-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "AMD launches 6th Gen AMD EPYC™ CPUs, AMD Instinct™ MI400 Series GPUs, AMD Helios™"
+   }
+  }
+ },
  "7870bc21570c0394": {
   "subject": "thing:chatgpt-for-financial-services",
   "relation": "USES",
@@ -2788,6 +4243,21 @@
     "amount": "",
     "detail": "financial data source",
     "quote": "We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, …"
+   }
+  }
+ },
+ "789e2585b2af9ad7": {
+  "subject": "thing:claude-fable-5-1",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "e7232d52f37fd859": {
+    "published": "2026-09-15",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "We’re introducing Claude Fable 5.1 and Claude Mythos 5.1"
    }
   }
  },
@@ -2836,6 +4306,21 @@
    }
   }
  },
+ "7a25c44cbff07978": {
+  "subject": "org:arm",
+  "relation": "INVESTS_IN",
+  "object": "org:olix",
+  "sources": {
+   "5ae50be87ca866b3": {
+    "published": "2026-08-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "$312 million Series B",
+    "quote": "The fundraise saw participation from Arm, Fundomo, Hudson River Trading"
+   }
+  }
+ },
  "7a3429ceca0f9e39": {
   "subject": "person:daniel-vogel",
   "relation": "LEADS",
@@ -2848,6 +4333,21 @@
     "amount": "",
     "detail": "COO of Epic Games",
     "quote": "The backlash against xQc comes as Epic Games COO Daniel Vogel states that GTA VI is not “out of reach of AI,” claiming that a …"
+   }
+  }
+ },
+ "7a969d63d39c2b42": {
+  "subject": "org:google-deepmind",
+  "relation": "LAUNCHES",
+  "object": "thing:gemini-3-6-flash",
+  "sources": {
+   "2c661e6a17e849ae": {
+    "published": "2026-07-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "Google DeepMind released Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
    }
   }
  },
@@ -2878,6 +4378,21 @@
     "amount": "",
     "detail": "beats score on AutomationBench-AA",
     "quote": "➤ Claude Opus 5.6 leads 3 of 9 evaluations in the Intelligence Index, setting new highs in coding: At max effort, Opus 5.6 sets the …"
+   }
+  }
+ },
+ "7c46838412ada1fd": {
+  "subject": "org:samsung",
+  "relation": "COMPETES_WITH",
+  "object": "org:sk-hynix",
+  "sources": {
+   "80130d4119fc4aac": {
+    "published": "2026-12-15",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "HBM memory",
+    "quote": "second straight head start over SK hynix"
    }
   }
  },
@@ -2986,6 +4501,21 @@
    }
   }
  },
+ "8016a0ae72090531": {
+  "subject": "org:national-growth-fund",
+  "relation": "INVESTS_IN",
+  "object": "org:furiosaai",
+  "sources": {
+   "102f784c679e8faf": {
+    "published": "2026-11-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "$280 million",
+    "detail": "largest investor in the Series D",
+    "quote": "National Growth Fund was the largest investor, putting $280 million into the round"
+   }
+  }
+ },
  "80efa21bb8fd817b": {
   "subject": "org:openai",
   "relation": "INVOLVED_IN",
@@ -2998,6 +4528,51 @@
     "amount": "",
     "detail": "",
     "quote": "Just hours before many of us log out of work for the year, OpenAI has released a 31,000-word report on a recent incident in which …"
+   }
+  }
+ },
+ "819ae41fe1d49b8b": {
+  "subject": "org:amd",
+  "relation": "LAUNCHES",
+  "object": "thing:kria-ai",
+  "sources": {
+   "6a5e41b9516ee4fa": {
+    "published": "2026-07-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "robotics module and developer platform",
+    "quote": ""
+   }
+  }
+ },
+ "81b0573061b36ce7": {
+  "subject": "org:nvidia",
+  "relation": "PARTNERS_WITH",
+  "object": "org:poolside",
+  "sources": {
+   "7bbb293c57c5ff6b": {
+    "published": "2026-08-28",
+    "status": "announced",
+    "day": null,
+    "amount": "$6 billion",
+    "detail": "most Poolside employees move to Nvidia",
+    "quote": ""
+   }
+  }
+ },
+ "81d0f5bbb73911e2": {
+  "subject": "thing:deepseek-v4-flash",
+  "relation": "PRODUCT_OF",
+  "object": "org:deepseek",
+  "sources": {
+   "a14d07f8efbd33f9": {
+    "published": "2026-04-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "both DeepSeek V4 Flash and V4 Pro are mixture-of-experts models"
    }
   }
  },
@@ -3016,6 +4591,21 @@
    }
   }
  },
+ "82768c0ab3dd6589": {
+  "subject": "org:general-catalyst",
+  "relation": "INVESTS_IN",
+  "object": "org:hiro-finance",
+  "sources": {
+   "574c83d08b03d1ff": {
+    "published": "2026-04-13",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "earlier backer",
+    "quote": ""
+   }
+  }
+ },
  "835b371d6086355e": {
   "subject": "org:sk-hynix",
   "relation": "SUPPLIES",
@@ -3031,6 +4621,21 @@
    }
   }
  },
+ "83fed1be9a5ad9b5": {
+  "subject": "org:openai",
+  "relation": "LAUNCHES",
+  "object": "thing:gpt-5-6-sol",
+  "sources": {
+   "e19fbb75eb44457e": {
+    "published": "2026-07-09",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "flagship model",
+    "quote": ""
+   }
+  }
+ },
  "8413da3eb4ab90b2": {
   "subject": "event:greenlights-1-million-ai-data-center-satellites",
   "relation": "AFFECTS",
@@ -3043,6 +4648,21 @@
     "amount": "",
     "detail": "",
     "quote": "But with the FCC's greenlighting last month of an additional 1 million AI data center satellites as part of SpaceX's proposed, called Starmind, that number …"
+   }
+  }
+ },
+ "8437c5c6ea8bd8db": {
+  "subject": "thing:gpt-5-6-terra",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "e19fbb75eb44457e": {
+    "published": "2026-07-09",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
    }
   }
  },
@@ -3121,6 +4741,36 @@
    }
   }
  },
+ "85bffe0c0bfaab4c": {
+  "subject": "thing:instinct",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "d80318ff2a45a33a": {
+    "published": "2026-02-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "agreement with AMD for the deployment of up to 6GW-worth of AMD Instinct GPUs"
+   }
+  }
+ },
+ "85c2318e75559ea8": {
+  "subject": "org:stripes",
+  "relation": "INVESTS_IN",
+  "object": "org:etched",
+  "sources": {
+   "472b1bfca8c2944f": {
+    "published": "2026-01-19",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "led $500 million round",
+    "quote": "Etched has reportedly raised $500 million in a funding round"
+   }
+  }
+ },
  "860ee60909c0becb": {
   "subject": "event:reports-anthropic-models-could-evade-oversight",
   "relation": "AFFECTS",
@@ -3133,6 +4783,21 @@
     "amount": "",
     "detail": "",
     "quote": "That’s according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic’s internal models tried concealing …"
+   }
+  }
+ },
+ "8672e7f4fbf8142c": {
+  "subject": "org:nvidia",
+  "relation": "SUPPLIES",
+  "object": "org:openai",
+  "sources": {
+   "db07ba8912bf9b1d": {
+    "published": "2025-09-22",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "at least 10GW of systems",
+    "quote": ""
    }
   }
  },
@@ -3166,6 +4831,21 @@
    }
   }
  },
+ "889b26034267356a": {
+  "subject": "org:nscale",
+  "relation": "BUILDS_IN",
+  "object": "place:west-virginia",
+  "sources": {
+   "6233540d51065bc7": {
+    "published": "2026-08-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "data center campus",
+    "quote": ""
+   }
+  }
+ },
  "88a1bfe0d9e85600": {
   "subject": "thing:neutrino-2",
   "relation": "USES",
@@ -3178,6 +4858,36 @@
     "amount": "",
     "detail": "runs on 24GB Nvidia L4",
     "quote": "The setup guide measured idle usage between 8GB and 11.9GB, depending on the context size, on a 24GB Nvidia L4, as the model is unpacked …"
+   }
+  }
+ },
+ "8938546dc065b3a9": {
+  "subject": "person:peter-thiel",
+  "relation": "INVESTS_IN",
+  "object": "org:etched",
+  "sources": {
+   "472b1bfca8c2944f": {
+    "published": "2026-01-19",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "existing investor",
+    "quote": ""
+   }
+  }
+ },
+ "897b6aa38f2b97f1": {
+  "subject": "org:amazon",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "1b7672bf9fec85be": {
+    "published": "2026-11-11",
+    "status": "announced",
+    "day": null,
+    "amount": "$110bn",
+    "detail": "committed compute spend",
+    "quote": ""
    }
   }
  },
@@ -3226,6 +4936,21 @@
    }
   }
  },
+ "8accf387a190b214": {
+  "subject": "thing:gb300",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "58388053e5309f75": {
+    "published": "2026-03-30",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
+   }
+  }
+ },
  "8b168f3eebddc1e2": {
   "subject": "thing:canos-pst",
   "relation": "PRODUCT_OF",
@@ -3238,6 +4963,21 @@
     "amount": "",
     "detail": "",
     "quote": "Google DeepMind has revealed two new machine learning models that it claims could help grid operators relieve power congestion in a fraction of the time …"
+   }
+  }
+ },
+ "8b5c63e61da4f3fd": {
+  "subject": "org:stripe",
+  "relation": "ACQUIRES",
+  "object": "org:openrouter",
+  "sources": {
+   "7bbb293c57c5ff6b": {
+    "published": "2026-08-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "$7 billion",
+    "detail": "more than",
+    "quote": "Stripe acquired OpenRouter, the top provider of open-weight models to businesses"
    }
   }
  },
@@ -3286,6 +5026,74 @@
    }
   }
  },
+ "8d581eacca6cb39a": {
+  "subject": "org:google",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "e0af4b3dd3b25e59": {
+    "published": "2025-10-24",
+    "status": "announced",
+    "day": null,
+    "amount": "tens of billions of dollars",
+    "detail": "more than 1GW of TPU capacity",
+    "quote": ""
+   },
+   "1b7672bf9fec85be": {
+    "published": "2026-11-11",
+    "status": "announced",
+    "day": null,
+    "amount": "$121.3bn",
+    "detail": "committed compute spend",
+    "quote": "hyperscale-committed spend was $121.3bn to lease compute from Google, $120.5bn in capacity from SpaceX"
+   }
+  }
+ },
+ "8d6781eaf2c944ff": {
+  "subject": "thing:deepseek-v4-pro",
+  "relation": "PRODUCT_OF",
+  "object": "org:deepseek",
+  "sources": {
+   "a14d07f8efbd33f9": {
+    "published": "2026-04-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "both DeepSeek V4 Flash and V4 Pro are mixture-of-experts models"
+   }
+  }
+ },
+ "8da756b5b27ec62d": {
+  "subject": "org:digital-realty",
+  "relation": "SUPPLIES",
+  "object": "org:mistral",
+  "sources": {
+   "2432e3e46a6d9349": {
+    "published": "2026-05-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "data center capacity at Paris South",
+    "quote": "Mistral AI has signed a capacity agreement with colo provider Digital Realty"
+   }
+  }
+ },
+ "8e08a5bd87ff8efc": {
+  "subject": "group:ai-chatbot-subscribers",
+  "relation": "SUES",
+  "object": "org:spacexai",
+  "sources": {
+   "fd9501555129fca1": {
+    "published": "2026-09-20",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "proposed antitrust class action",
+    "quote": "Anthropic, OpenAI, SpaceXAI, and Google face antitrust lawsuit for agreeing to slow AI development"
+   }
+  }
+ },
  "8ea53387d86970a5": {
   "subject": "thing:gemini-titanium",
   "relation": "USES",
@@ -3328,6 +5136,14 @@
     "amount": "",
     "detail": "Gemini Carbon is a Google product",
     "quote": "You can see that discipline in our published safety report: Compared to Gemini Carbon, Neon cut under-service by 43% and overreach by 13%."
+   },
+   "b609acd62fea2333": {
+    "published": "2026-12-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "we introduced Gemini 4 Neon, Carbon, and Hydrogen"
    }
   }
  },
@@ -3343,6 +5159,67 @@
     "amount": "",
     "detail": "new model with improved financial reasoning",
     "quote": "Earlier this month, we released GPT‑6.3 Astra, which brings significant improvements in financial reasoning and judgment."
+   }
+  }
+ },
+ "9267b5f92d35c4b5": {
+  "subject": "org:mistral",
+  "relation": "USES",
+  "object": "thing:vera-rubin",
+  "sources": {
+   "db43ed1930fb3fcd": {
+    "published": "2026-02-11",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "in Borlänge",
+    "quote": ""
+   },
+   "732b12ed7e9a098d": {
+    "published": "2026-07-22",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "thousands of GPUs through Microsoft",
+    "quote": ""
+   }
+  }
+ },
+ "92845851fc27a0ba": {
+  "subject": "org:onepwr-solutions",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "96003a95fd488511": {
+    "published": "2026-11-08",
+    "status": "rumoured",
+    "day": null,
+    "amount": "$3.4 billion",
+    "detail": "gas generators, 1.7GW",
+    "quote": "bought commitments for 1.7 gigawatts of heavy-duty generators in late September from OnePWR Solutions"
+   },
+   "88a1fe9e66d38e8b": {
+    "published": "2026-11-09",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "generator orders and installation",
+    "quote": ""
+   }
+  }
+ },
+ "931c5a0946934f06": {
+  "subject": "thing:vera-rubin",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "859f8c4f4e5a7fc0": {
+    "published": "2026-08-26",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
    }
   }
  },
@@ -3391,6 +5268,21 @@
    }
   }
  },
+ "93b35ccb53121c0e": {
+  "subject": "org:hsbc",
+  "relation": "INVESTS_IN",
+  "object": "org:mistral",
+  "sources": {
+   "9efbcfcba76c2a0a": {
+    "published": "2026-12-17",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "part of €229m debt funding",
+    "quote": ""
+   }
+  }
+ },
  "940e5eb0ef87c8ff": {
   "subject": "thing:neutrino-2",
   "relation": "USES",
@@ -3418,6 +5310,52 @@
     "amount": "",
     "detail": "",
     "quote": "The president also explicitly described Taiwan as part of China, revealed that Beijing was prepared to purchase American chips other than Nvidia's Blackwell GPUs, and …"
+   }
+  }
+ },
+ "946e55f4538a0571": {
+  "subject": "org:nvidia",
+  "relation": "ACQUIRES",
+  "object": "org:hugging-face",
+  "sources": {
+   "f102e443156ffdb4": {
+    "published": "2026-08-26",
+    "status": "rumoured",
+    "day": null,
+    "amount": "$12.9 billion",
+    "detail": "",
+    "quote": "Nvidia has agreed to buy Hugging Face for $12.9 billion"
+   },
+   "7bbb293c57c5ff6b": {
+    "published": "2026-08-28",
+    "status": "rumoured",
+    "day": null,
+    "amount": "$13 billion",
+    "detail": "",
+    "quote": ""
+   },
+   "8335331bc7576864": {
+    "published": "2026-09-03",
+    "status": "announced",
+    "day": null,
+    "amount": "$12.93 billion",
+    "detail": "",
+    "quote": "Nvidia confirmed today that it has acquired Hugging Face for $12.93 billion"
+   }
+  }
+ },
+ "954368d196e183a5": {
+  "subject": "org:google",
+  "relation": "LAUNCHES",
+  "object": "thing:gemini-carbon",
+  "sources": {
+   "b609acd62fea2333": {
+    "published": "2026-12-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "Gemini 4 model",
+    "quote": "we introduced Gemini 4 Neon, Carbon, and Hydrogen"
    }
   }
  },
@@ -3466,6 +5404,21 @@
    }
   }
  },
+ "9707f57fb7ecb8c5": {
+  "subject": "org:anthropic",
+  "relation": "SUES",
+  "object": "org:pentagon",
+  "sources": {
+   "3c03693e99bba65c": {
+    "published": "2026-03-20",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "supply-chain risk designation",
+    "quote": "its lawsuit against the Department of Defense"
+   }
+  }
+ },
  "979d0628139c9f21": {
   "subject": "org:meta",
   "relation": "LAUNCHES",
@@ -3511,6 +5464,21 @@
    }
   }
  },
+ "98f20d94539bfc51": {
+  "subject": "org:google-deepmind",
+  "relation": "LAUNCHES",
+  "object": "thing:gemini-3-5-flash-lite",
+  "sources": {
+   "2c661e6a17e849ae": {
+    "published": "2026-07-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "Google DeepMind released Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
+   }
+  }
+ },
  "9912748ccfc4ca74": {
   "subject": "event:lawsuit-alleges-chip-wears-out-faster",
   "relation": "AFFECTS",
@@ -3523,6 +5491,36 @@
     "amount": "",
     "detail": "",
     "quote": "A Cerebras investor has sued the company, alleging its wafer-scale AI chip, which the company calls “the world’s largest and fastest commercialized AI processor,” wears …"
+   }
+  }
+ },
+ "9a446901c6cb2cc3": {
+  "subject": "org:la-banque-postale",
+  "relation": "INVESTS_IN",
+  "object": "org:mistral",
+  "sources": {
+   "9efbcfcba76c2a0a": {
+    "published": "2026-12-17",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "part of €229m debt funding",
+    "quote": "Funding has been provided by La Banque Postale, Crédit Agricole CIB, Natixis CIB"
+   }
+  }
+ },
+ "9a4e210d103a93a4": {
+  "subject": "thing:gpt-5-6-sol",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "e19fbb75eb44457e": {
+    "published": "2026-07-09",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
    }
   }
  },
@@ -3647,6 +5645,59 @@
    }
   }
  },
+ "9c6f83a1f30b7523": {
+  "subject": "org:spacex",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "c0fe121c0d6454c5": {
+    "published": "2026-05-06",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "all of Colossus 1, more than 300MW",
+    "quote": "plans to use all of the compute capacity at xAI's Colossus 1 data center"
+   },
+   "1b7672bf9fec85be": {
+    "published": "2026-11-11",
+    "status": "announced",
+    "day": null,
+    "amount": "$120.5bn",
+    "detail": "committed compute spend",
+    "quote": "hyperscale-committed spend was $121.3bn to lease compute from Google, $120.5bn in capacity from SpaceX"
+   }
+  }
+ },
+ "9cf11728422319c9": {
+  "subject": "org:psg-equity",
+  "relation": "INVESTS_IN",
+  "object": "org:mistral",
+  "sources": {
+   "6bfdc6b44c330a99": {
+    "published": "2026-09-08",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "co-led the Series D",
+    "quote": ""
+   }
+  }
+ },
+ "9d4bcf6a3294d790": {
+  "subject": "org:amd",
+  "relation": "SUPPLIES",
+  "object": "org:meta",
+  "sources": {
+   "d80318ff2a45a33a": {
+    "published": "2026-02-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "up to 6GW of Instinct GPUs",
+    "quote": "agreement with AMD for the deployment of up to 6GW-worth of AMD Instinct GPUs"
+   }
+  }
+ },
  "9da71c48c842d909": {
   "subject": "thing:neutrino-2",
   "relation": "PRODUCT_OF",
@@ -3662,6 +5713,36 @@
    }
   }
  },
+ "9db82b5915cafdf0": {
+  "subject": "org:samsung",
+  "relation": "SUPPLIES",
+  "object": "org:bytedance",
+  "sources": {
+   "b0bf0255caf22a04": {
+    "published": "2026-12-21",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "memory, reported renegotiation of multi-year agreements",
+    "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
+   }
+  }
+ },
+ "9dfce640627ffea5": {
+  "subject": "org:amd",
+  "relation": "LAUNCHES",
+  "object": "thing:ryzen-ai-embedded-x100",
+  "sources": {
+   "6a5e41b9516ee4fa": {
+    "published": "2026-07-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "processors",
+    "quote": ""
+   }
+  }
+ },
  "9e02dfc23b8486ac": {
   "subject": "org:nvidia",
   "relation": "LAUNCHES",
@@ -3674,6 +5755,21 @@
     "amount": "",
     "detail": "BF16 GGUF version for llama.cpp",
     "quote": "This is the BF16 GGUF version of NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16 for llama.cpp."
+   }
+  }
+ },
+ "9e0998ad1126b35a": {
+  "subject": "org:nebius",
+  "relation": "BUILDS_IN",
+  "object": "place:vineland",
+  "sources": {
+   "876a2d2205265de6": {
+    "published": "2025-09-09",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "data center in New Jersey",
+    "quote": ""
    }
   }
  },
@@ -3704,6 +5800,14 @@
     "amount": "",
     "detail": "model developed by Anthropic",
     "quote": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less …"
+   },
+   "5685e97eef09b169": {
+    "published": "2026-12-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
    }
   }
  },
@@ -3719,6 +5823,51 @@
     "amount": "",
     "detail": "consensus estimates dataset",
     "quote": "- LSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences."
+   }
+  }
+ },
+ "9f6a13bf7b46ab66": {
+  "subject": "org:nvidia",
+  "relation": "PARTNERS_WITH",
+  "object": "org:xai",
+  "sources": {
+   "87209406e274eae9": {
+    "published": "2025-11-19",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "US AI infrastructure",
+    "quote": ""
+   }
+  }
+ },
+ "9fcfe7ecee62d011": {
+  "subject": "org:openai",
+  "relation": "LAUNCHES",
+  "object": "thing:gpt-5-6-terra",
+  "sources": {
+   "e19fbb75eb44457e": {
+    "published": "2026-07-09",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "balanced model",
+    "quote": ""
+   }
+  }
+ },
+ "a0a65d4c34832431": {
+  "subject": "org:terawulf",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "b9ad67d80b8b208c": {
+    "published": "2026-07-06",
+    "status": "announced",
+    "day": null,
+    "amount": "$19 billion",
+    "detail": "20-year data center lease",
+    "quote": "TeraWulf has secured AI lab Anthropic as a long-term tenant"
    }
   }
  },
@@ -3767,6 +5916,21 @@
    }
   }
  },
+ "a27ccb631f103556": {
+  "subject": "org:mistral",
+  "relation": "USES",
+  "object": "thing:gb300",
+  "sources": {
+   "58388053e5309f75": {
+    "published": "2026-03-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "13,800 GPUs",
+    "quote": ""
+   }
+  }
+ },
  "a29f519c611d094b": {
   "subject": "org:samsung",
   "relation": "LAUNCHES",
@@ -3779,6 +5943,21 @@
     "amount": "",
     "detail": "original launch price £1399 / $1600 / AU$2399",
     "quote": "Originally launched at £1399 / $1600 / AU$2399, the 48-inch S90H has seen significant discounts throughout the year."
+   }
+  }
+ },
+ "a3f8504ee150ad56": {
+  "subject": "org:amd",
+  "relation": "USES",
+  "object": "thing:claude",
+  "sources": {
+   "80607c6dd9d7c0f6": {
+    "published": "2026-07-22",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "engineering and product development",
+    "quote": ""
    }
   }
  },
@@ -3832,6 +6011,21 @@
     "amount": "",
     "detail": "",
     "quote": "Refusal behavior is removed, and models are served without content filters."
+   }
+  }
+ },
+ "a61f938cedd102d0": {
+  "subject": "thing:gpt-5-6-luna",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "e19fbb75eb44457e": {
+    "published": "2026-07-09",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
    }
   }
  },
@@ -3910,6 +6104,21 @@
    }
   }
  },
+ "ab7d79d15dbcdb03": {
+  "subject": "org:nvidia",
+  "relation": "SUPPLIES",
+  "object": "org:mistral",
+  "sources": {
+   "8f5b62202792cb59": {
+    "published": "2026-03-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "chips for the data center near Paris",
+    "quote": "a new data center near Paris that will be powered by Nvidia chips"
+   }
+  }
+ },
  "abe5b08a53033666": {
   "subject": "org:pentagon",
   "relation": "REGULATES",
@@ -3925,6 +6134,21 @@
    }
   }
  },
+ "ac462eef19ac843c": {
+  "subject": "org:federal-trade-commission",
+  "relation": "REGULATES",
+  "object": "org:arm",
+  "sources": {
+   "6d0a1e03ff729075": {
+    "published": "2026-05-17",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "antitrust probe",
+    "quote": "US FTC reportedly launches antitrust probe into Arm"
+   }
+  }
+ },
  "aefe31fab181086e": {
   "subject": "thing:gpt-5-5",
   "relation": "PRODUCT_OF",
@@ -3937,6 +6161,14 @@
     "amount": "",
     "detail": "large language model",
     "quote": "Conducted by researchers associated with Weill Cornell, Harvard Medical School, Stanford University, and elsewhere, the study looked at 13 different large language models, starting with …"
+   },
+   "dfe7e0c6ff398140": {
+    "published": "2026-04-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "We’re releasing GPT‑5.5, our smartest and most intuitive to use model yet"
    }
   }
  },
@@ -4040,6 +6272,21 @@
    }
   }
  },
+ "b21825dd5c79b340": {
+  "subject": "org:terawulf",
+  "relation": "BUILDS_IN",
+  "object": "place:kentucky",
+  "sources": {
+   "b9ad67d80b8b208c": {
+    "published": "2026-07-06",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Justified Data campus, up to 401MW",
+    "quote": ""
+   }
+  }
+ },
  "b2f1dd2dba8c9e3e": {
   "subject": "event:leaves-loophole-for-chinese-ai-firms-to-rent-gpus-in-us",
   "relation": "AFFECTS",
@@ -4085,6 +6332,21 @@
    }
   }
  },
+ "b4e46c4fb9d4c938": {
+  "subject": "thing:gemini-3-6-flash",
+  "relation": "PRODUCT_OF",
+  "object": "org:google-deepmind",
+  "sources": {
+   "2c661e6a17e849ae": {
+    "published": "2026-07-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google DeepMind released Gemini 3.6 Flash, 3.5 Flash-Lite, and 3.5 Flash Cyber"
+   }
+  }
+ },
  "b4e74f81f2dd2f28": {
   "subject": "thing:solar-cell-remote",
   "relation": "PRODUCT_OF",
@@ -4097,6 +6359,21 @@
     "amount": "",
     "detail": "",
     "quote": "Included in the box are the same two remotes that we’ve come to expect from Samsung sets; those being a button-heavy “traditional” remote, and Samsung’s …"
+   }
+  }
+ },
+ "b513b161cd14f732": {
+  "subject": "org:deepseek",
+  "relation": "LAUNCHES",
+  "object": "thing:deepseek-v4-pro",
+  "sources": {
+   "a14d07f8efbd33f9": {
+    "published": "2026-04-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "preview, 1.6 trillion parameters",
+    "quote": "both DeepSeek V4 Flash and V4 Pro are mixture-of-experts models"
    }
   }
  },
@@ -4127,6 +6404,21 @@
     "amount": "",
     "detail": "new research team focused on scientific discovery",
     "quote": "Mistral AI has launched Mistral Discovery, a new research team focused on advancing scientific discovery through open, sovereign, and frontier AI models."
+   }
+  }
+ },
+ "b5fa5deb33cadb39": {
+  "subject": "org:sk-hynix",
+  "relation": "SUPPLIES",
+  "object": "org:alibaba",
+  "sources": {
+   "b0bf0255caf22a04": {
+    "published": "2026-12-21",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "memory, reported renegotiation of multi-year agreements",
+    "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
    }
   }
  },
@@ -4220,6 +6512,21 @@
    }
   }
  },
+ "b807586123501948": {
+  "subject": "org:cisco-investments",
+  "relation": "INVESTS_IN",
+  "object": "org:furiosaai",
+  "sources": {
+   "102f784c679e8faf": {
+    "published": "2026-11-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "Series D",
+    "quote": ""
+   }
+  }
+ },
  "b891ccf3624250b0": {
   "subject": "thing:chatgpt-for-financial-services",
   "relation": "USES",
@@ -4265,6 +6572,51 @@
    }
   }
  },
+ "b9c67c6bac2db8d3": {
+  "subject": "org:openai",
+  "relation": "LAUNCHES",
+  "object": "thing:gpt-5-5",
+  "sources": {
+   "dfe7e0c6ff398140": {
+    "published": "2026-04-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "We’re releasing GPT‑5.5, our smartest and most intuitive to use model yet"
+   }
+  }
+ },
+ "ba178a8e69d1a2e4": {
+  "subject": "org:wayve",
+  "relation": "USES",
+  "object": "thing:blackwell",
+  "sources": {
+   "bac405b6a5de549c": {
+    "published": "2026-11-09",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "to train its driving models",
+    "quote": "Wayve will train its foundation models on CoreWeave Cloud with Nvidia Blackwell GPUs"
+   }
+  }
+ },
+ "bb46387c541f9560": {
+  "subject": "org:deutsche-telekom",
+  "relation": "INVESTS_IN",
+  "object": "org:mistral",
+  "sources": {
+   "71558f7ef7f54ade": {
+    "published": "2026-11-20",
+    "status": "in_effect",
+    "day": null,
+    "amount": "€100 million",
+    "detail": "Series D",
+    "quote": "Deutsche Telekom has invested €100 million ($109m) in Mistral AI’s Series D funding round"
+   }
+  }
+ },
  "bc5d3e9aa0ea6399": {
   "subject": "org:axelspace",
   "relation": "PARTNERS_WITH",
@@ -4277,6 +6629,66 @@
     "amount": "",
     "detail": "advisory and testing partnership for space SSDs",
     "quote": "The R&D project, named “Research and Development of a Self-Recovering SSD Using Thermal Effects to Address Cosmic Rays and Temperature Fluctuations”, will be conducted with …"
+   }
+  }
+ },
+ "bc997e27f0219b42": {
+  "subject": "org:cerebras",
+  "relation": "SUPPLIES",
+  "object": "org:aws",
+  "sources": {
+   "9a7b12514815e06e": {
+    "published": "2026-11-13",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI chips",
+    "quote": ""
+   }
+  }
+ },
+ "bc9a5ccdc12872c3": {
+  "subject": "org:anthropic",
+  "relation": "LAUNCHES",
+  "object": "thing:claude-mythos-5-1",
+  "sources": {
+   "e7232d52f37fd859": {
+    "published": "2026-09-15",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "We’re introducing Claude Fable 5.1 and Claude Mythos 5.1"
+   }
+  }
+ },
+ "bcee1f050cd8eaf3": {
+  "subject": "org:google",
+  "relation": "LAUNCHES",
+  "object": "thing:gemini-4-neon",
+  "sources": {
+   "b609acd62fea2333": {
+    "published": "2026-12-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "we introduced Gemini 4 Neon, Carbon, and Hydrogen"
+   }
+  }
+ },
+ "bd58756573bc0d34": {
+  "subject": "org:coreweave",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "06922eb80e77f6f5": {
+    "published": "2026-04-10",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "cloud compute, multi-year deal",
+    "quote": "CoreWeave is set to provide AI company Anthropic with cloud compute capacity"
    }
   }
  },
@@ -4310,6 +6722,21 @@
    }
   }
  },
+ "bd7b880eda330ad7": {
+  "subject": "org:lambda",
+  "relation": "SUPPLIES",
+  "object": "org:microsoft",
+  "sources": {
+   "2a9f2fde13e761a7": {
+    "published": "2025-11-04",
+    "status": "announced",
+    "day": null,
+    "amount": "multi-billion-dollar",
+    "detail": "tens of thousands of GPUs",
+    "quote": "The deal will give Microsoft access to tens of thousands of GPUs"
+   }
+  }
+ },
  "bda907dba444ce80": {
   "subject": "thing:nemotron-dory2-0-4b",
   "relation": "COMPETES_WITH",
@@ -4337,6 +6764,21 @@
     "amount": "",
     "detail": "",
     "quote": "To solve both bottlenecks, we built an internal supply chain AI platform on Google Cloud using Agent Development Kit (ADK), Gemini 4 Hydrogen, BigQuery, Spanner, …"
+   }
+  }
+ },
+ "be672260b049ba3f": {
+  "subject": "org:sovereign-ai-fund",
+  "relation": "INVESTS_IN",
+  "object": "org:olix",
+  "sources": {
+   "5ae50be87ca866b3": {
+    "published": "2026-08-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "UK government venture fund",
+    "quote": ""
    }
   }
  },
@@ -4430,6 +6872,21 @@
    }
   }
  },
+ "c19fb1f7a91a70bc": {
+  "subject": "org:meta",
+  "relation": "ACQUIRES",
+  "object": "org:assured-robot-intelligence",
+  "sources": {
+   "2d6eedf71207d009": {
+    "published": "2026-05-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Meta has acquired humanoid robotics startup Assured Robot Intelligence (ARI)"
+   }
+  }
+ },
  "c1e528d153c174e2": {
   "subject": "thing:gemini-4-neon",
   "relation": "PRODUCT_OF",
@@ -4457,6 +6914,36 @@
     "amount": "",
     "detail": "",
     "quote": "To solve both bottlenecks, we built an internal supply chain AI platform on Google Cloud using Agent Development Kit (ADK), Gemini 4 Hydrogen, BigQuery, Spanner, …"
+   }
+  }
+ },
+ "c5a423667cf6a01d": {
+  "subject": "org:amd",
+  "relation": "LAUNCHES",
+  "object": "thing:epyc",
+  "sources": {
+   "6a5e41b9516ee4fa": {
+    "published": "2026-07-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "6th generation",
+    "quote": "AMD launches 6th Gen AMD EPYC™ CPUs, AMD Instinct™ MI400 Series GPUs, AMD Helios™"
+   }
+  }
+ },
+ "c5c770df14d27086": {
+  "subject": "org:deepseek",
+  "relation": "LAUNCHES",
+  "object": "thing:deepseek-v4-flash",
+  "sources": {
+   "a14d07f8efbd33f9": {
+    "published": "2026-04-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "preview, mixture-of-experts model",
+    "quote": "both DeepSeek V4 Flash and V4 Pro are mixture-of-experts models"
    }
   }
  },
@@ -4580,6 +7067,21 @@
    }
   }
  },
+ "c822ba76200c4e27": {
+  "subject": "org:eclairion",
+  "relation": "SUPPLIES",
+  "object": "org:mistral",
+  "sources": {
+   "58388053e5309f75": {
+    "published": "2026-03-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "data center south of Paris",
+    "quote": ""
+   }
+  }
+ },
  "c85ee3ac7d62bc69": {
   "subject": "thing:inkling-2-mini",
   "relation": "PRODUCT_OF",
@@ -4678,6 +7180,21 @@
    }
   }
  },
+ "c9a055d83af1c6c0": {
+  "subject": "org:openai",
+  "relation": "USES",
+  "object": "thing:amd-helios",
+  "sources": {
+   "ab7a8171fb948d47": {
+    "published": "2026-11-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "first systems",
+    "quote": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads"
+   }
+  }
+ },
  "c9d52079429b025b": {
   "subject": "thing:chatgpt-for-financial-services",
   "relation": "PRODUCT_OF",
@@ -4753,6 +7270,36 @@
    }
   }
  },
+ "cc727b56631fd300": {
+  "subject": "org:sk-hynix",
+  "relation": "SUPPLIES",
+  "object": "org:tencent",
+  "sources": {
+   "b0bf0255caf22a04": {
+    "published": "2026-12-21",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "memory, reported renegotiation of multi-year agreements",
+    "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
+   }
+  }
+ },
+ "cca8d8dc99f2c604": {
+  "subject": "org:openai",
+  "relation": "USES",
+  "object": "thing:vera-rubin",
+  "sources": {
+   "db07ba8912bf9b1d": {
+    "published": "2025-09-22",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "first phase in the second half of 2026",
+    "quote": ""
+   }
+  }
+ },
  "cf4d90a3fc4fd17f": {
   "subject": "person:donald-trump",
   "relation": "LEADS",
@@ -4765,6 +7312,36 @@
     "amount": "",
     "detail": "warns of large‑scale trade war",
     "quote": "Instead, he has warned that enacting the curbs risks starting a “large-scale trade war” and “worse,” the Wall Street Journal reported."
+   }
+  }
+ },
+ "cfa1fca77df42b0f": {
+  "subject": "org:ecodatacenter",
+  "relation": "SUPPLIES",
+  "object": "org:mistral",
+  "sources": {
+   "db43ed1930fb3fcd": {
+    "published": "2026-02-11",
+    "status": "announced",
+    "day": null,
+    "amount": "€1.2 billion",
+    "detail": "data center capacity in Sweden",
+    "quote": "Mistral AI is to lease capacity from Swedish colocation provider EcoDataCenter"
+   }
+  }
+ },
+ "cfc171690ab4637e": {
+  "subject": "org:microsoft",
+  "relation": "SUPPLIES",
+  "object": "org:mistral",
+  "sources": {
+   "6bfdc6b44c330a99": {
+    "published": "2026-09-08",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "compute across Europe",
+    "quote": ""
    }
   }
  },
@@ -4878,6 +7455,14 @@
     "amount": "",
     "detail": "",
     "quote": "Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching …"
+   },
+   "fa4fe6f1d0157298": {
+    "published": "2026-12-17",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5"
    }
   }
  },
@@ -4908,6 +7493,14 @@
     "amount": "",
     "detail": "release of new AI model",
     "quote": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less …"
+   },
+   "5685e97eef09b169": {
+    "published": "2026-12-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
    }
   }
  },
@@ -4926,6 +7519,36 @@
    }
   }
  },
+ "d58a0cdc5c22741e": {
+  "subject": "org:microsoft",
+  "relation": "INVESTS_IN",
+  "object": "org:openai",
+  "sources": {
+   "ac58f30e0bcea783": {
+    "published": "2026-01-21",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "early backer",
+    "quote": "That single provider was Microsoft, an early backer of OpenAI"
+   }
+  }
+ },
+ "d6157e35e1375c7a": {
+  "subject": "person:chris-zhu",
+  "relation": "LEADS",
+  "object": "org:etched",
+  "sources": {
+   "472b1bfca8c2944f": {
+    "published": "2026-01-19",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "co-founder",
+    "quote": ""
+   }
+  }
+ },
  "d61ff7d989da1887": {
   "subject": "org:amazon",
   "relation": "USES",
@@ -4938,6 +7561,21 @@
     "amount": "1.872GW",
     "detail": "20-year PPA",
     "quote": "Earlier this week, Amazon signed a 20-year Power Purchase Agreement (PPA) with Vistra for 1.872GW of capacity from its existing Beaver Valley nuclear power plant …"
+   }
+  }
+ },
+ "d6db3d4a7c93c278": {
+  "subject": "org:microsoft",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "1b7672bf9fec85be": {
+    "published": "2026-11-11",
+    "status": "announced",
+    "day": null,
+    "amount": "$47.2 billion",
+    "detail": "compute, at least",
+    "quote": ""
    }
   }
  },
@@ -5013,6 +7651,21 @@
     "amount": "",
     "detail": "market data source",
     "quote": "We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, …"
+   }
+  }
+ },
+ "d8e46ad670921052": {
+  "subject": "org:bnp-paribas",
+  "relation": "INVESTS_IN",
+  "object": "org:mistral",
+  "sources": {
+   "9efbcfcba76c2a0a": {
+    "published": "2026-12-17",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "part of €229m debt funding",
+    "quote": ""
    }
   }
  },
@@ -5121,6 +7774,21 @@
    }
   }
  },
+ "db206da0aa8107a5": {
+  "subject": "org:samsung",
+  "relation": "SUPPLIES",
+  "object": "org:tencent",
+  "sources": {
+   "b0bf0255caf22a04": {
+    "published": "2026-12-21",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "memory, reported renegotiation of multi-year agreements",
+    "quote": "have been trying to renegotiate their multi-year agreements with Samsung and SK hynix"
+   }
+  }
+ },
  "db498412ee3a8cc7": {
   "subject": "thing:chatgpt-for-financial-services",
   "relation": "USES",
@@ -5181,6 +7849,21 @@
    }
   }
  },
+ "dc87e97d88f1648f": {
+  "subject": "org:nvidia",
+  "relation": "PARTNERS_WITH",
+  "object": "org:oracle",
+  "sources": {
+   "87209406e274eae9": {
+    "published": "2025-11-19",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "US AI infrastructure",
+    "quote": ""
+   }
+  }
+ },
  "dc8dbe3868d3e6cd": {
   "subject": "org:bureau-of-industry-and-security",
   "relation": "REGULATES",
@@ -5193,6 +7876,21 @@
     "amount": "",
     "detail": "introduced rules to close loophole",
     "quote": "Even though the Bureau of Industry and Security (BIS) has introduced new rules to close the loophole that allowed Chinese AI firms to access American …"
+   }
+  }
+ },
+ "debc87d65de9aef0": {
+  "subject": "thing:gpt-5-6",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "e19fbb75eb44457e": {
+    "published": "2026-07-09",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "We’re launching the GPT‑5.6 family of models for general availability"
    }
   }
  },
@@ -5256,6 +7954,21 @@
    }
   }
  },
+ "e0dffbb1d8e26f71": {
+  "subject": "org:anthropic",
+  "relation": "LAUNCHES",
+  "object": "thing:claude-fable-5-1",
+  "sources": {
+   "e7232d52f37fd859": {
+    "published": "2026-09-15",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "We’re introducing Claude Fable 5.1 and Claude Mythos 5.1"
+   }
+  }
+ },
  "e1175031990936e0": {
   "subject": "org:millennium",
   "relation": "PARTNERS_WITH",
@@ -5316,6 +8029,21 @@
    }
   }
  },
+ "e29c8e02e2693481": {
+  "subject": "org:microsoft",
+  "relation": "PARTNERS_WITH",
+  "object": "org:mistral",
+  "sources": {
+   "732b12ed7e9a098d": {
+    "published": "2026-07-22",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "shared AI infrastructure in Europe",
+    "quote": "Microsoft and European AI lab Mistral are teaming up to expand AI compute infrastructure"
+   }
+  }
+ },
  "e319645cb30a4bb5": {
   "subject": "org:thelio-astra",
   "relation": "PRODUCT_OF",
@@ -5331,6 +8059,36 @@
    }
   }
  },
+ "e361fdd7ae5337b0": {
+  "subject": "org:openai",
+  "relation": "LAUNCHES",
+  "object": "thing:gpt-5-6",
+  "sources": {
+   "e19fbb75eb44457e": {
+    "published": "2026-07-09",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "model family",
+    "quote": "We’re launching the GPT‑5.6 family of models for general availability"
+   }
+  }
+ },
+ "e36afa1e8ecbdf8f": {
+  "subject": "org:meta",
+  "relation": "ACQUIRES",
+  "object": "org:conductor",
+  "sources": {
+   "2f7abd088fe66e28": {
+    "published": "2026-11-04",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Meta has acquired Conductor, an AI coding startup"
+   }
+  }
+ },
  "e3834cbfe9b3f5f1": {
   "subject": "thing:piledriver",
   "relation": "PRODUCT_OF",
@@ -5343,6 +8101,51 @@
     "amount": "",
     "detail": "AMD CPU",
     "quote": "For reference, Bulldozer (2011) is bdver1, Piledriver (2012) is bdver2, Steamroller (2014) is bdver3, and Excavator (2015) is bdver4."
+   }
+  }
+ },
+ "e3b8e04590fe6560": {
+  "subject": "org:caterpillar",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "88a1fe9e66d38e8b": {
+    "published": "2026-11-09",
+    "status": "announced",
+    "day": null,
+    "amount": "$3.4 billion",
+    "detail": "gas generators, 1.7GW",
+    "quote": "Anthropic has signed a $3.4 billion deal for Caterpillar gas generators"
+   }
+  }
+ },
+ "e3e28dd9deaee925": {
+  "subject": "org:meta",
+  "relation": "USES",
+  "object": "thing:instinct",
+  "sources": {
+   "d80318ff2a45a33a": {
+    "published": "2026-02-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "up to 6GW",
+    "quote": "agreement with AMD for the deployment of up to 6GW-worth of AMD Instinct GPUs"
+   }
+  }
+ },
+ "e5bb9cb6811294dc": {
+  "subject": "event:will-lease-vera-rubin-systems-and-keep-ownership-instead-of-selling-them",
+  "relation": "AFFECTS",
+  "object": "group:regional-cloud-providers",
+  "sources": {
+   "d2dd9d7283fd9130": {
+    "published": "2026-12-11",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
    }
   }
  },
@@ -5376,6 +8179,36 @@
    }
   }
  },
+ "e72765892c27aa53": {
+  "subject": "thing:grace-blackwell",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "87209406e274eae9": {
+    "published": "2025-11-19",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
+   }
+  }
+ },
+ "e74e683674aa76a2": {
+  "subject": "thing:sn50",
+  "relation": "PRODUCT_OF",
+  "object": "org:sambanova",
+  "sources": {
+   "02eac558b02e5480": {
+    "published": "2026-07-08",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI chip",
+    "quote": ""
+   }
+  }
+ },
  "e7900db369d0c9f3": {
   "subject": "thing:lta",
   "relation": "PRODUCT_OF",
@@ -5403,6 +8236,21 @@
     "amount": "",
     "detail": "agentic assistant",
     "quote": "Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not …"
+   }
+  }
+ },
+ "e8cc87ca1248f4a4": {
+  "subject": "org:nvidia",
+  "relation": "SUPPLIES",
+  "object": "org:tencent",
+  "sources": {
+   "536d8c4e8d0d2f35": {
+    "published": "2026-11-04",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "limited number of RTX Pro 5500 GPUs",
+    "quote": "ByteDance, Alibaba and Tencent, among others, are set to receive only a limited number"
    }
   }
  },
@@ -5436,6 +8284,36 @@
    }
   }
  },
+ "ea614f1c5a274d68": {
+  "subject": "org:openai",
+  "relation": "ACQUIRES",
+  "object": "org:hiro-finance",
+  "sources": {
+   "574c83d08b03d1ff": {
+    "published": "2026-04-13",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "OpenAI has acquired personal finance startup Hiro Finance"
+   }
+  }
+ },
+ "eb53e9de34a7a21d": {
+  "subject": "thing:tpu",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "e0af4b3dd3b25e59": {
+    "published": "2025-10-24",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "will see the AI company using up to 1 million Google TPUs"
+   }
+  }
+ },
  "ec07f72e8b438d15": {
   "subject": "org:pentagon",
   "relation": "REGULATES",
@@ -5448,6 +8326,36 @@
     "amount": "",
     "detail": "supply chain risk",
     "quote": "And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI …"
+   }
+  }
+ },
+ "ec20ec71637fb55a": {
+  "subject": "person:arthur-mensch",
+  "relation": "LEADS",
+  "object": "org:mistral",
+  "sources": {
+   "8f5b62202792cb59": {
+    "published": "2026-03-30",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "chief executive",
+    "quote": ""
+   }
+  }
+ },
+ "ec57d09e9d81a9c7": {
+  "subject": "org:anthropic",
+  "relation": "USES",
+  "object": "thing:vera-rubin",
+  "sources": {
+   "87209406e274eae9": {
+    "published": "2025-11-19",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
    }
   }
  },
@@ -5466,6 +8374,51 @@
    }
   }
  },
+ "ecf57b9a75d32a78": {
+  "subject": "person:krishna-rangasayee",
+  "relation": "LEADS",
+  "object": "org:sima-ai",
+  "sources": {
+   "72adc1c0aa03ea5b": {
+    "published": "2026-09-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "founder",
+    "quote": ""
+   }
+  }
+ },
+ "ed33502b14fa4b5e": {
+  "subject": "org:general-atlantic",
+  "relation": "INVESTS_IN",
+  "object": "org:sambanova",
+  "sources": {
+   "02eac558b02e5480": {
+    "published": "2026-07-08",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "led $1 billion first close of Series F",
+    "quote": "has raised $1 billion at an $11 billion valuation led by General Atlantic"
+   }
+  }
+ },
+ "ee721aed063b6471": {
+  "subject": "org:arm",
+  "relation": "SUES",
+  "object": "org:qualcomm",
+  "sources": {
+   "6d0a1e03ff729075": {
+    "published": "2026-05-17",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "Nuvia licences, since 2022",
+    "quote": ""
+   }
+  }
+ },
  "ee74a0bd03d9b68f": {
   "subject": "org:google",
   "relation": "ANNOUNCES",
@@ -5481,6 +8434,21 @@
    }
   }
  },
+ "eea0c68c7b997c59": {
+  "subject": "org:nvidia",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "87209406e274eae9": {
+    "published": "2025-11-19",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "1GW of compute capacity",
+    "quote": "Anthropic will run and scale on NVIDIA infrastructure, initially adopting 1 gigawatt"
+   }
+  }
+ },
  "eec5461b89ca2b4b": {
   "subject": "thing:company-screeners",
   "relation": "PRODUCT_OF",
@@ -5493,6 +8461,21 @@
     "amount": "",
     "detail": "",
     "quote": "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria."
+   }
+  }
+ },
+ "eefb0329f6b864e2": {
+  "subject": "org:vultr",
+  "relation": "USES",
+  "object": "thing:amd-helios",
+  "sources": {
+   "ab7a8171fb948d47": {
+    "published": "2026-11-03",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "first systems built by HPE",
+    "quote": ""
    }
   }
  },
@@ -5571,6 +8554,21 @@
    }
   }
  },
+ "f216f2f49e224edb": {
+  "subject": "org:anthropic",
+  "relation": "USES",
+  "object": "thing:grace-blackwell",
+  "sources": {
+   "87209406e274eae9": {
+    "published": "2025-11-19",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
+   }
+  }
+ },
  "f29762451c709be2": {
   "subject": "thing:loyal-6gb",
   "relation": "USES",
@@ -5598,6 +8596,21 @@
     "amount": "",
     "detail": "Claude Sonnet 5.5",
     "quote": "DeepSeek model v4.1 Flash 1214 has a \"strength\" around that of Anthropic's Claude Sonnet 5.5."
+   }
+  }
+ },
+ "f41193f66af55ca5": {
+  "subject": "thing:trainium",
+  "relation": "PRODUCT_OF",
+  "object": "org:aws",
+  "sources": {
+   "283dfc85c3c340ff": {
+    "published": "2026-03-13",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": ""
    }
   }
  },
@@ -5637,6 +8650,22 @@
     "amount": "",
     "detail": "chief executive",
     "quote": "Nvidia is going to be a frontier AI model company, chief executive Jensen Huang said in an interview released Tuesday, his first since the board …"
+   },
+   "db07ba8912bf9b1d": {
+    "published": "2025-09-22",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "founder and CEO",
+    "quote": ""
+   },
+   "8335331bc7576864": {
+    "published": "2026-09-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "chief executive",
+    "quote": ""
    }
   }
  },
@@ -5685,6 +8714,59 @@
    }
   }
  },
+ "f70c1ca76a2e3942": {
+  "subject": "org:fidelity-management-research",
+  "relation": "INVESTS_IN",
+  "object": "org:sima-ai",
+  "sources": {
+   "72adc1c0aa03ea5b": {
+    "published": "2026-09-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "co-led $150 million Series C",
+    "quote": "raised a $150 million Series C led by Fidelity and Amplify"
+   },
+   "5eba3c438f5c5ab8": {
+    "published": "2026-09-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "co-led $150 million Series C",
+    "quote": "The Series C round was co-led by Fidelity Management & Research Company and Amplify"
+   }
+  }
+ },
+ "f74a8725aa658666": {
+  "subject": "org:nscale",
+  "relation": "USES",
+  "object": "thing:vera-rubin",
+  "sources": {
+   "859f8c4f4e5a7fc0": {
+    "published": "2026-08-26",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "for the Anthropic capacity",
+    "quote": ""
+   }
+  }
+ },
+ "f7e02c87d78c214c": {
+  "subject": "org:us-department-of-commerce",
+  "relation": "REGULATES",
+  "object": "org:maginfra",
+  "sources": {
+   "36a165c93981d413": {
+    "published": "2026-11-08",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "approved to receive Nvidia H200 chips",
+    "quote": "New Matrix and Maginfra, both approved to receive H200 chips"
+   }
+  }
+ },
  "f7f9ca3b1e6636e5": {
   "subject": "thing:chatgpt",
   "relation": "USES",
@@ -5697,6 +8779,44 @@
     "amount": "",
     "detail": "creates to-dos via MCP",
     "quote": "With its new MCP server support, AI apps like Claude and ChatGPT can now use Things to do the same."
+   }
+  }
+ },
+ "f867956f50679d03": {
+  "subject": "org:us-department-of-commerce",
+  "relation": "REGULATES",
+  "object": "org:new-matrix",
+  "sources": {
+   "36a165c93981d413": {
+    "published": "2026-11-08",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "approved to receive Nvidia H200 chips",
+    "quote": "New Matrix and Maginfra, both approved to receive H200 chips"
+   }
+  }
+ },
+ "f8977b3e90fab0d8": {
+  "subject": "org:amd",
+  "relation": "PARTNERS_WITH",
+  "object": "org:anthropic",
+  "sources": {
+   "80607c6dd9d7c0f6": {
+    "published": "2026-07-22",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "optimizing workloads for Instinct and ROCm",
+    "quote": ""
+   },
+   "dae7d1b0dd034e13": {
+    "published": "2026-08-04",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "MI450 deployment and ROCm development",
+    "quote": "Announced a strategic partnership with Anthropic to deploy up to 2 gigawatts"
    }
   }
  },
@@ -5730,6 +8850,74 @@
    }
   }
  },
+ "f91f699f9fa1b9bc": {
+  "subject": "org:anthropic",
+  "relation": "USES",
+  "object": "thing:amd-helios",
+  "sources": {
+   "80607c6dd9d7c0f6": {
+    "published": "2026-07-22",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "from the first half of 2027",
+    "quote": ""
+   },
+   "ab7a8171fb948d47": {
+    "published": "2026-11-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "first systems",
+    "quote": "Anthropic, Meta, Microsoft, OpenAI and Oracle Cloud Infrastructure are running models and workloads"
+   }
+  }
+ },
+ "f94e6f2ebc761088": {
+  "subject": "org:nebius",
+  "relation": "SUPPLIES",
+  "object": "org:microsoft",
+  "sources": {
+   "876a2d2205265de6": {
+    "published": "2025-09-09",
+    "status": "announced",
+    "day": null,
+    "amount": "$17.4 billion",
+    "detail": "GPU services for five years",
+    "quote": "Microsoft has signed a five year deal to use GPU services from neocloud Nebius"
+   }
+  }
+ },
+ "f98b26e5e2e9a3f0": {
+  "subject": "org:seligman-ventures",
+  "relation": "INVESTS_IN",
+  "object": "org:epic-microsystems",
+  "sources": {
+   "9c348b525929a889": {
+    "published": "2026-03-25",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "led $21 million Series A",
+    "quote": "a $21 million Series A funding round led by Seligman Ventures"
+   }
+  }
+ },
+ "f9d76fef15d01a79": {
+  "subject": "org:anthropic",
+  "relation": "USES",
+  "object": "thing:tpu",
+  "sources": {
+   "e0af4b3dd3b25e59": {
+    "published": "2025-10-24",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "up to 1 million",
+    "quote": "will see the AI company using up to 1 million Google TPUs"
+   }
+  }
+ },
  "f9d83ead69b59059": {
   "subject": "org:mistral",
   "relation": "LAUNCHES",
@@ -5742,6 +8930,21 @@
     "amount": "",
     "detail": "AI agent service",
     "quote": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
+   }
+  }
+ },
+ "f9e987556ee880fa": {
+  "subject": "org:amd",
+  "relation": "LAUNCHES",
+  "object": "thing:amd-helios",
+  "sources": {
+   "6a5e41b9516ee4fa": {
+    "published": "2026-07-23",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "rack-scale AI system",
+    "quote": "AMD launches 6th Gen AMD EPYC™ CPUs, AMD Instinct™ MI400 Series GPUs, AMD Helios™"
    }
   }
  },
@@ -5850,6 +9053,21 @@
    }
   }
  },
+ "fe9e74120af2d5a9": {
+  "subject": "org:california-attorney-general",
+  "relation": "SUES",
+  "object": "org:openai",
+  "sources": {
+   "1738f67eaaddba29": {
+    "published": "2026-11-16",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "training practices and security",
+    "quote": "OpenAI is facing a new lawsuit from the California Attorney General’s office"
+   }
+  }
+ },
  "fed017126d6aef84": {
   "subject": "org:mistral",
   "relation": "LAUNCHES",
@@ -5862,6 +9080,14 @@
     "amount": "",
     "detail": "open-weight preview",
     "quote": "Mistral shipped the Mistral 5 Nano and Flash open-weight previews on Dec. 17, pre-trained jointly by the Mistral and Nemotron teams, its 422B-parameter Flash matching …"
+   },
+   "fa4fe6f1d0157298": {
+    "published": "2026-12-17",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "open-weight model",
+    "quote": "released two new open-weight models on Thursday — Mistral Nano and Mistral Flash 5"
    }
   }
  },
@@ -5877,6 +9103,14 @@
     "amount": "",
     "detail": "CEO",
     "quote": "CEO Andrew Feldman wrote last month that the company has “never shipped a single system that uses it."
+   },
+   "9a7b12514815e06e": {
+    "published": "2026-11-13",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "chief executive",
+    "quote": ""
    }
   }
  },
@@ -5892,6 +9126,14 @@
     "amount": "",
     "detail": "",
     "quote": "To solve both bottlenecks, we built an internal supply chain AI platform on Google Cloud using Agent Development Kit (ADK), Gemini 4 Hydrogen, BigQuery, Spanner, …"
+   },
+   "b609acd62fea2333": {
+    "published": "2026-12-03",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "we introduced Gemini 4 Neon, Carbon, and Hydrogen"
    }
   }
  },
