@@ -1,4 +1,19 @@
 {
+ "event:adds-guardrails-to-prevent-gemini-from-weakening-cryptography": {
+  "name": "Adds guardrails to prevent Gemini from weakening cryptography",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "adds guardrails to prevent gemini from weakening cryptography"
+  ],
+  "names": {
+   "Adds guardrails to prevent Gemini from weakening cryptography": 1
+  },
+  "first_seen": "2026-12-27",
+  "description": "policy change"
+ },
  "event:ai-agents-go-off-task-and-create-art": {
   "name": "AI agents go off task and create art",
   "group": "event",
@@ -118,6 +133,21 @@
   },
   "first_seen": "2026-12-23",
   "description": "policy change"
+ },
+ "event:launches-two-ml-models-to-relieve-power-congestion": {
+  "name": "Launches two ML models to relieve power congestion",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "launches two ml models to relieve power congestion"
+  ],
+  "names": {
+   "Launches two ML models to relieve power congestion": 1
+  },
+  "first_seen": "2026-12-28",
+  "description": "research result"
  },
  "event:lawsuit-alleges-chip-wears-out-faster": {
   "name": "Lawsuit alleges chip wears out faster",
@@ -284,6 +314,21 @@
   "first_seen": "2026-12-26",
   "description": "research result"
  },
+ "event:zero-day-vulnerability-in-muse-gives-apps-and-terminal-commands-full-control": {
+  "name": "Zero‑day vulnerability in Muse gives apps and terminal commands full control",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "zero-day vulnerability in muse gives apps and terminal commands full control"
+  ],
+  "names": {
+   "Zero‑day vulnerability in Muse gives apps and terminal commands full control": 1
+  },
+  "first_seen": "2026-12-28",
+  "description": "security incident"
+ },
  "group:ai-labs": {
   "name": "AI labs",
   "group": "group",
@@ -381,6 +426,20 @@
    "developers running coding agents": 1
   },
   "first_seen": "2026-12-22"
+ },
+ "group:grid-operators": {
+  "name": "grid operators",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "grid operators"
+  ],
+  "names": {
+   "grid operators": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "group:high-volume-workloads": {
   "name": "high-volume workloads",
@@ -574,13 +633,13 @@
   "name": "Anthropic",
   "group": "org",
   "types": {
-   "company": 10
+   "company": 12
   },
   "keys": [
    "anthropic"
   ],
   "names": {
-   "Anthropic": 10
+   "Anthropic": 12
   },
   "first_seen": "2026-12-25",
   "description": "American artificial intelligence corporation",
@@ -962,6 +1021,20 @@
   "sector": "investment",
   "sector_asked": 5
  },
+ "org:export-controls-modernization-act": {
+  "name": "Export Controls Modernization Act",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "export controls modernization act"
+  ],
+  "names": {
+   "Export Controls Modernization Act": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "org:fairwind-beacon": {
   "name": "Fairwind Beacon",
   "group": "org",
@@ -1101,17 +1174,33 @@
   "sector_asked": 1,
   "sector": "other"
  },
+ "org:gmail": {
+  "name": "Gmail",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "gmail"
+  ],
+  "names": {
+   "Gmail": 1
+  },
+  "first_seen": "2026-12-28",
+  "sector_asked": 1,
+  "sector": "cloud and data centers"
+ },
  "org:google": {
   "name": "Google",
   "group": "org",
   "types": {
-   "company": 7
+   "company": 9
   },
   "keys": [
    "google"
   ],
   "names": {
-   "Google": 7
+   "Google": 9
   },
   "first_seen": "2026-12-25",
   "description": "American multinational technology company, a subsidiary of Alphabet Inc.",
@@ -1123,13 +1212,13 @@
   "name": "Google DeepMind",
   "group": "org",
   "types": {
-   "company": 1
+   "company": 2
   },
   "keys": [
    "google deepmind"
   ],
   "names": {
-   "Google DeepMind": 1
+   "Google DeepMind": 2
   },
   "first_seen": "2026-12-22",
   "description": "artificial intelligence company owned by Google",
@@ -1152,6 +1241,22 @@
   "first_seen": "2026-12-26",
   "sector": "AI models",
   "sector_asked": 5
+ },
+ "org:granta": {
+  "name": "Granta",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "granta"
+  ],
+  "names": {
+   "Granta": 1
+  },
+  "first_seen": "2026-12-28",
+  "sector_asked": 1,
+  "sector": "AI applications"
  },
  "org:grata-intelligence": {
   "name": "Grata Intelligence",
@@ -1456,13 +1561,13 @@
   "name": "Meta",
   "group": "org",
   "types": {
-   "company": 3
+   "company": 4
   },
   "keys": [
    "meta"
   ],
   "names": {
-   "Meta": 3
+   "Meta": 4
   },
   "first_seen": "2026-12-26",
   "sector": "AI models",
@@ -1553,13 +1658,13 @@
   "name": "Nvidia",
   "group": "org",
   "types": {
-   "company": 7
+   "company": 9
   },
   "keys": [
    "nvidia"
   ],
   "names": {
-   "Nvidia": 7
+   "Nvidia": 9
   },
   "first_seen": "2026-12-25",
   "description": "American multinational technology company",
@@ -1822,6 +1927,24 @@
   "qid": "Q20716",
   "sector": "memory",
   "sector_asked": 5
+ },
+ "org:sanseido": {
+  "name": "Sanseido",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "sanseido"
+  ],
+  "names": {
+   "Sanseido": 1
+  },
+  "first_seen": "2026-12-27",
+  "qid": "Q1058813",
+  "description": "Japanese publishing company",
+  "sector_asked": 4,
+  "sector": "other"
  },
  "org:silk-compute": {
   "name": "Silk Compute",
@@ -2195,6 +2318,20 @@
   },
   "first_seen": "2026-12-25"
  },
+ "person:james-rubin": {
+  "name": "James Rubin",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "james rubin"
+  ],
+  "names": {
+   "James Rubin": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "person:jensen-huang": {
   "name": "Jensen Huang",
   "group": "person",
@@ -2222,6 +2359,20 @@
    "Jesse Lyu": 1
   },
   "first_seen": "2026-12-24"
+ },
+ "person:mark-zuckerberg": {
+  "name": "Mark Zuckerberg",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "mark zuckerberg"
+  ],
+  "names": {
+   "Mark Zuckerberg": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "person:melvin-johnson": {
   "name": "Melvin Johnson",
@@ -2313,13 +2464,13 @@
   "name": "China",
   "group": "place",
   "types": {
-   "place": 3
+   "place": 4
   },
   "keys": [
    "china"
   ],
   "names": {
-   "China": 3
+   "China": 4
   },
   "first_seen": "2026-12-26",
   "description": "cultural region, ancient civilization, and nation in East Asia; mostly refers to the People's Republic of China in political situation and rarely refers to the Republic of China",
@@ -2550,6 +2701,20 @@
   },
   "first_seen": "2026-12-25"
  },
+ "thing:ai-inbox": {
+  "name": "AI Inbox",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "ai inbox"
+  ],
+  "names": {
+   "AI Inbox": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "thing:alpamayo": {
   "name": "Alpamayo",
   "group": "thing",
@@ -2704,6 +2869,20 @@
   },
   "first_seen": "2026-12-24"
  },
+ "thing:blackwell": {
+  "name": "Blackwell",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "blackwell"
+  ],
+  "names": {
+   "Blackwell": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "thing:bulldozer": {
   "name": "Bulldozer",
   "group": "thing",
@@ -2729,6 +2908,62 @@
   ],
   "names": {
    "C6": 1
+  },
+  "first_seen": "2026-12-27"
+ },
+ "thing:canos-pst": {
+  "name": "CANOS-PST",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "canos pst"
+  ],
+  "names": {
+   "CANOS-PST": 1
+  },
+  "first_seen": "2026-12-28"
+ },
+ "thing:canos-switch": {
+  "name": "CANOS-Switch",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "canos switch"
+  ],
+  "names": {
+   "CANOS-Switch": 1
+  },
+  "first_seen": "2026-12-28"
+ },
+ "thing:carbon": {
+  "name": "Carbon",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "carbon"
+  ],
+  "names": {
+   "Carbon": 1
+  },
+  "first_seen": "2026-12-27"
+ },
+ "thing:chappi": {
+  "name": "Chappī",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "chappi"
+  ],
+  "names": {
+   "Chappī": 1
   },
   "first_seen": "2026-12-27"
  },
@@ -2778,13 +3013,13 @@
   "name": "Claude",
   "group": "thing",
   "types": {
-   "product": 5
+   "product": 8
   },
   "keys": [
    "claude"
   ],
   "names": {
-   "Claude": 5
+   "Claude": 8
   },
   "first_seen": "2026-12-25"
  },
@@ -3180,6 +3415,20 @@
   },
   "first_seen": "2026-12-25"
  },
+ "thing:euv-capacity": {
+  "name": "EUV capacity",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "euv capacity"
+  ],
+  "names": {
+   "EUV capacity": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "thing:excavator": {
   "name": "Excavator",
   "group": "thing",
@@ -3222,6 +3471,20 @@
    "fanless MacBook Air": 1
   },
   "first_seen": "2026-12-26"
+ },
+ "thing:fijikaru-ai": {
+  "name": "Fijikaru AI",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "fijikaru ai"
+  ],
+  "names": {
+   "Fijikaru AI": 1
+  },
+  "first_seen": "2026-12-27"
  },
  "thing:flash": {
   "name": "Flash",
@@ -3283,13 +3546,13 @@
   "name": "Gemini",
   "group": "thing",
   "types": {
-   "product": 2
+   "product": 3
   },
   "keys": [
    "gemini"
   ],
   "names": {
-   "Gemini": 2
+   "Gemini": 3
   },
   "first_seen": "2026-12-22"
  },
@@ -4056,13 +4319,13 @@
   "name": "Muse",
   "group": "thing",
   "types": {
-   "product": 1
+   "product": 2
   },
   "keys": [
    "muse"
   ],
   "names": {
-   "Muse": 1
+   "Muse": 2
   },
   "first_seen": "2026-12-24"
  },
@@ -4122,6 +4385,20 @@
   },
   "first_seen": "2026-12-24"
  },
+ "thing:neon": {
+  "name": "Neon",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "neon"
+  ],
+  "names": {
+   "Neon": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "thing:neutrino-2": {
   "name": "Neutrino-2",
   "group": "thing",
@@ -4149,6 +4426,22 @@
    "Nvidia": 1
   },
   "first_seen": "2026-12-26"
+ },
+ "thing:nvidia-h200": {
+  "name": "Nvidia H200",
+  "group": "thing",
+  "types": {
+   "product": 2
+  },
+  "keys": [
+   "nvidia h200",
+   "h200"
+  ],
+  "names": {
+   "Nvidia H200": 1,
+   "H200": 1
+  },
+  "first_seen": "2026-12-27"
  },
  "thing:nvidia-nemotron-labs-dory2-0-4b": {
   "name": "NVIDIA-Nemotron-Labs-Dory2.0-4B",
@@ -4261,6 +4554,20 @@
    "PariPoser": 1
   },
   "first_seen": "2026-12-25"
+ },
+ "thing:physical-ai": {
+  "name": "Physical AI",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "physical ai"
+  ],
+  "names": {
+   "Physical AI": 1
+  },
+  "first_seen": "2026-12-27"
  },
  "thing:piledriver": {
   "name": "Piledriver",
@@ -4459,6 +4766,20 @@
   },
   "first_seen": "2026-12-24"
  },
+ "thing:rubin": {
+  "name": "Rubin",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "rubin"
+  ],
+  "names": {
+   "Rubin": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "thing:s90h": {
   "name": "S90H",
   "group": "thing",
@@ -4640,6 +4961,20 @@
    "Things 3.26": 1
   },
   "first_seen": "2026-12-24"
+ },
+ "thing:tokuryu": {
+  "name": "Tokuryū",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "tokuryu"
+  ],
+  "names": {
+   "Tokuryū": 1
+  },
+  "first_seen": "2026-12-27"
  },
  "thing:vibe": {
   "name": "Vibe",

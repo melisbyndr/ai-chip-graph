@@ -47,6 +47,24 @@
   "publisher": "npr.org",
   "published": "2026-12-26"
  },
+ "20ffc8394e1413d4": {
+  "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
+  "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+  "publisher": "TechCrunch",
+  "published": "2026-12-27"
+ },
+ "296876172feaad39": {
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/trump-warns-new-chip-export-restrictions-could-spur-china-to-invade-taiwan-trigger-world-war-iii-says-taiwan-is-china-demands-emergency-meeting-with-congress",
+  "title": "Trump warns new chip export bands could spur China to invade Taiwan, trigger World War III",
+  "publisher": "Tom's Hardware Chips",
+  "published": "2026-12-27"
+ },
+ "29c5045452980a1c": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/japans-word-of-the-year-is-slang-for-someone-who-lost-their-job-because-of-ai-gyurareru-recognized-by-countrys-largest-dictionary-we-hope-no-readers-get-gyurarerud-in-2027",
+  "title": "Japan’s word of the year is slang for someone who lost their job because of AI",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-27"
+ },
  "2a519ed88fc78ce2": {
   "url": "https://mistral.ai/news/mistral-discovery",
   "title": "Mistral Discovery: Frontier AI in the hands of scientists",
@@ -107,6 +125,12 @@
   "publisher": "epoch.ai",
   "published": "2026-12-26"
  },
+ "460595537776b91b": {
+  "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+  "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+  "publisher": "epoch.ai",
+  "published": "2026-12-27"
+ },
  "4637619f00312d79": {
   "url": "https://huggingface.co/LoyalAI/loyal-6gb",
   "title": "A 6.16 GB 27B ternary model for local AI and personal assistants",
@@ -137,11 +161,23 @@
   "publisher": "Ars Technica",
   "published": "2026-12-23"
  },
+ "5a5a3ce35c17703f": {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+  "title": "I’m ready to hand my inbox over to AI",
+  "publisher": "The Verge",
+  "published": "2026-12-28"
+ },
  "5c4337b9d6c7c91e": {
   "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-tech-companies-now-seek-up-to-7-year-long-term-memory-supply-agreements-report-says-customers-from-mobile-automotive-industries-also-locking-down-multi-year-contracts-to-secure-memory-chips",
   "title": "AI tech companies now seek up to 7-year long-term memory supply agreements, report says",
   "publisher": "Tom's Hardware Chips",
   "published": "2026-12-24"
+ },
+ "5fdbf79dcc2fcba2": {
+  "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
+  "title": "Time for Anthropic to Build the Tower",
+  "publisher": "kevin.burke.dev",
+  "published": "2026-12-28"
  },
  "61370bd397a66a47": {
   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
@@ -154,6 +190,12 @@
   "title": "Samsung and SK hynix show two routes beyond today’s DRAM limitations",
   "publisher": "Tom's Hardware Chips",
   "published": "2026-12-24"
+ },
+ "65057e1f46fe3d55": {
+  "url": "http://chunkofcoal.com/posts/gpu-json",
+  "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+  "publisher": "chunkofcoal.com",
+  "published": "2026-12-27"
  },
  "665b56285c189c49": {
   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
@@ -191,11 +233,23 @@
   "publisher": "OpenAI",
   "published": "2026-12-23"
  },
+ "7f526381658765fe": {
+  "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+  "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+  "publisher": "TechCrunch",
+  "published": "2026-12-27"
+ },
  "80a48f888933360d": {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
   "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
   "publisher": "The Verge",
   "published": "2026-12-23"
+ },
+ "8264ce0361222291": {
+  "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators",
+  "title": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-12-28"
  },
  "82d3a79dd2bc06d7": {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
@@ -232,6 +286,12 @@
   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
   "publisher": "gpumart.com",
   "published": "2026-12-23"
+ },
+ "9cddf240f6998b29": {
+  "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+  "title": "The year AI broke our faith in the written world",
+  "publisher": "The Verge",
+  "published": "2026-12-28"
  },
  "a0a40e8c52968f4b": {
   "url": "https://www.datacenterdynamics.com/en/news/pjms-capacity-shortfall-more-than-doubles-to-163gw-amid-surging-data-center-demand",
@@ -305,6 +365,12 @@
   "publisher": "Tom's Hardware",
   "published": "2026-12-25"
  },
+ "e6443627d00b7d4c": {
+  "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+  "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+  "publisher": "kotaku.com",
+  "published": "2026-12-28"
+ },
  "e6aa5cacfc1151f5": {
   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment",
   "title": "Independent Assessment of Plausible Worst-Case Misalignment in Anthropic Models",
@@ -316,6 +382,12 @@
   "title": "Nvidia chips found in Iranian drones used against U.S. forces",
   "publisher": "coldwar2.org",
   "published": "2026-12-24"
+ },
+ "ef8ec742d78d6dd3": {
+  "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
+  "title": "2026 was the year that AI changed security forever",
+  "publisher": "Ars Technica",
+  "published": "2026-12-28"
  },
  "efdd5b455868ebf7": {
   "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",

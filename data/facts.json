@@ -337,6 +337,21 @@
    }
   }
  },
+ "0fa1094dc67c7298": {
+  "subject": "org:nvidia",
+  "relation": "USES",
+  "object": "thing:euv-capacity",
+  "sources": {
+   "460595537776b91b": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "6–9% of world EUV capacity",
+    "quote": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
+   }
+  }
+ },
  "10379afe9dc8b38b": {
   "subject": "org:mistral",
   "relation": "LAUNCHES",
@@ -427,6 +442,21 @@
    }
   }
  },
+ "11c198853747e6b6": {
+  "subject": "org:google-deepmind",
+  "relation": "ANNOUNCES",
+  "object": "event:launches-two-ml-models-to-relieve-power-congestion",
+  "sources": {
+   "8264ce0361222291": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google DeepMind has revealed two new machine learning models that it claims could help grid operators relieve power congestion in a fraction of the time …"
+   }
+  }
+ },
  "11d4ddee724cf31f": {
   "subject": "thing:spanner",
   "relation": "PRODUCT_OF",
@@ -454,6 +484,21 @@
     "amount": "",
     "detail": "export controls to crack down on Chinese chip smuggling",
     "quote": "After the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the …"
+   }
+  }
+ },
+ "1221b930f615ddae": {
+  "subject": "org:granta",
+  "relation": "USES",
+  "object": "thing:claude",
+  "sources": {
+   "9cddf240f6998b29": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "ran Nazir’s story through Claude",
+    "quote": "Neither institution used Pangram, and for some reason, Granta — which publishes the winners of the Commonwealth Prize — ran Nazir’s story through Claude and …"
    }
   }
  },
@@ -709,6 +754,21 @@
     "amount": "",
     "detail": "27B ternary model that Loyal 6GB is built on",
     "quote": "It is built on Qwen3.8-27B by the Qwen team, also under Apache 2.0."
+   }
+  }
+ },
+ "1c90c681f7bad15a": {
+  "subject": "thing:fijikaru-ai",
+  "relation": "PRODUCT_OF",
+  "object": "org:sanseido",
+  "sources": {
+   "29c5045452980a1c": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Other tech-related new words shortlisted by Sanseido this year include: Fijikaru AI, a parallel of the English language Physical AI, and; Tokuryū which describes organized …"
    }
   }
  },
@@ -1005,6 +1065,21 @@
    }
   }
  },
+ "283a3565e95dd590": {
+  "subject": "thing:ai-inbox",
+  "relation": "PRODUCT_OF",
+  "object": "org:gmail",
+  "sources": {
+   "5a5a3ce35c17703f": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "appearing as option",
+    "quote": "Right on cue, Gmail’s AI Inbox started appearing as an option on both my personal and work email."
+   }
+  }
+ },
  "28afc637d8361047": {
   "subject": "thing:qwen",
   "relation": "USES",
@@ -1047,6 +1122,21 @@
     "amount": "",
     "detail": "",
     "quote": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the …"
+   }
+  }
+ },
+ "2a7ec9a8be34c206": {
+  "subject": "thing:chappi",
+  "relation": "PRODUCT_OF",
+  "object": "org:sanseido",
+  "sources": {
+   "29c5045452980a1c": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Last year the Japanese nickname for ChatGPT, Chappī (チャッピー), won a Sanseido honorable mention."
    }
   }
  },
@@ -1185,6 +1275,21 @@
    }
   }
  },
+ "31067d7ed51e35a1": {
+  "subject": "thing:neon",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "20ffc8394e1413d4": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Gemini model",
+    "quote": "Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic …"
+   }
+  }
+ },
  "316961fd1e4c9219": {
   "subject": "thing:loyal-6gb",
   "relation": "USES",
@@ -1272,6 +1377,21 @@
     "amount": "",
     "detail": "model developed by Anthropic",
     "quote": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less …"
+   }
+  }
+ },
+ "371b6a72f06ec458": {
+  "subject": "person:james-rubin",
+  "relation": "LEADS",
+  "object": "org:google",
+  "sources": {
+   "8264ce0361222291": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "product management lead",
+    "quote": "Commenting on the models, James Rubin, product management lead at Google, said: “When a power line hits its limit, the lines right next to it …"
    }
   }
  },
@@ -1561,6 +1681,21 @@
    }
   }
  },
+ "452576d1ff619f3f": {
+  "subject": "thing:nvidia-h200",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "296876172feaad39": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "As a matter of fact, the Export Controls Modernization Act still allows the U.S. Department of Commerce to issue export licenses for AI accelerators like …"
+   }
+  }
+ },
  "457809898140157d": {
   "subject": "org:megaspeed",
   "relation": "INVOLVED_IN",
@@ -1693,6 +1828,21 @@
     "amount": "",
     "detail": "small text‑to‑speech model",
     "quote": "Ampixa Labs, a small AI team based in Nepal, fit an entire text-to-speech (TTS) model into one QR code."
+   }
+  }
+ },
+ "4ab7e79731f8c90d": {
+  "subject": "org:export-controls-modernization-act",
+  "relation": "REGULATES",
+  "object": "thing:nvidia-h200",
+  "sources": {
+   "296876172feaad39": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "allows export licenses under conditions",
+    "quote": "As a matter of fact, the Export Controls Modernization Act still allows the U.S. Department of Commerce to issue export licenses for AI accelerators like …"
    }
   }
  },
@@ -1951,6 +2101,21 @@
    }
   }
  },
+ "57d960b794a72225": {
+  "subject": "person:mark-zuckerberg",
+  "relation": "LEADS",
+  "object": "org:meta",
+  "sources": {
+   "ef8ec742d78d6dd3": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "CEO and founder",
+    "quote": "Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered …"
+   }
+  }
+ },
  "58785c5cc42f34b0": {
   "subject": "org:megaport",
   "relation": "PARTNERS_WITH",
@@ -2146,6 +2311,21 @@
    }
   }
  },
+ "62420f0b4f2c552b": {
+  "subject": "org:meta",
+  "relation": "INVOLVED_IN",
+  "object": "event:zero-day-vulnerability-in-muse-gives-apps-and-terminal-commands-full-control",
+  "sources": {
+   "ef8ec742d78d6dd3": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered …"
+   }
+  }
+ },
  "627980ee4eb3a0bb": {
   "subject": "thing:claude-opus-5-6",
   "relation": "USES",
@@ -2278,6 +2458,21 @@
     "amount": "",
     "detail": "AMD CPU",
     "quote": "For reference, Bulldozer (2011) is bdver1, Piledriver (2012) is bdver2, Steamroller (2014) is bdver3, and Excavator (2015) is bdver4."
+   }
+  }
+ },
+ "680d270b159adaf9": {
+  "subject": "thing:tokuryu",
+  "relation": "PRODUCT_OF",
+  "object": "org:sanseido",
+  "sources": {
+   "29c5045452980a1c": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Other tech-related new words shortlisted by Sanseido this year include: Fijikaru AI, a parallel of the English language Physical AI, and; Tokuryū which describes organized …"
    }
   }
  },
@@ -2563,6 +2758,21 @@
     "amount": "",
     "detail": "under‑40 billion‑parameter model",
     "quote": "Since January 2026, only Google’s Gemma, Alibaba’s Qwen, Thinking Machines’ Inkling Mini, and Meta’s Muse Glimmer have topped the under-40-billion category on the ECI."
+   }
+  }
+ },
+ "773ba0659c7e5ae5": {
+  "subject": "org:google-deepmind",
+  "relation": "LAUNCHES",
+  "object": "thing:canos-switch",
+  "sources": {
+   "8264ce0361222291": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "Google DeepMind launches two ML models to relieve power congestion for grid operators"
    }
   }
  },
@@ -3001,6 +3211,36 @@
    }
   }
  },
+ "8aa3582d822871f0": {
+  "subject": "thing:carbon",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "20ffc8394e1413d4": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Gemini model",
+    "quote": "Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic …"
+   }
+  }
+ },
+ "8b168f3eebddc1e2": {
+  "subject": "thing:canos-pst",
+  "relation": "PRODUCT_OF",
+  "object": "org:google-deepmind",
+  "sources": {
+   "8264ce0361222291": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google DeepMind has revealed two new machine learning models that it claims could help grid operators relieve power congestion in a fraction of the time …"
+   }
+  }
+ },
  "8b6b0d5e3666c720": {
   "subject": "thing:llama-4",
   "relation": "PRODUCT_OF",
@@ -3013,6 +3253,21 @@
     "amount": "",
     "detail": "AI model",
     "quote": "Entrepreneur alleges that Meta used 715,000 pages from its websites to train Llama 4, in addition to content from its published books."
+   }
+  }
+ },
+ "8bf07c30cec2b29c": {
+  "subject": "thing:canos-switch",
+  "relation": "PRODUCT_OF",
+  "object": "org:google-deepmind",
+  "sources": {
+   "8264ce0361222291": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google DeepMind has revealed two new machine learning models that it claims could help grid operators relieve power congestion in a fraction of the time …"
    }
   }
  },
@@ -3121,6 +3376,21 @@
    }
   }
  },
+ "938b39a95223046d": {
+  "subject": "org:google-deepmind",
+  "relation": "LAUNCHES",
+  "object": "thing:canos-pst",
+  "sources": {
+   "8264ce0361222291": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "Google DeepMind launches two ML models to relieve power congestion for grid operators"
+   }
+  }
+ },
  "940e5eb0ef87c8ff": {
   "subject": "thing:neutrino-2",
   "relation": "USES",
@@ -3133,6 +3403,21 @@
     "amount": "",
     "detail": "uses similar mixture-of-experts approach",
     "quote": "That said, an M3 MacBook Pro owner on X said Neutrino-2 matched a compressed Qwen4 35B-A3B — another mixture-of-experts model, which only uses specific experts, …"
+   }
+  }
+ },
+ "943129da36958e7b": {
+  "subject": "thing:blackwell",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "296876172feaad39": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The president also explicitly described Taiwan as part of China, revealed that Beijing was prepared to purchase American chips other than Nvidia's Blackwell GPUs, and …"
    }
   }
  },
@@ -3306,6 +3591,14 @@
     "amount": "",
     "detail": "AI tool",
     "quote": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and …"
+   },
+   "20ffc8394e1413d4": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes."
    }
   }
  },
@@ -3647,6 +3940,21 @@
    }
   }
  },
+ "afc26ee99410e409": {
+  "subject": "org:export-controls-modernization-act",
+  "relation": "REGULATES",
+  "object": "place:china",
+  "sources": {
+   "296876172feaad39": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "prohibits sales of Blackwell-class processors for 18 months",
+    "quote": "However, the legislation effectively prohibits the Department of Commerce from relaxing performance thresholds that prevent sales of Blackwell-class processors to China for at least 18 …"
+   }
+  }
+ },
  "b0de5d279132ba68": {
   "subject": "thing:claude",
   "relation": "PRODUCT_OF",
@@ -3683,6 +3991,22 @@
     "amount": "",
     "detail": "AI model",
     "quote": "Anthropic wanted to guarantee that the Pentagon would not use Claude to surveil Americans or to operate fully autonomous weapons."
+   },
+   "20ffc8394e1413d4": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Anthropic was widely criticized after announcing new restrictions on how Claude can be used for AI research, and already, social media commenters have suggested that …"
+   },
+   "e6443627d00b7d4c": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "flagship AI model",
+    "quote": "Listed as an engineer at Anthropic, Graczyk believes that Claude, its flagship AI model, should be given a license to kill."
    }
   }
  },
@@ -3848,6 +4172,21 @@
     "amount": "",
     "detail": "laptop‑sized open models",
     "quote": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+   }
+  }
+ },
+ "b7009e38f8dd848d": {
+  "subject": "thing:rubin",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "296876172feaad39": {
+    "published": "2026-12-27",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The key point is that while Xi demonstrated interest in buying high-end hardware, he acknowledged that the most advanced hardware, such as Nvidia's Blackwell and …"
    }
   }
  },
@@ -4133,6 +4472,21 @@
     "amount": "",
     "detail": "first released as flagship",
     "quote": "The result: if the trend holds, a 48GB MacBook Pro could run a model as capable as Anthropic’s Claude Fable 5, first released as a …"
+   }
+  }
+ },
+ "c5dcece9699486ba": {
+  "subject": "event:launches-two-ml-models-to-relieve-power-congestion",
+  "relation": "AFFECTS",
+  "object": "group:grid-operators",
+  "sources": {
+   "8264ce0361222291": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google DeepMind has revealed two new machine learning models that it claims could help grid operators relieve power congestion in a fraction of the time …"
    }
   }
  },
@@ -5037,6 +5391,21 @@
    }
   }
  },
+ "e859fb7cc76c261a": {
+  "subject": "thing:muse",
+  "relation": "PRODUCT_OF",
+  "object": "org:meta",
+  "sources": {
+   "ef8ec742d78d6dd3": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "agentic assistant",
+    "quote": "Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not …"
+   }
+  }
+ },
  "e95ad42e4c1ff506": {
   "subject": "thing:mcp-server",
   "relation": "USES",
@@ -5094,6 +5463,21 @@
     "amount": "",
     "detail": "",
     "quote": "While Samsung seems to be pouring its efforts into massive TVs – take its gargantuan 130-inch R95H TV, for example – it's easy to overlook …"
+   }
+  }
+ },
+ "ee74a0bd03d9b68f": {
+  "subject": "org:google",
+  "relation": "ANNOUNCES",
+  "object": "event:adds-guardrails-to-prevent-gemini-from-weakening-cryptography",
+  "sources": {
+   "20ffc8394e1413d4": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes."
    }
   }
  },
@@ -5403,6 +5787,21 @@
     "amount": "",
     "detail": "",
     "quote": "So Clarke has just issued 18 pages of guidance on how to use AI properly at the Employment Tribunals, along with another document offering sample …"
+   }
+  }
+ },
+ "fc3de3871365d29d": {
+  "subject": "thing:physical-ai",
+  "relation": "PRODUCT_OF",
+  "object": "org:sanseido",
+  "sources": {
+   "29c5045452980a1c": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Other tech-related new words shortlisted by Sanseido this year include: Fijikaru AI, a parallel of the English language Physical AI, and; Tokuryū which describes organized …"
    }
   }
  },
