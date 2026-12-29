@@ -47,11 +47,13 @@
   "description": "American cybersecurity technology company",
   "qid": "Q24890758"
  },
+ "company|Cybastion": null,
  "company|DeepRSI": null,
  "company|DeepSeek": {
   "description": "Chinese artificial intelligence company",
   "qid": "Q131577453"
  },
+ "company|Endeavor Energy": null,
  "company|Epic Games": {
   "description": "American video game and software developer",
   "qid": "Q739711"
@@ -81,6 +83,10 @@
  "company|HPE": {
   "description": "American information technology company",
   "qid": "Q19923099"
+ },
+ "company|Huawei": {
+  "description": "Chinese multinational technology enterprise",
+  "qid": "Q160120"
  },
  "company|Intel": {
   "description": "American multinational technology company",
@@ -199,6 +205,7 @@
  },
  "organization|Catalina Sky Survey": null,
  "organization|Daloopa": null,
+ "organization|Department of Transportation and Development": null,
  "organization|Employment Tribunals": null,
  "organization|Entrepreneur magazine": null,
  "organization|Export Controls Modernization Act": null,
@@ -207,6 +214,7 @@
   "qid": "Q128831"
  },
  "organization|Fairwind Beacon": null,
+ "organization|Gulf States Newsroom": null,
  "organization|Hugging Face": null,
  "organization|INRIA": null,
  "organization|JAXA": {
@@ -218,7 +226,13 @@
   "qid": "Q179103"
  },
  "organization|LSEG News": null,
+ "organization|LaDOTD": {
+  "description": "government agency in Louisiana",
+  "qid": "Q2400783"
+ },
+ "organization|MATCH Act": null,
  "organization|METR": null,
+ "organization|MIT and Microsoft": null,
  "organization|Office of Science and Technology Policy": {
   "description": "department of the United States government, part of the Executive Office of the President",
   "qid": "Q3349673"
@@ -234,6 +248,8 @@
  },
  "organization|PitchBook Data Essential Feed": null,
  "organization|Qwen team": null,
+ "organization|Richland Parish Police Jury": null,
+ "organization|Type Investigations": null,
  "organization|US Department of Commerce": {
   "description": "U.S. federal executive department overseeing commerce",
   "qid": "Q503577"
@@ -243,6 +259,7 @@
   "description": "public university in Tucson, Arizona, United States",
   "qid": "Q503419"
  },
+ "place|Africa": null,
  "place|California": {
   "description": "state of the United States of America",
   "qid": "Q99"
@@ -252,11 +269,19 @@
   "qid": "Q29520"
  },
  "place|Data centers in Northern Virginia": null,
+ "place|Gabon": {
+  "description": "country on the Atlantic coast of Central Africa",
+  "qid": "Q1000"
+ },
  "place|Indonesia": {
   "description": "island country in Southeast Asia and Oceania",
   "qid": "Q252"
  },
  "place|International Space Station": null,
+ "place|Louisiana": {
+  "description": "state of the United States of America",
+  "qid": "Q1588"
+ },
  "place|Malaysia": {
   "description": "country in Southeast Asia",
   "qid": "Q833"
@@ -276,6 +301,10 @@
  "place|United States": {
   "description": "country located primarily in North America",
   "qid": "Q30"
+ },
+ "place|Washington DC": {
+  "description": "capital city of the United States of America",
+  "qid": "Q61"
  },
  "place|data centers outside the United States": null
 }

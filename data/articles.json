@@ -69,6 +69,12 @@
   "publisher": "TechCrunch",
   "published": "2026-12-24"
  },
+ "1646e884d0621bcc": {
+  "url": "https://themobileindian.com/news/openai-rolls-out-ability-to-build-and-preview-iphone-or-ipad-apps-from-an-iphone",
+  "title": "OpenAI Rolls Out Ability to Build and Preview iPhone or iPad Apps From an iPhone",
+  "publisher": "themobileindian.com",
+  "published": "2026-12-29"
+ },
  "1738f67eaaddba29": {
   "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents",
   "title": "California state AG sues OpenAI over rogue agent incidents",
@@ -95,12 +101,24 @@
   "publisher": "TechCrunch",
   "published": "2026-12-27"
  },
+ "23f9ab150e58a158": {
+  "url": "https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa",
+  "title": "Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-12-29"
+ },
  "2432e3e46a6d9349": {
   "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-leverages-digital-realty-to-expand-its-ai-services-across-europe-digital-realty-to-host-10-mw-mistral-ai-compute-cluster-as-europe-ramps-up-ai-capacity-paris-france-may-28-2026-digital-realty-nyse-dlr-the-worlds-largest-clo",
   "title": "Mistral AI plans AI deployment at Digital Realty data center in Paris, France",
   "publisher": "Data Center Dynamics",
   "published": "2026-05-28",
   "reader": "claude-opus-5-6"
+ },
+ "26bdf62190383578": {
+  "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach",
+  "title": "Mistral AI discloses breach, asks users to rotate credentials",
+  "publisher": "bleepingcomputer.com",
+  "published": "2026-12-28"
  },
  "283dfc85c3c340ff": {
   "url": "https://www.datacenterdynamics.com/en/news/aws-partners-with-big-chip-co-cerebras-for-ai-inference-disaggregation",
@@ -269,6 +287,12 @@
   "publisher": "OpenAI",
   "published": "2026-12-22"
  },
+ "4f1aef74b07c6bb7": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
+  "title": "Donald Trump says he won’t sign or veto new AI chip restrictions on China, but it’s set to become law anyway",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-28"
+ },
  "4fab33da78714cc2": {
   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
   "title": "A Sonnet for Another Machine",
@@ -348,6 +372,18 @@
   "published": "2026-09-29",
   "reader": "claude-opus-5-6"
  },
+ "5f1d6fdcd9c8a1e6": {
+  "url": "https://hacked.com/news/mistral-vibe-sandbox-access-notification",
+  "title": "Mistral warns Vibe users after intruder accessed temporary coding workspaces",
+  "publisher": "hacked.com",
+  "published": "2026-12-28"
+ },
+ "5f7be6b405c87c77": {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+  "title": "Anthropic removes Claude feature that silently scanned your devices",
+  "publisher": "theverge.com",
+  "published": "2026-12-29"
+ },
  "5fdbf79dcc2fcba2": {
   "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower",
   "title": "Time for Anthropic to Build the Tower",
@@ -366,6 +402,12 @@
   "publisher": "Data Center Dynamics",
   "published": "2026-08-27",
   "reader": "claude-opus-5-6"
+ },
+ "626a9cf1fa76876d": {
+  "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+  "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+  "publisher": "deepmind.google",
+  "published": "2026-12-27"
  },
  "64ecd315639274b2": {
   "url": "https://www.tomshardware.com/pc-components/dram/samsung-and-sk-hynix-show-two-routes-beyond-todays-dram-limitations-at-iedm-2026-16-stacked-cells-from-one-a-capacitor-less-cell-from-the-other",
@@ -458,6 +500,18 @@
   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
   "publisher": "artificialanalysis.ai",
   "published": "2026-12-26"
+ },
+ "747e45dab63bd76d": {
+  "url": "https://www.wwno.org/local-regional-news/2026-12-15/they-are-flying-metas-louisiana-data-center-turns-rural-roads-into-a-danger-zone",
+  "title": "Crashes on a Louisiana road grown by 3k% since Meta data center construction",
+  "publisher": "wwno.org",
+  "published": "2026-12-28"
+ },
+ "758f553da310a2db": {
+  "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+  "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+  "publisher": "TechCrunch",
+  "published": "2026-12-28"
  },
  "768fca9ff48d45f5": {
   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
@@ -712,6 +766,12 @@
   "published": "2026-12-03",
   "reader": "claude-opus-5-6"
  },
+ "b693adb911cd1e4f": {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+  "title": "Claude’s office suite is a logical step toward workplace slopification",
+  "publisher": "The Verge",
+  "published": "2026-12-29"
+ },
  "b73cdb658b2e970f": {
   "url": "https://www.datacenterdynamics.com/en/news/mistral-and-humain-team-up-for-sovereign-ai-in-saudi-arabia",
   "title": "Mistral and Humain team up for sovereign AI in Saudi Arabia",
@@ -763,6 +823,12 @@
   "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
   "publisher": "Tom's Hardware",
   "published": "2026-12-25"
+ },
+ "d17de365533d5f75": {
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
+  "title": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV",
+  "publisher": "Tom's Hardware Chips",
+  "published": "2026-12-28"
  },
  "d243891b591e4d05": {
   "url": "https://www.cnbc.com/2026/11/07/anthropic-ipo-ai-data-center-backlash.html",
@@ -905,12 +971,24 @@
   "published": "2026-08-26",
   "reader": "claude-opus-5-6"
  },
+ "f1ea883f120616cf": {
+  "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+  "title": "Can a word-guessing game keep AI under control?",
+  "publisher": "TechCrunch",
+  "published": "2026-12-28"
+ },
  "f4456307be822ea8": {
   "url": "https://www.datacenterdynamics.com/en/news/openai-claims-to-have-secured-10gw-of-ai-infrastructure-capacity-ahead-of-2029-target",
   "title": "OpenAI claims to have secured 10GW of AI infrastructure capacity ahead of 2029 target",
   "publisher": "Data Center Dynamics",
   "published": "2026-05-01",
   "reader": "claude-opus-5-6"
+ },
+ "f82db74e8086af69": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-powered-traffic-lights-cause-gridlock-in-montreal-suburb-during-holiday-shopping-rush-city-officials-claim-traffic-volume-overwhelmed-system-undergoing-pilot-program",
+  "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-28"
  },
  "fa4fe6f1d0157298": {
   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",

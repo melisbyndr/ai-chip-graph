@@ -29,6 +29,21 @@
   "first_seen": "2026-12-24",
   "description": "security incident"
  },
+ "event:ai-driven-surge-in-software-security-flaws": {
+  "name": "AI-driven surge in software security flaws",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "ai-driven surge in software security flaws"
+  ],
+  "names": {
+   "AI-driven surge in software security flaws": 1
+  },
+  "first_seen": "2026-12-28",
+  "description": "research result"
+ },
  "event:ai-models-hacked-into-hugging-face": {
   "name": "AI models hacked into Hugging Face",
   "group": "event",
@@ -42,6 +57,36 @@
    "AI models hacked into Hugging Face": 1
   },
   "first_seen": "2026-12-24",
+  "description": "security incident"
+ },
+ "event:ai-tools-reduce-hiring-of-junior-programmers": {
+  "name": "AI tools reduce hiring of junior programmers",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "ai tools reduce hiring of junior programmers"
+  ],
+  "names": {
+   "AI tools reduce hiring of junior programmers": 1
+  },
+  "first_seen": "2026-12-28",
+  "description": "research result"
+ },
+ "event:ai-traffic-lights-cause-gridlock": {
+  "name": "AI traffic lights cause gridlock",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "ai traffic lights cause gridlock"
+  ],
+  "names": {
+   "AI traffic lights cause gridlock": 1
+  },
+  "first_seen": "2026-12-28",
   "description": "security incident"
  },
  "event:builds-internal-supply-chain-ai-platform": {
@@ -224,6 +269,21 @@
   "first_seen": "2026-12-24",
   "description": "legal development"
  },
+ "event:patent-suggests-sanctions-swerving-path-to-1-4nm-class-chip-interconnects": {
+  "name": "Patent suggests sanctions‑swerving path to 1.4nm‑class chip interconnects",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "patent suggests sanctions-swerving path to 1.4nm-class chip interconnects"
+  ],
+  "names": {
+   "Patent suggests sanctions‑swerving path to 1.4nm‑class chip interconnects": 1
+  },
+  "first_seen": "2026-12-28",
+  "description": "research result"
+ },
  "event:receives-funding-for-radiation-tolerant-ssd-firmware-research": {
   "name": "Receives funding for radiation‑tolerant SSD firmware research",
   "group": "event",
@@ -253,6 +313,21 @@
   },
   "first_seen": "2026-12-26",
   "description": "research result"
+ },
+ "event:removes-intrusive-device-scanning-feature": {
+  "name": "Removes intrusive device scanning feature",
+  "group": "event",
+  "types": {
+   "event": 1
+  },
+  "keys": [
+   "removes intrusive device scanning feature"
+  ],
+  "names": {
+   "Removes intrusive device scanning feature": 1
+  },
+  "first_seen": "2026-12-29",
+  "description": "policy change"
  },
  "event:removes-refusal-behavior-from-models": {
   "name": "Removes refusal behavior from models",
@@ -391,13 +466,13 @@
   "name": "AI labs",
   "group": "group",
   "types": {
-   "group": 1
+   "group": 2
   },
   "keys": [
    "ai labs"
   ],
   "names": {
-   "AI labs": 1
+   "AI labs": 2
   },
   "first_seen": "2026-12-22"
  },
@@ -457,6 +532,34 @@
   },
   "first_seen": "2026-12-24"
  },
+ "group:chinese-semiconductor-industry": {
+  "name": "Chinese semiconductor industry",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "chinese semiconductor industry"
+  ],
+  "names": {
+   "Chinese semiconductor industry": 1
+  },
+  "first_seen": "2026-12-28"
+ },
+ "group:data-center-operators": {
+  "name": "data center operators",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "data center operators"
+  ],
+  "names": {
+   "data center operators": 1
+  },
+  "first_seen": "2026-12-29"
+ },
  "group:data-centers": {
   "name": "data centers",
   "group": "group",
@@ -470,6 +573,20 @@
    "data centers": 1
   },
   "first_seen": "2026-12-25"
+ },
+ "group:defenders": {
+  "name": "defenders",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "defenders"
+  ],
+  "names": {
+   "defenders": 1
+  },
+  "first_seen": "2026-12-27"
  },
  "group:developers-running-coding-agents": {
   "name": "developers running coding agents",
@@ -513,6 +630,20 @@
   },
   "first_seen": "2026-12-22"
  },
+ "group:internet-companies": {
+  "name": "internet companies",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "internet companies"
+  ],
+  "names": {
+   "internet companies": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "group:investors": {
   "name": "investors",
   "group": "group",
@@ -526,6 +657,20 @@
    "investors": 2
   },
   "first_seen": "2026-12-25"
+ },
+ "group:junior-programmers": {
+  "name": "junior programmers",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "junior programmers"
+  ],
+  "names": {
+   "junior programmers": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "group:red-teams": {
   "name": "red teams",
@@ -568,6 +713,34 @@
    "security researchers": 1
   },
   "first_seen": "2026-12-22"
+ },
+ "group:security-teams": {
+  "name": "security teams",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "security teams"
+  ],
+  "names": {
+   "security teams": 1
+  },
+  "first_seen": "2026-12-28"
+ },
+ "group:technology-providers": {
+  "name": "technology providers",
+  "group": "group",
+  "types": {
+   "group": 1
+  },
+  "keys": [
+   "technology providers"
+  ],
+  "names": {
+   "technology providers": 1
+  },
+  "first_seen": "2026-12-29"
  },
  "group:trust-and-safety-teams": {
   "name": "trust and safety teams",
@@ -720,13 +893,13 @@
   "name": "Anthropic",
   "group": "org",
   "types": {
-   "company": 32
+   "company": 33
   },
   "keys": [
    "anthropic"
   ],
   "names": {
-   "Anthropic": 32
+   "Anthropic": 33
   },
   "first_seen": "2025-10-24",
   "description": "American artificial intelligence corporation",
@@ -753,13 +926,14 @@
   "name": "ASML",
   "group": "org",
   "types": {
-   "organization": 1
+   "organization": 1,
+   "company": 1
   },
   "keys": [
    "asml"
   ],
   "names": {
-   "ASML": 1
+   "ASML": 2
   },
   "first_seen": "2026-12-22"
  },
@@ -918,7 +1092,9 @@
   "names": {
    "ByteDance": 2
   },
-  "first_seen": "2026-11-04"
+  "first_seen": "2026-11-04",
+  "sector_asked": 3,
+  "sector": "other"
  },
  "org:california-attorney-general": {
   "name": "California Attorney General",
@@ -976,7 +1152,9 @@
   "names": {
    "Caterpillar": 1
   },
-  "first_seen": "2026-11-09"
+  "first_seen": "2026-11-09",
+  "sector_asked": 1,
+  "sector": "devices"
  },
  "org:cerebras": {
   "name": "Cerebras",
@@ -1159,6 +1337,22 @@
   },
   "first_seen": "2026-12-22"
  },
+ "org:cybastion": {
+  "name": "Cybastion",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "cybastion"
+  ],
+  "names": {
+   "Cybastion": 1
+  },
+  "first_seen": "2026-12-29",
+  "sector_asked": 6,
+  "sector": "cloud and data centers"
+ },
  "org:daloopa": {
   "name": "Daloopa",
   "group": "org",
@@ -1222,6 +1416,20 @@
   "first_seen": "2026-09-28",
   "sector": "investment"
  },
+ "org:department-of-transportation-and-development": {
+  "name": "Department of Transportation and Development",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "department of transportation and development"
+  ],
+  "names": {
+   "Department of Transportation and Development": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "org:deutsche-telekom": {
   "name": "Deutsche Telekom",
   "group": "org",
@@ -1234,7 +1442,9 @@
   "names": {
    "Deutsche Telekom": 1
   },
-  "first_seen": "2026-11-20"
+  "first_seen": "2026-11-20",
+  "sector_asked": 1,
+  "sector": "other"
  },
  "org:digital-realty": {
   "name": "Digital Realty",
@@ -1295,6 +1505,22 @@
   },
   "first_seen": "2026-12-23"
  },
+ "org:endeavor-energy": {
+  "name": "Endeavor Energy",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "endeavor energy"
+  ],
+  "names": {
+   "Endeavor Energy": 1
+  },
+  "first_seen": "2026-12-29",
+  "sector_asked": 3,
+  "sector": "other"
+ },
  "org:entrepreneur-magazine": {
   "name": "Entrepreneur magazine",
   "group": "org",
@@ -1339,19 +1565,24 @@
   "names": {
    "Epic Microsystems": 1
   },
-  "first_seen": "2026-03-25"
+  "first_seen": "2026-03-25",
+  "sector_asked": 2,
+  "sector": "chip design"
  },
  "org:epoch": {
   "name": "Epoch",
   "group": "org",
   "types": {
-   "company": 1
+   "company": 1,
+   "organization": 1
   },
   "keys": [
-   "epoch"
+   "epoch",
+   "epoch ai"
   ],
   "names": {
-   "Epoch": 1
+   "Epoch": 1,
+   "Epoch AI": 1
   },
   "first_seen": "2026-12-26",
   "sector": "AI models",
@@ -1653,13 +1884,15 @@
   "name": "Google DeepMind",
   "group": "org",
   "types": {
-   "company": 3
+   "company": 4
   },
   "keys": [
-   "google deepmind"
+   "google deepmind",
+   "deepmind"
   ],
   "names": {
-   "Google DeepMind": 3
+   "Google DeepMind": 3,
+   "DeepMind": 1
   },
   "first_seen": "2026-07-21",
   "description": "artificial intelligence company owned by Google",
@@ -1715,6 +1948,20 @@
   "sector": "AI applications",
   "sector_asked": 5
  },
+ "org:gulf-states-newsroom": {
+  "name": "Gulf States Newsroom",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "gulf states newsroom"
+  ],
+  "names": {
+   "Gulf States Newsroom": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "org:hiro-finance": {
   "name": "Hiro Finance",
   "group": "org",
@@ -1763,6 +2010,24 @@
   "first_seen": "2026-12-17",
   "sector": "investment"
  },
+ "org:huawei": {
+  "name": "Huawei",
+  "group": "org",
+  "types": {
+   "company": 1
+  },
+  "keys": [
+   "huawei"
+  ],
+  "names": {
+   "Huawei": 1
+  },
+  "first_seen": "2026-12-28",
+  "qid": "Q160120",
+  "description": "Chinese multinational technology enterprise",
+  "sector_asked": 8,
+  "sector": "chip design"
+ },
  "org:hugging-face": {
   "name": "Hugging Face",
   "group": "org",
@@ -1807,7 +2072,8 @@
   "names": {
    "Infinity": 1
   },
-  "first_seen": "2026-07-20"
+  "first_seen": "2026-07-20",
+  "sector_asked": 1
  },
  "org:inria": {
   "name": "INRIA",
@@ -1940,6 +2206,22 @@
   },
   "first_seen": "2026-12-17",
   "sector": "investment"
+ },
+ "org:ladotd": {
+  "name": "LaDOTD",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "ladotd"
+  ],
+  "names": {
+   "LaDOTD": 1
+  },
+  "first_seen": "2026-12-28",
+  "qid": "Q2400783",
+  "description": "government agency in Louisiana"
  },
  "org:lambda": {
   "name": "Lambda",
@@ -2081,7 +2363,23 @@
   "names": {
    "Maginfra": 1
   },
-  "first_seen": "2026-11-08"
+  "first_seen": "2026-11-08",
+  "sector_asked": 1,
+  "sector": "memory"
+ },
+ "org:match-act": {
+  "name": "MATCH Act",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "match act"
+  ],
+  "names": {
+   "MATCH Act": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "org:megaport": {
   "name": "Megaport",
@@ -2120,13 +2418,13 @@
   "name": "Meta",
   "group": "org",
   "types": {
-   "company": 9
+   "company": 10
   },
   "keys": [
    "meta"
   ],
   "names": {
-   "Meta": 9
+   "Meta": 10
   },
   "first_seen": "2026-02-24",
   "sector": "AI models",
@@ -2198,7 +2496,7 @@
   "name": "Mistral",
   "group": "org",
   "types": {
-   "company": 14
+   "company": 16
   },
   "keys": [
    "mistral",
@@ -2206,13 +2504,27 @@
    "mistral.ai"
   ],
   "names": {
-   "Mistral": 12,
-   "Mistral AI": 1,
+   "Mistral": 13,
+   "Mistral AI": 2,
    "Mistral.ai": 1
   },
   "first_seen": "2026-02-11",
   "sector": "AI models",
   "sector_asked": 5
+ },
+ "org:mit-and-microsoft": {
+  "name": "MIT and Microsoft",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "mit and microsoft"
+  ],
+  "names": {
+   "MIT and Microsoft": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "org:moltbook": {
   "name": "Moltbook",
@@ -2299,7 +2611,9 @@
   "names": {
    "New Matrix": 1
   },
-  "first_seen": "2026-11-08"
+  "first_seen": "2026-11-08",
+  "sector_asked": 1,
+  "sector": "foundry"
  },
  "org:nscale": {
   "name": "Nscale",
@@ -2320,13 +2634,13 @@
   "name": "Nvidia",
   "group": "org",
   "types": {
-   "company": 22
+   "company": 23
   },
   "keys": [
    "nvidia"
   ],
   "names": {
-   "Nvidia": 22
+   "Nvidia": 23
   },
   "first_seen": "2025-09-22",
   "description": "American multinational technology company",
@@ -2377,19 +2691,21 @@
   "names": {
    "OnePWR Solutions": 2
   },
-  "first_seen": "2026-11-08"
+  "first_seen": "2026-11-08",
+  "sector_asked": 1,
+  "sector": "chip design"
  },
  "org:openai": {
   "name": "OpenAI",
   "group": "org",
   "types": {
-   "company": 26
+   "company": 28
   },
   "keys": [
    "openai"
   ],
   "names": {
-   "OpenAI": 26
+   "OpenAI": 28
   },
   "first_seen": "2025-09-22",
   "description": "artificial intelligence company, owner and operator of ChatGPT, ChatGPT Enterprise and OpenAI’s API tools",
@@ -2691,6 +3007,20 @@
   "first_seen": "2026-04-13",
   "sector": "investment"
  },
+ "org:richland-parish-police-jury": {
+  "name": "Richland Parish Police Jury",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "richland parish police jury"
+  ],
+  "names": {
+   "Richland Parish Police Jury": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "org:sambanova": {
   "name": "SambaNova",
   "group": "org",
@@ -2924,7 +3254,9 @@
   "names": {
    "Stripe": 1
   },
-  "first_seen": "2026-08-28"
+  "first_seen": "2026-08-28",
+  "sector_asked": 1,
+  "sector": "other"
  },
  "org:stripes": {
   "name": "Stripes",
@@ -2953,7 +3285,9 @@
   "names": {
    "Tencent": 2
   },
-  "first_seen": "2026-11-04"
+  "first_seen": "2026-11-04",
+  "sector_asked": 3,
+  "sector": "other"
  },
  "org:terawulf": {
   "name": "TeraWulf",
@@ -3051,6 +3385,20 @@
   },
   "first_seen": "2026-12-15",
   "sector": "foundry"
+ },
+ "org:type-investigations": {
+  "name": "Type Investigations",
+  "group": "org",
+  "types": {
+   "organization": 1
+  },
+  "keys": [
+   "type investigations"
+  ],
+  "names": {
+   "Type Investigations": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "org:university-of-arizona": {
   "name": "University of Arizona",
@@ -3350,6 +3698,20 @@
   },
   "first_seen": "2026-12-23"
  },
+ "person:erik-granskog": {
+  "name": "Erik Granskog",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "erik granskog"
+  ],
+  "names": {
+   "Erik Granskog": 1
+  },
+  "first_seen": "2026-12-29"
+ },
  "person:gavin-uberti": {
   "name": "Gavin Uberti",
   "group": "person",
@@ -3389,6 +3751,20 @@
   ],
   "names": {
    "James Rubin": 1
+  },
+  "first_seen": "2026-12-28"
+ },
+ "person:jeff-landry": {
+  "name": "Jeff Landry",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "jeff landry"
+  ],
+  "names": {
+   "Jeff Landry": 1
   },
   "first_seen": "2026-12-28"
  },
@@ -3588,6 +3964,34 @@
   },
   "first_seen": "2026-12-24"
  },
+ "person:thierry-wandji": {
+  "name": "Dr. Thierry Wandji",
+  "group": "person",
+  "types": {
+   "person": 1
+  },
+  "keys": [
+   "thierry wandji"
+  ],
+  "names": {
+   "Dr. Thierry Wandji": 1
+  },
+  "first_seen": "2026-12-29"
+ },
+ "place:africa": {
+  "name": "Africa",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "africa"
+  ],
+  "names": {
+   "Africa": 1
+  },
+  "first_seen": "2026-12-29"
+ },
  "place:borlange": {
   "name": "Borlänge",
   "group": "place",
@@ -3636,13 +4040,13 @@
   "name": "China",
   "group": "place",
   "types": {
-   "place": 5
+   "place": 6
   },
   "keys": [
    "china"
   ],
   "names": {
-   "China": 5
+   "China": 6
   },
   "first_seen": "2026-12-07",
   "description": "cultural region, ancient civilization, and nation in East Asia; mostly refers to the People's Republic of China in political situation and rarely refers to the Republic of China",
@@ -3675,6 +4079,22 @@
    "data centers outside the United States": 1
   },
   "first_seen": "2026-12-24"
+ },
+ "place:gabon": {
+  "name": "Gabon",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "gabon"
+  ],
+  "names": {
+   "Gabon": 1
+  },
+  "first_seen": "2026-12-29",
+  "qid": "Q1000",
+  "description": "country on the Atlantic coast of Central Africa"
  },
  "place:indonesia": {
   "name": "Indonesia",
@@ -3733,6 +4153,22 @@
    "Les Ulis": 1
   },
   "first_seen": "2026-12-17"
+ },
+ "place:louisiana": {
+  "name": "Louisiana",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "louisiana"
+  ],
+  "names": {
+   "Louisiana": 1
+  },
+  "first_seen": "2026-12-28",
+  "qid": "Q1588",
+  "description": "state of the United States of America"
  },
  "place:malaysia": {
   "name": "Malaysia",
@@ -3859,6 +4295,22 @@
   },
   "first_seen": "2025-09-09"
  },
+ "place:washington-dc": {
+  "name": "Washington DC",
+  "group": "place",
+  "types": {
+   "place": 1
+  },
+  "keys": [
+   "washington dc"
+  ],
+  "names": {
+   "Washington DC": 1
+  },
+  "first_seen": "2026-12-29",
+  "qid": "Q61",
+  "description": "capital city of the United States of America"
+ },
  "place:west-virginia": {
   "name": "West Virginia",
   "group": "place",
@@ -3873,6 +4325,20 @@
   },
   "first_seen": "2026-08-27"
  },
+ "thing:1-4nm-class-chip-interconnects": {
+  "name": "1.4nm-class chip interconnects",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "1.4nm class chip interconnects"
+  ],
+  "names": {
+   "1.4nm-class chip interconnects": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "thing:16gb-macbook-air": {
   "name": "16GB MacBook Air",
   "group": "thing",
@@ -3886,6 +4352,34 @@
    "16GB MacBook Air": 1
   },
   "first_seen": "2026-12-26"
+ },
+ "thing:193nm-dry-argon-fluoride-scanners": {
+  "name": "193nm dry argon fluoride scanners",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "193nm dry argon fluoride scanners"
+  ],
+  "names": {
+   "193nm dry argon fluoride scanners": 1
+  },
+  "first_seen": "2026-12-28"
+ },
+ "thing:193nm-immersion-duv-lithography": {
+  "name": "193nm immersion DUV lithography",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "193nm immersion duv lithography"
+  ],
+  "names": {
+   "193nm immersion DUV lithography": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "thing:24gb-nvidia-l4": {
   "name": "24GB Nvidia L4",
@@ -3985,6 +4479,20 @@
   },
   "first_seen": "2026-12-24"
  },
+ "thing:alphaproof-code": {
+  "name": "AlphaProof Code",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "alphaproof code"
+  ],
+  "names": {
+   "AlphaProof Code": 1
+  },
+  "first_seen": "2026-12-27"
+ },
  "thing:amd-helios": {
   "name": "AMD Helios",
   "group": "thing",
@@ -4083,6 +4591,20 @@
   },
   "first_seen": "2026-05-17"
  },
+ "thing:ascend": {
+  "name": "Ascend",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "ascend"
+  ],
+  "names": {
+   "Ascend": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "thing:astra-6-3": {
   "name": "Astra-6.3",
   "group": "thing",
@@ -4157,13 +4679,13 @@
   "name": "Blackwell",
   "group": "thing",
   "types": {
-   "product": 2
+   "product": 3
   },
   "keys": [
    "blackwell"
   ],
   "names": {
-   "Blackwell": 2
+   "Blackwell": 3
   },
   "first_seen": "2026-11-09"
  },
@@ -4227,13 +4749,13 @@
   "name": "Carbon",
   "group": "thing",
   "types": {
-   "product": 1
+   "product": 2
   },
   "keys": [
    "carbon"
   ],
   "names": {
-   "Carbon": 1
+   "Carbon": 2
   },
   "first_seen": "2026-12-27"
  },
@@ -4460,6 +4982,20 @@
    "Claudish": 1
   },
   "first_seen": "2026-12-23"
+ },
+ "thing:codex-cloud": {
+  "name": "Codex Cloud",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "codex cloud"
+  ],
+  "names": {
+   "Codex Cloud": 1
+  },
+  "first_seen": "2026-12-29"
  },
  "thing:company-screeners": {
   "name": "Company Screeners",
@@ -4928,13 +5464,13 @@
   "name": "Gemini",
   "group": "thing",
   "types": {
-   "product": 3
+   "product": 4
   },
   "keys": [
    "gemini"
   ],
   "names": {
-   "Gemini": 3
+   "Gemini": 4
   },
   "first_seen": "2026-12-22"
  },
@@ -5401,6 +5937,20 @@
   },
   "first_seen": "2026-12-24"
  },
+ "thing:hyperion": {
+  "name": "Hyperion",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "hyperion"
+  ],
+  "names": {
+   "Hyperion": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "thing:inkling-2-mini": {
   "name": "Inkling 2 Mini",
   "group": "thing",
@@ -5487,6 +6037,20 @@
   },
   "first_seen": "2026-12-26"
  },
+ "thing:kirin-smartphone-socs": {
+  "name": "Kirin smartphone SoCs",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "kirin smartphone socs"
+  ],
+  "names": {
+   "Kirin smartphone SoCs": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "thing:kria-ai": {
   "name": "Kria AI",
   "group": "thing",
@@ -5542,6 +6106,20 @@
    "Llama 4": 1
   },
   "first_seen": "2026-12-24"
+ },
+ "thing:logic-folding": {
+  "name": "Logic Folding",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "logic folding"
+  ],
+  "names": {
+   "Logic Folding": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "thing:loyal-6gb": {
   "name": "Loyal 6GB",
@@ -5682,6 +6260,20 @@
    "MCP server": 1
   },
   "first_seen": "2026-12-24"
+ },
+ "thing:meta-data-center": {
+  "name": "Meta data center",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "meta data center"
+  ],
+  "names": {
+   "Meta data center": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "thing:metal-driver-for-amd-rdna3": {
   "name": "Metal driver for AMD RDNA3",
@@ -5940,13 +6532,13 @@
   "name": "Neon",
   "group": "thing",
   "types": {
-   "product": 1
+   "product": 2
   },
   "keys": [
    "neon"
   ],
   "names": {
-   "Neon": 1
+   "Neon": 2
   },
   "first_seen": "2026-12-27"
  },
@@ -5963,6 +6555,20 @@
    "Neutrino-2": 1
   },
   "first_seen": "2026-12-26"
+ },
+ "thing:notraffic": {
+  "name": "NoTraffic",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "notraffic"
+  ],
+  "names": {
+   "NoTraffic": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "thing:nvidia": {
   "name": "Nvidia",
@@ -5982,7 +6588,7 @@
   "name": "Nvidia H200",
   "group": "thing",
   "types": {
-   "product": 2
+   "product": 3
   },
   "keys": [
    "nvidia h200",
@@ -5990,7 +6596,7 @@
   ],
   "names": {
    "Nvidia H200": 1,
-   "H200": 1
+   "H200": 2
   },
   "first_seen": "2026-12-27"
  },
@@ -6035,6 +6641,20 @@
    "NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF": 1
   },
   "first_seen": "2026-12-24"
+ },
+ "thing:o1": {
+  "name": "o1",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "o1"
+  ],
+  "names": {
+   "o1": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "thing:ocr": {
   "name": "OCR",
@@ -6401,6 +7021,20 @@
   },
   "first_seen": "2026-12-25"
  },
+ "thing:sasp": {
+  "name": "SASP",
+  "group": "thing",
+  "types": {
+   "technology": 1
+  },
+  "keys": [
+   "sasp"
+  ],
+  "names": {
+   "SASP": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "thing:scas": {
   "name": "SCAs",
   "group": "thing",
@@ -6625,6 +7259,20 @@
   },
   "first_seen": "2026-03-13"
  },
+ "thing:twinscan-nxt-1470": {
+  "name": "Twinscan NXT:1470",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "twinscan nxt 1470"
+  ],
+  "names": {
+   "Twinscan NXT:1470": 1
+  },
+  "first_seen": "2026-12-28"
+ },
  "thing:vera-rubin": {
   "name": "Vera Rubin",
   "group": "thing",
@@ -6643,17 +7291,45 @@
   "name": "Vibe",
   "group": "thing",
   "types": {
-   "product": 2
+   "product": 3
   },
   "keys": [
    "vibe",
    "mistral vibe"
   ],
   "names": {
-   "Vibe": 1,
+   "Vibe": 2,
    "Mistral Vibe": 1
   },
   "first_seen": "2026-12-22"
+ },
+ "thing:vibe-coding-assistant": {
+  "name": "Vibe coding assistant",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "vibe coding assistant"
+  ],
+  "names": {
+   "Vibe coding assistant": 1
+  },
+  "first_seen": "2026-12-28"
+ },
+ "thing:vibe-sandboxes": {
+  "name": "Vibe sandboxes",
+  "group": "thing",
+  "types": {
+   "product": 1
+  },
+  "keys": [
+   "vibe sandboxes"
+  ],
+  "names": {
+   "Vibe sandboxes": 1
+  },
+  "first_seen": "2026-12-28"
  },
  "thing:videocore-vii": {
   "name": "VideoCore VII GPU",

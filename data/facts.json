@@ -14,6 +14,21 @@
    }
   }
  },
+ "0187cce0f35c2d22": {
+  "subject": "thing:neon",
+  "relation": "PRODUCT_OF",
+  "object": "org:google-deepmind",
+  "sources": {
+   "626a9cf1fa76876d": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Gemini model",
+    "quote": "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using …"
+   }
+  }
+ },
  "01e8b3927c583bed": {
   "subject": "person:charlie-holtz",
   "relation": "LEADS",
@@ -330,6 +345,21 @@
    }
   }
  },
+ "0a2a9b3a61757a14": {
+  "subject": "org:mit-and-microsoft",
+  "relation": "ANNOUNCES",
+  "object": "event:ai-tools-reduce-hiring-of-junior-programmers",
+  "sources": {
+   "758f553da310a2db": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers."
+   }
+  }
+ },
  "0a471dddb72667a9": {
   "subject": "thing:claudish",
   "relation": "USES",
@@ -365,6 +395,21 @@
     "amount": "",
     "detail": "",
     "quote": ""
+   }
+  }
+ },
+ "0a7d7e91490f8909": {
+  "subject": "org:anthropic",
+  "relation": "ANNOUNCES",
+  "object": "event:removes-intrusive-device-scanning-feature",
+  "sources": {
+   "5f7be6b405c87c77": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users’ devices, following backlash that …"
    }
   }
  },
@@ -751,6 +796,21 @@
    }
   }
  },
+ "1307ad39ea345fb7": {
+  "subject": "group:defenders",
+  "relation": "USES",
+  "object": "thing:gemini",
+  "sources": {
+   "626a9cf1fa76876d": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "cybersecurity work",
+    "quote": "In particular, defenders engaging in cybersecurity work can still use Gemini to port their code to post-quantum cryptography and to secure their software with cryptographic …"
+   }
+  }
+ },
  "13266561a40900ba": {
   "subject": "thing:astra-6-3",
   "relation": "PRODUCT_OF",
@@ -1021,6 +1081,21 @@
    }
   }
  },
+ "1c2ef60ed377b7ec": {
+  "subject": "org:match-act",
+  "relation": "REGULATES",
+  "object": "place:china",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "limits immersion lithography access",
+    "quote": "The recently passed MATCH Act puts China's access to foreign immersion lithography equipment at risk."
+   }
+  }
+ },
  "1c53875fa917a5cc": {
   "subject": "org:microsoft",
   "relation": "USES",
@@ -1123,6 +1198,14 @@
     "amount": "",
     "detail": "",
     "quote": "- Test out Vibe’s capabilities."
+   },
+   "26bdf62190383578": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI platform",
+    "quote": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November."
    }
   }
  },
@@ -1728,6 +1811,21 @@
    }
   }
  },
+ "2eea18cf5363e01d": {
+  "subject": "thing:codex-cloud",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "1646e884d0621bcc": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "OpenAI has introduced the ability to build and preview iPhone or iPad apps from an iPhone through Codex Cloud."
+   }
+  }
+ },
  "2f229b65537d9854": {
   "subject": "org:bureau-of-industry-and-security",
   "relation": "REGULATES",
@@ -2059,6 +2157,36 @@
    }
   }
  },
+ "381bc8521681520b": {
+  "subject": "org:openai",
+  "relation": "LAUNCHES",
+  "object": "thing:codex-cloud",
+  "sources": {
+   "1646e884d0621bcc": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "ability to build and preview iPhone or iPad apps",
+    "quote": "OpenAI has introduced the ability to build and preview iPhone or iPad apps from an iPhone through Codex Cloud."
+   }
+  }
+ },
+ "38e30e7c9f8ae8f6": {
+  "subject": "org:cybastion",
+  "relation": "BUILDS_IN",
+  "object": "place:gabon",
+  "sources": {
+   "23f9ab150e58a158": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "20MW data center",
+    "quote": "In February, the firm announced that it was developing a 20MW data center in Gabon."
+   }
+  }
+ },
  "39082159143e9b55": {
   "subject": "org:hpe",
   "relation": "USES",
@@ -2071,6 +2199,21 @@
     "amount": "",
     "detail": "HPE uses CXL in ProLiant servers",
     "quote": "At AMD’s module price, DIMMs are 62 percent of the EPYC server’s cost and 68 percent of the Xeon server’s, roughly twice what the two …"
+   }
+  }
+ },
+ "39ffbd4b6c528a35": {
+  "subject": "org:huawei",
+  "relation": "USES",
+  "object": "thing:193nm-immersion-duv-lithography",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "proposes method",
+    "quote": "While Yijian Chen explicitly referred to 193nm immersion DUV lithography (193i), Frederick Chen believes that the technique could work with considerably less sophisticated 193nm dry …"
    }
   }
  },
@@ -2308,6 +2451,21 @@
    }
   }
  },
+ "3f985a13f3890159": {
+  "subject": "group:data-center-operators",
+  "relation": "PARTNERS_WITH",
+  "object": "org:cybastion",
+  "sources": {
+   "23f9ab150e58a158": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "collaborate on project development",
+    "quote": "They said that they intend to collaborate on project development and financing strategies and engage data center operators and technology providers."
+   }
+  }
+ },
  "408fb624fd30d990": {
   "subject": "thing:neutrino-2",
   "relation": "USES",
@@ -2350,6 +2508,21 @@
     "amount": "",
     "detail": "model used in free plan",
     "quote": "For most tasks and coding: Mistral Large 4."
+   }
+  }
+ },
+ "423e712e43fe593e": {
+  "subject": "org:ladotd",
+  "relation": "REGULATES",
+  "object": "org:meta",
+  "sources": {
+   "747e45dab63bd76d": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "high-level overview and inspection",
+    "quote": "But in a statement, public information officer Erin Buchanan said LaDOTD performs “high-level overview and inspection” of the Meta site and has not found the …"
    }
   }
  },
@@ -2470,6 +2643,14 @@
     "amount": "",
     "detail": "",
     "quote": "As a matter of fact, the Export Controls Modernization Act still allows the U.S. Department of Commerce to issue export licenses for AI accelerators like …"
+   },
+   "4f1aef74b07c6bb7": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The legislation prohibits shipments of covered data center AI accelerators with a total processing performance (TPP) score of 21,000 or higher, or memory bandwidth of …"
    }
   }
  },
@@ -2500,6 +2681,21 @@
     "amount": "",
     "detail": "runs macOS with custom Metal drivers for AMD GPUs",
     "quote": "In the video I published on my YouTube channel today, I show it and a Raspberry Pi 5 booting macOS with custom Metal drivers for …"
+   }
+  }
+ },
+ "45b54cc7548d60bb": {
+  "subject": "org:cybastion",
+  "relation": "PARTNERS_WITH",
+  "object": "org:endeavor-energy",
+  "sources": {
+   "23f9ab150e58a158": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "MoU for power and data center projects",
+    "quote": "US cybersecurity and data center firm Cybastion has partnered with Endeavor Energy, a US-based independent power producer, to develop power and digital infrastructure projects across …"
    }
   }
  },
@@ -2601,6 +2797,21 @@
    }
   }
  },
+ "484f465839166c7d": {
+  "subject": "thing:1-4nm-class-chip-interconnects",
+  "relation": "PRODUCT_OF",
+  "object": "org:huawei",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "patent suggests path",
+    "quote": "Huawei's patent suggests a sanctions-swerving path to 1.4nm-class chip interconnects without EUV"
+   }
+  }
+ },
  "48c11043d5608d2b": {
   "subject": "org:catalina-sky-survey",
   "relation": "USES",
@@ -2613,6 +2824,21 @@
     "amount": "",
     "detail": "Catalina Sky Survey operates under the University of Arizona",
     "quote": "The Catalina Sky Survey at the University of Arizona's Lunar and Planetary Laboratory searches the heavens for asteroids and comets that swing close to Earth, …"
+   }
+  }
+ },
+ "48fea28e477a0aee": {
+  "subject": "org:epoch",
+  "relation": "ANNOUNCES",
+  "object": "event:ai-driven-surge-in-software-security-flaws",
+  "sources": {
+   "758f553da310a2db": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "As the Journal notes, nearly 19,000 security flaws have been identified so far this month alone, up from about 5,400 a year earlier, according to …"
    }
   }
  },
@@ -2673,6 +2899,21 @@
     "amount": "",
     "detail": "allows export licenses under conditions",
     "quote": "As a matter of fact, the Export Controls Modernization Act still allows the U.S. Department of Commerce to issue export licenses for AI accelerators like …"
+   }
+  }
+ },
+ "4ae70c7436e1b4bb": {
+  "subject": "org:gulf-states-newsroom",
+  "relation": "PARTNERS_WITH",
+  "object": "org:type-investigations",
+  "sources": {
+   "747e45dab63bd76d": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "data analysis",
+    "quote": "The Richland Parish Sheriff’s Office has been inundated with calls ever since Meta came to town, according to incident report data obtained and analyzed by …"
    }
   }
  },
@@ -2886,6 +3127,21 @@
    }
   }
  },
+ "531813f2749840e7": {
+  "subject": "thing:o1",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "f1ea883f120616cf": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems."
+   }
+  }
+ },
  "537fea6db5b16983": {
   "subject": "event:leaves-loophole-for-chinese-ai-firms-to-rent-gpus-in-us",
   "relation": "AFFECTS",
@@ -2898,6 +3154,21 @@
     "amount": "",
     "detail": "",
     "quote": "Even though the Bureau of Industry and Security (BIS) has introduced new rules to close the loophole that allowed Chinese AI firms to access American …"
+   }
+  }
+ },
+ "53847eb951b4768b": {
+  "subject": "group:technology-providers",
+  "relation": "PARTNERS_WITH",
+  "object": "org:cybastion",
+  "sources": {
+   "23f9ab150e58a158": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "collaborate on project development",
+    "quote": "They said that they intend to collaborate on project development and financing strategies and engage data center operators and technology providers."
    }
   }
  },
@@ -3149,6 +3420,21 @@
    }
   }
  },
+ "5982be8656f06f60": {
+  "subject": "org:openai",
+  "relation": "LAUNCHES",
+  "object": "thing:o1",
+  "sources": {
+   "f1ea883f120616cf": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "model",
+    "quote": "When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems."
+   }
+  }
+ },
  "59a17f17fee62e8f": {
   "subject": "org:samsung",
   "relation": "SUPPLIES",
@@ -3206,6 +3492,21 @@
     "amount": "",
     "detail": "",
     "quote": ""
+   }
+  }
+ },
+ "5c27da18957ad469": {
+  "subject": "thing:sasp",
+  "relation": "PRODUCT_OF",
+  "object": "org:huawei",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "self‑aligned sextuple patterning",
+    "quote": "While self-aligned quadruple patterning (SAQP) can enable metal pitches of around 24nm typical of 3nm-class process technologies, self-aligned sextuple patterning (SASP) could bring these down …"
    }
   }
  },
@@ -3404,6 +3705,21 @@
    }
   }
  },
+ "62f41b65a97064de": {
+  "subject": "thing:logic-folding",
+  "relation": "PRODUCT_OF",
+  "object": "org:huawei",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Meanwhile, Huawei itself plans to achieve 1.4nm-class transistor density by 2031 with its Logic Folding technology, which stacks logic circuits vertically to reduce signal propagation …"
+   }
+  }
+ },
  "638e0fe19edcb05f": {
   "subject": "thing:gemini-titanium",
   "relation": "PRODUCT_OF",
@@ -3461,6 +3777,14 @@
     "amount": "",
     "detail": "",
     "quote": "How we got Gemini back to the frontier"
+   },
+   "626a9cf1fa76876d": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using …"
    }
   }
  },
@@ -3855,6 +4179,21 @@
    }
   }
  },
+ "6dbd549f362d350a": {
+  "subject": "org:ladotd",
+  "relation": "PARTNERS_WITH",
+  "object": "org:meta",
+  "sources": {
+   "747e45dab63bd76d": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "NDA signed before project announcement",
+    "quote": "The head of LaDOTD signed an NDA with Meta in June 2024, six months before the project was announced, records show."
+   }
+  }
+ },
  "6df5796c1b989670": {
   "subject": "org:amd",
   "relation": "LAUNCHES",
@@ -4156,6 +4495,21 @@
    }
   }
  },
+ "765c1019655ab4d5": {
+  "subject": "thing:meta-data-center",
+  "relation": "PRODUCT_OF",
+  "object": "org:meta",
+  "sources": {
+   "747e45dab63bd76d": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "first major industrial development",
+    "quote": "The Meta data center was the first major industrial development project ushered into Louisiana through the widespread use of nondisclosure agreements under Gov."
+   }
+  }
+ },
  "76d5d1874015b176": {
   "subject": "org:alibaba",
   "relation": "LAUNCHES",
@@ -4411,6 +4765,21 @@
    }
   }
  },
+ "7cf025d497c0fdef": {
+  "subject": "thing:vibe-sandboxes",
+  "relation": "PRODUCT_OF",
+  "object": "org:mistral",
+  "sources": {
+   "26bdf62190383578": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "sandbox environment",
+    "quote": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November."
+   }
+  }
+ },
  "7d57f6a69eee5e59": {
   "subject": "place:united-states",
   "relation": "REGULATES",
@@ -4471,6 +4840,21 @@
    }
   }
  },
+ "7ead04fdcbbe53e7": {
+  "subject": "group:ai-labs",
+  "relation": "PARTNERS_WITH",
+  "object": "org:google-deepmind",
+  "sources": {
+   "626a9cf1fa76876d": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "pledged efforts",
+    "quote": "We joined seven other AI labs and internet companies in pledging our efforts to support this critical transition."
+   }
+  }
+ },
  "7f27e33269281bae": {
   "subject": "thing:litert-builds-of-qwen4",
   "relation": "USES",
@@ -4483,6 +4867,21 @@
     "amount": "",
     "detail": "runs on 24GB GPUs",
     "quote": "RTX Spark laptops aside, which have up to 128GB of unified memory like Macs, laptops with less memory may have to use more highly compressed …"
+   }
+  }
+ },
+ "7faa3ffae578d9e3": {
+  "subject": "thing:gemini",
+  "relation": "USES",
+  "object": "thing:alphaproof-code",
+  "sources": {
+   "626a9cf1fa76876d": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "generating proofs",
+    "quote": "Gemini will continue assisting with generating and checking mathematical proofs, such as our work formally verifying the Signal protocol with AlphaProof Code, alongside broader math …"
    }
   }
  },
@@ -4618,6 +5017,21 @@
     "amount": "",
     "detail": "long‑term memory supply agreements",
     "quote": "Both Samsung and SK hynix have reported signed long-term agreements (LTA), with the former saying it has already signed with 10 major customers and is …"
+   }
+  }
+ },
+ "8385ff50ad8f944a": {
+  "subject": "org:endeavor-energy",
+  "relation": "BUILDS_IN",
+  "object": "place:africa",
+  "sources": {
+   "23f9ab150e58a158": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "power projects",
+    "quote": "US cybersecurity and data center firm Cybastion has partnered with Endeavor Energy, a US-based independent power producer, to develop power and digital infrastructure projects across …"
    }
   }
  },
@@ -5310,6 +5724,14 @@
     "amount": "",
     "detail": "",
     "quote": "The president also explicitly described Taiwan as part of China, revealed that Beijing was prepared to purchase American chips other than Nvidia's Blackwell GPUs, and …"
+   },
+   "4f1aef74b07c6bb7": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The legislation prohibits shipments of covered data center AI accelerators with a total processing performance (TPP) score of 21,000 or higher, or memory bandwidth of …"
    }
   }
  },
@@ -5416,6 +5838,21 @@
     "amount": "",
     "detail": "supply-chain risk designation",
     "quote": "its lawsuit against the Department of Defense"
+   }
+  }
+ },
+ "976217df603608ae": {
+  "subject": "thing:hyperion",
+  "relation": "PRODUCT_OF",
+  "object": "org:meta",
+  "sources": {
+   "747e45dab63bd76d": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "data center in Louisiana",
+    "quote": "Now, every day, thousands of workers with out-of-state license plates head to and from the construction site of Hyperion, Meta’s $50 billion data center in …"
    }
   }
  },
@@ -5773,6 +6210,21 @@
    }
   }
  },
+ "9e33e2e45fc16552": {
+  "subject": "person:erik-granskog",
+  "relation": "LEADS",
+  "object": "org:endeavor-energy",
+  "sources": {
+   "23f9ab150e58a158": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "CEO",
+    "quote": "\"Reliable power is fundamental to the development and operation of data centers,\" said Erik Granskog, CEO of Endeavor Energy."
+   }
+  }
+ },
  "9e470a372d5624ec": {
   "subject": "thing:things",
   "relation": "USES",
@@ -5999,6 +6451,36 @@
    }
   }
  },
+ "a54b5ed3f646f882": {
+  "subject": "thing:twinscan-nxt-1470",
+  "relation": "PRODUCT_OF",
+  "object": "org:asml",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "For some perspective, ASML's Twinscan NXT:1470 dry ArF scanner offers on-product overlay below 4.5nm, whereas its NXT:2150i immersion counterpart promises matched-machine overlay (MMO) of 1nm …"
+   }
+  }
+ },
+ "a5ce167d41164146": {
+  "subject": "org:department-of-transportation-and-development",
+  "relation": "PARTNERS_WITH",
+  "object": "org:meta",
+  "sources": {
+   "747e45dab63bd76d": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "agreement covering use of roadways around construction site",
+    "quote": "As part of its deal with Louisiana, Meta signed an agreement with the Department of Transportation and Development covering its use of roadways around the …"
+   }
+  }
+ },
  "a5e430f3edfd0e02": {
   "subject": "event:removes-refusal-behavior-from-models",
   "relation": "AFFECTS",
@@ -6059,6 +6541,21 @@
    }
   }
  },
+ "a6e8ec620dbac8d5": {
+  "subject": "event:patent-suggests-sanctions-swerving-path-to-1-4nm-class-chip-interconnects",
+  "relation": "AFFECTS",
+  "object": "group:chinese-semiconductor-industry",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Being unable to get EUV lithography tools from ASML or develop its own EUV scanner in the foreseeable future, the Chinese semiconductor industry must rely …"
+   }
+  }
+ },
  "a7c2aeb983849f10": {
   "subject": "thing:neutrino-2",
   "relation": "COMPETES_WITH",
@@ -6086,6 +6583,21 @@
     "amount": "",
     "detail": "",
     "quote": "➤ Claude Opus 5.6 leads 3 of 9 evaluations in the Intelligence Index, setting new highs in coding: At max effort, Opus 5.6 sets the …"
+   }
+  }
+ },
+ "a921bfd800cd9b07": {
+  "subject": "thing:notraffic",
+  "relation": "INVOLVED_IN",
+  "object": "event:ai-traffic-lights-cause-gridlock",
+  "sources": {
+   "f82db74e8086af69": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Some of the city's newly AI-powered traffic lights, under the control of a system called NoTraffic, went haywire and caused a nasty gridlock at the …"
    }
   }
  },
@@ -6317,6 +6829,21 @@
    }
   }
  },
+ "b3a1668ce4df3641": {
+  "subject": "org:meta",
+  "relation": "LAUNCHES",
+  "object": "thing:hyperion",
+  "sources": {
+   "747e45dab63bd76d": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "$50 billion data center",
+    "quote": "Now, every day, thousands of workers with out-of-state license plates head to and from the construction site of Hyperion, Meta’s $50 billion data center in …"
+   }
+  }
+ },
  "b3e376729478916e": {
   "subject": "org:mistral",
   "relation": "LAUNCHES",
@@ -6329,6 +6856,36 @@
     "amount": "",
     "detail": "open‑weight 7‑billion‑parameter model",
     "quote": "Open-weight models (e.g., Mistral 7B) are Apache 2.0 licensed for research/individual use; while commercial deployments require a Mistral license with separate terms for derivatives and …"
+   }
+  }
+ },
+ "b4600c59b50e2cf9": {
+  "subject": "thing:kirin-smartphone-socs",
+  "relation": "PRODUCT_OF",
+  "object": "org:huawei",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Frederick Chen argues that the sheer die sizes and power consumption of Huawei's Ascend AI processors could make Logic Folding considerably harder to implement than …"
+   }
+  }
+ },
+ "b4c4cc70fb2194fe": {
+  "subject": "org:huawei",
+  "relation": "ANNOUNCES",
+  "object": "event:patent-suggests-sanctions-swerving-path-to-1-4nm-class-chip-interconnects",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Being unable to get EUV lithography tools from ASML or develop its own EUV scanner in the foreseeable future, the Chinese semiconductor industry must rely …"
    }
   }
  },
@@ -6587,6 +7144,21 @@
    }
   }
  },
+ "b9eb775b54a6f33f": {
+  "subject": "thing:carbon",
+  "relation": "PRODUCT_OF",
+  "object": "org:google-deepmind",
+  "sources": {
+   "626a9cf1fa76876d": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Gemini model",
+    "quote": "In line with this policy update, we have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using …"
+   }
+  }
+ },
  "ba178a8e69d1a2e4": {
   "subject": "org:wayve",
   "relation": "USES",
@@ -6614,6 +7186,21 @@
     "amount": "€100 million",
     "detail": "Series D",
     "quote": "Deutsche Telekom has invested €100 million ($109m) in Mistral AI’s Series D funding round"
+   }
+  }
+ },
+ "bc3255f189069e5d": {
+  "subject": "thing:ascend",
+  "relation": "PRODUCT_OF",
+  "object": "org:huawei",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Frederick Chen argues that the sheer die sizes and power consumption of Huawei's Ascend AI processors could make Logic Folding considerably harder to implement than …"
    }
   }
  },
@@ -6809,6 +7396,21 @@
     "amount": "",
     "detail": "partner",
     "quote": "He named CrowdStrike, Palo Alto Networks and Cisco as partners."
+   }
+  }
+ },
+ "bf5f0494617103b4": {
+  "subject": "group:internet-companies",
+  "relation": "PARTNERS_WITH",
+  "object": "org:google-deepmind",
+  "sources": {
+   "626a9cf1fa76876d": {
+    "published": "2026-12-27",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "pledged efforts",
+    "quote": "We joined seven other AI labs and internet companies in pledging our efforts to support this critical transition."
    }
   }
  },
@@ -7300,6 +7902,21 @@
    }
   }
  },
+ "cd87897a2a48ea85": {
+  "subject": "event:ai-driven-surge-in-software-security-flaws",
+  "relation": "AFFECTS",
+  "object": "group:security-teams",
+  "sources": {
+   "758f553da310a2db": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "As the Journal notes, nearly 19,000 security flaws have been identified so far this month alone, up from about 5,400 a year earlier, according to …"
+   }
+  }
+ },
  "cf4d90a3fc4fd17f": {
   "subject": "person:donald-trump",
   "relation": "LEADS",
@@ -7417,6 +8034,36 @@
     "amount": "",
     "detail": "evaluated by ECI benchmark",
     "quote": "Meta’s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro …"
+   }
+  }
+ },
+ "d15a291b2c5b52d6": {
+  "subject": "org:cybastion",
+  "relation": "BUILDS_IN",
+  "object": "place:washington-dc",
+  "sources": {
+   "23f9ab150e58a158": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "headquarters",
+    "quote": "Based out of Washington DC, Cybastion was founded in 2019 and focuses on data center developments in Africa."
+   }
+  }
+ },
+ "d1c2203fd13df061": {
+  "subject": "org:huawei",
+  "relation": "USES",
+  "object": "thing:193nm-dry-argon-fluoride-scanners",
+  "sources": {
+   "d17de365533d5f75": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "proposes method",
+    "quote": "While Yijian Chen explicitly referred to 193nm immersion DUV lithography (193i), Frederick Chen believes that the technique could work with considerably less sophisticated 193nm dry …"
    }
   }
  },
@@ -7969,6 +8616,21 @@
    }
   }
  },
+ "e11305fc2b5e8916": {
+  "subject": "thing:vibe-coding-assistant",
+  "relation": "PRODUCT_OF",
+  "object": "org:mistral",
+  "sources": {
+   "5f1d6fdcd9c8a1e6": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI coding assistant",
+    "quote": "An unidentified third party accessed a limited number of temporary workspaces used by Mistral’s Vibe coding assistant, according to a December 24 customer notice reproduced …"
+   }
+  }
+ },
  "e1175031990936e0": {
   "subject": "org:millennium",
   "relation": "PARTNERS_WITH",
@@ -8161,6 +8823,21 @@
     "amount": "",
     "detail": "",
     "quote": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
+   }
+  }
+ },
+ "e64fa2990f963f42": {
+  "subject": "person:jeff-landry",
+  "relation": "LEADS",
+  "object": "place:louisiana",
+  "sources": {
+   "747e45dab63bd76d": {
+    "published": "2026-12-28",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "governor",
+    "quote": "Jeff Landry."
    }
   }
  },
@@ -8669,6 +9346,21 @@
    }
   }
  },
+ "f4a6fb7db484c2c8": {
+  "subject": "event:ai-tools-reduce-hiring-of-junior-programmers",
+  "relation": "AFFECTS",
+  "object": "group:junior-programmers",
+  "sources": {
+   "758f553da310a2db": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Research from MIT and Microsoft found that tech companies using AI tools hired far fewer junior programmers."
+   }
+  }
+ },
  "f5bc57827e1aba81": {
   "subject": "thing:neutrino-2",
   "relation": "USES",
@@ -8681,6 +9373,21 @@
     "amount": "",
     "detail": "requires Nvidia GPUs",
     "quote": "Luckily, on Windows or Linux, this model will work with Nvidia cards from the RTX 20 series on up with sufficient memory."
+   }
+  }
+ },
+ "f60209869cd5a332": {
+  "subject": "person:thierry-wandji",
+  "relation": "LEADS",
+  "object": "org:cybastion",
+  "sources": {
+   "23f9ab150e58a158": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "CEO",
+    "quote": "\"As demand for AI computing, cloud services and secure digital infrastructure accelerates, we must take an integrated approach to energy and digital infrastructure development,\" added …"
    }
   }
  },
@@ -9050,6 +9757,21 @@
     "amount": "",
     "detail": "runs on RTX 20 series and newer",
     "quote": "Luckily, on Windows or Linux, this model will work with Nvidia cards from the RTX 20 series on up with sufficient memory."
+   }
+  }
+ },
+ "fe0fae5228aad1f6": {
+  "subject": "org:meta",
+  "relation": "PARTNERS_WITH",
+  "object": "org:richland-parish-police-jury",
+  "sources": {
+   "747e45dab63bd76d": {
+    "published": "2026-12-28",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "weekly calls",
+    "quote": "The company also said it holds weekly calls with the Richland Parish Sheriff’s Office and the Richland Parish Police Jury to “address concerns,” including traffic …"
    }
   }
  },
