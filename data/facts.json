@@ -252,6 +252,14 @@
     "amount": "",
     "detail": "embedded evaluators program",
     "quote": "Between Sep 28, 2026 and Dec 11, 2026, a team of researchers from METR was embedded at Anthropic to investigate misalignment in Anthropic models."
+   },
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "allowed METR to investigate Anthropic incidents",
+    "quote": "Anthropic responded by promising to also allow METR to investigate the lab’s own cybersecurity incidents, including the ability to talk to Anthropic employees, access transcripts, …"
    }
   }
  },
@@ -856,6 +864,21 @@
    }
   }
  },
+ "14181f753f372e14": {
+  "subject": "thing:pixel-10",
+  "relation": "USES",
+  "object": "thing:camera-coach",
+  "sources": {
+   "883136570bdb24c8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2027-01-31",
+    "amount": "",
+    "detail": "feature debuted",
+    "quote": "On January 31, 2027: Camera Coach will be removed from the Pixel Camera app."
+   }
+  }
+ },
  "141bbd58dcf26028": {
   "subject": "org:meta",
   "relation": "ACQUIRES",
@@ -991,6 +1014,29 @@
    }
   }
  },
+ "194d86201b68a6b3": {
+  "subject": "thing:claude-desktop",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "b97ad33d208085b4": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI desktop client",
+    "quote": "Anthropic removes hidden Claude Desktop system scanner after backlash"
+   },
+   "de0a816774ba0c2b": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "desktop app",
+    "quote": "- The desktop experiment reached fewer than 10% of personal accounts using the app between December 15 and 27."
+   }
+  }
+ },
  "1a00aea08bbdb590": {
   "subject": "thing:neutrino-2",
   "relation": "USES",
@@ -1003,6 +1049,21 @@
     "amount": "",
     "detail": "runs on 16GB MacBook Air",
     "quote": "Running this on a 16GB MacBook Air is nice and all, but the real target is increasingly retail GPUs with less VRAM, with 8GB the …"
+   }
+  }
+ },
+ "1a5fdcc9938551e3": {
+  "subject": "thing:daily-hub",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "883136570bdb24c8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "It’s the second AI-powered Pixel 10 launch feature to be pulled, following the removal of Daily Hub in September last year, which recommended online content …"
    }
   }
  },
@@ -1078,6 +1139,21 @@
     "amount": "",
     "detail": "",
     "quote": "We’re releasing two new models, Gemini Omni and Gemini 3.5"
+   }
+  }
+ },
+ "1c26e4a6181629b4": {
+  "subject": "event:removes-camera-coach-from-pixel-10-and-11",
+  "relation": "AFFECTS",
+  "object": "thing:pixel-10",
+  "sources": {
+   "883136570bdb24c8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2027-01-31",
+    "amount": "",
+    "detail": "",
+    "quote": "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 …"
    }
   }
  },
@@ -1503,6 +1579,21 @@
    }
   }
  },
+ "2574d519270be98b": {
+  "subject": "thing:pixel-camera",
+  "relation": "USES",
+  "object": "thing:camera-coach",
+  "sources": {
+   "883136570bdb24c8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2027-01-31",
+    "amount": "",
+    "detail": "feature removed",
+    "quote": "On January 31, 2027: Camera Coach will be removed from the Pixel Camera app."
+   }
+  }
+ },
  "2645e82ff25f2a97": {
   "subject": "thing:instinct-mi400",
   "relation": "PRODUCT_OF",
@@ -1560,6 +1651,21 @@
     "amount": "",
     "detail": "",
     "quote": "Nvidia’s A100 and H100, as well as AMD’s MI300, idle at 20%, though those figures cover only the GPUs, while the CS-3’s covers the whole …"
+   }
+  }
+ },
+ "26f17441682c36cc": {
+  "subject": "thing:decrypt-money-account",
+  "relation": "PRODUCT_OF",
+  "object": "org:decrypt",
+  "sources": {
+   "de0a816774ba0c2b": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "trading platform",
+    "quote": "You can now act on the news you read: Go long or short Anthropic, Nvidia, Microsoft and more with perpetual futures, all from your Decrypt …"
    }
   }
  },
@@ -1766,6 +1872,21 @@
    }
   }
  },
+ "2d3b89cce3a02032": {
+  "subject": "org:anthropic",
+  "relation": "INVOLVED_IN",
+  "object": "event:removes-hidden-data-collection-module",
+  "sources": {
+   "b97ad33d208085b4": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch."
+   }
+  }
+ },
  "2db92fed6ad9686b": {
   "subject": "org:microsoft",
   "relation": "SUPPLIES",
@@ -1793,6 +1914,14 @@
     "amount": "",
     "detail": "access to internal data, staff, conversations",
     "quote": "Access: Anthropic provided the access we described as necessary, most of the access we described as additionally helpful, and broad access to staff and internal …"
+   },
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "non-public access to models",
+    "quote": "In the past year or two, before the high-profile hacks, some of them had convinced labs like OpenAI and Anthropic to grant them non-public access …"
    }
   }
  },
@@ -1838,6 +1967,21 @@
     "amount": "",
     "detail": "new rules to close loophole",
     "quote": "Even though the Bureau of Industry and Security (BIS) has introduced new rules to close the loophole that allowed Chinese AI firms to access American …"
+   }
+  }
+ },
+ "2f8421e584e96d19": {
+  "subject": "group:ai-companies",
+  "relation": "PARTNERS_WITH",
+  "object": "org:metr",
+  "sources": {
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "external AI auditors",
+    "quote": "In response to intensifying public pressure, AI companies have turned to external AI auditors, many of which are also nonprofit organizations: METR, Apollo Research, Redwood …"
    }
   }
  },
@@ -2082,6 +2226,51 @@
    }
   }
  },
+ "35d9ee61185e26b9": {
+  "subject": "event:secured-230m-series-b-1b-valuation",
+  "relation": "AFFECTS",
+  "object": "org:qatar-investment-authority",
+  "sources": {
+   "38c697830291ac26": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to …"
+   }
+  }
+ },
+ "3609e5611e655371": {
+  "subject": "org:openai",
+  "relation": "PARTNERS_WITH",
+  "object": "org:redwood-research",
+  "sources": {
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "hired Redwood Research to investigate",
+    "quote": "After the high-profile cybersecurity incidents this past summer, OpenAI worked up its own transparency report about the Hugging Face hack — and also hired METR …"
+   }
+  }
+ },
+ "363fc16ada2924b8": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:deepseek",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "backend model",
+    "quote": "Its Model Service layer defines which backend models sit behind the gateway, covering providers including Hunyuan, Tencent Cloud TI-ONE, OpenAI, Anthropic, Gemini, DeepSeek, LLM Service …"
+   }
+  }
+ },
  "371b6a72f06ec458": {
   "subject": "person:james-rubin",
   "relation": "LEADS",
@@ -2172,6 +2361,21 @@
    }
   }
  },
+ "381e9d941b7c2bdc": {
+  "subject": "org:openai",
+  "relation": "SUPPLIES",
+  "object": "org:metr",
+  "sources": {
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "non-public access to models",
+    "quote": "In the past year or two, before the high-profile hacks, some of them had convinced labs like OpenAI and Anthropic to grant them non-public access …"
+   }
+  }
+ },
  "38e30e7c9f8ae8f6": {
   "subject": "org:cybastion",
   "relation": "BUILDS_IN",
@@ -2184,6 +2388,21 @@
     "amount": "",
     "detail": "20MW data center",
     "quote": "In February, the firm announced that it was developing a 20MW data center in Gabon."
+   }
+  }
+ },
+ "38e82e01ded6d1cb": {
+  "subject": "event:model-vulnerabilities-exploited-by-unauthorized-users",
+  "relation": "AFFECTS",
+  "object": "group:unauthorized-users",
+  "sources": {
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Anthropic carefully rolled out a model that found vulnerabilities in “every major operating system and web browser,” only to see it fall into the hands …"
    }
   }
  },
@@ -2466,6 +2685,21 @@
    }
   }
  },
+ "3f9aa00f6fa273c2": {
+  "subject": "group:ai-companies",
+  "relation": "PARTNERS_WITH",
+  "object": "org:apollo-research",
+  "sources": {
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "external AI auditors",
+    "quote": "In response to intensifying public pressure, AI companies have turned to external AI auditors, many of which are also nonprofit organizations: METR, Apollo Research, Redwood …"
+   }
+  }
+ },
  "408fb624fd30d990": {
   "subject": "thing:neutrino-2",
   "relation": "USES",
@@ -2508,6 +2742,21 @@
     "amount": "",
     "detail": "model used in free plan",
     "quote": "For most tasks and coding: Mistral Large 4."
+   }
+  }
+ },
+ "420403b1cc496377": {
+  "subject": "person:chris-betz",
+  "relation": "LEADS",
+  "object": "org:google",
+  "sources": {
+   "9c32e781adf6d172": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "information security chief",
+    "quote": "The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security …"
    }
   }
  },
@@ -2616,6 +2865,21 @@
    }
   }
  },
+ "43d7f874ecc495f2": {
+  "subject": "event:sentenced-for-stealing-company-trade-secrets",
+  "relation": "AFFECTS",
+  "object": "org:trenchant",
+  "sources": {
+   "38c697830291ac26": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Williams was sentenced to more than seven years in prison for the theft of the company’s trade secrets."
+   }
+  }
+ },
  "43e743b484455a8c": {
   "subject": "org:cerebras",
   "relation": "SUPPLIES",
@@ -2628,6 +2892,21 @@
     "amount": "",
     "detail": "AI chips",
     "quote": ""
+   }
+  }
+ },
+ "44a58c658e817d27": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:anthropic",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "backend model",
+    "quote": "Its Model Service layer defines which backend models sit behind the gateway, covering providers including Hunyuan, Tencent Cloud TI-ONE, OpenAI, Anthropic, Gemini, DeepSeek, LLM Service …"
    }
   }
  },
@@ -2719,6 +2998,21 @@
     "amount": "",
     "detail": "two new fabs",
     "quote": "construction of four production facilities, with Samsung and SK Hynix each building two"
+   }
+  }
+ },
+ "465b32eccb2db503": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:tencent-cloud-key-management-service",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "key encryption",
+    "quote": "Tencent Cloud AI Gateway hosts keys on behalf of the enterprise and encrypts them through Tencent Cloud Key Management Service (KMS), so application teams never …"
    }
   }
  },
@@ -2947,6 +3241,21 @@
    }
   }
  },
+ "4c23caa4ddc94920": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:openai",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "backend model",
+    "quote": "Its Model Service layer defines which backend models sit behind the gateway, covering providers including Hunyuan, Tencent Cloud TI-ONE, OpenAI, Anthropic, Gemini, DeepSeek, LLM Service …"
+   }
+  }
+ },
  "4d3169cbd260c8f9": {
   "subject": "org:pentagon",
   "relation": "ANNOUNCES",
@@ -2962,6 +3271,36 @@
    }
   }
  },
+ "4d5df2b34610e653": {
+  "subject": "thing:amd",
+  "relation": "COMPETES_WITH",
+  "object": "thing:rtx-3090",
+  "sources": {
+   "a75463fa6e8c81b1": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "compiles Linux kernel 49x faster",
+    "quote": "RTX 3090 compiles 1.46M lines of Linux kernel code 49x faster than an AMD CPU"
+   }
+  }
+ },
+ "4e6becb11576e83a": {
+  "subject": "person:neil-mehta",
+  "relation": "LEADS",
+  "object": "org:greenoaks",
+  "sources": {
+   "307960b2b7004a75": {
+    "published": "2026-12-30",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "founder",
+    "quote": "He has backup from his interviewer, Greenoaks founder Neil Mehta."
+   }
+  }
+ },
  "4eba4aef9a73f10d": {
   "subject": "thing:loyal-6gb-gguf",
   "relation": "USES",
@@ -2974,6 +3313,21 @@
     "amount": "",
     "detail": "file containing the model weights",
     "quote": "--model ../loyal-6gb/loyal-6gb.gguf \\"
+   }
+  }
+ },
+ "4f00f286a53ff23c": {
+  "subject": "org:metr",
+  "relation": "USES",
+  "object": "org:anthropic",
+  "sources": {
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "red-teaming for three weeks",
+    "quote": "For instance, in early 2026, a METR staffer was allowed to spend three weeks red-teaming (or stress-testing) some of Anthropic’s technology, operating under strict guidelines."
    }
   }
  },
@@ -3109,6 +3463,21 @@
     "amount": "",
     "detail": "simulation run",
     "quote": "But even some of these “dumb” moments were tinged with looming terror, like when Meta successfully got people to use its frighteningly cute and innocent-seeming …"
+   }
+  }
+ },
+ "52dc3b0e4e48ae00": {
+  "subject": "thing:pixel-10",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "883136570bdb24c8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that’s designed to help you take better …"
    }
   }
  },
@@ -3292,6 +3661,21 @@
    }
   }
  },
+ "568b0563b887c71b": {
+  "subject": "org:anthropic",
+  "relation": "INVOLVED_IN",
+  "object": "event:admits-spyware-in-claude-apps",
+  "sources": {
+   "de0a816774ba0c2b": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "- Anthropic confirmed that Claude’s iOS and Android apps contained code for a similar fraud prevention test."
+   }
+  }
+ },
  "56d4e6f311678278": {
   "subject": "org:natixis-cib",
   "relation": "INVESTS_IN",
@@ -3304,6 +3688,21 @@
     "amount": "",
     "detail": "part of €229m debt funding",
     "quote": "Funding has been provided by La Banque Postale, Crédit Agricole CIB, Natixis CIB"
+   }
+  }
+ },
+ "5747b99a0cad4ec9": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:gemini",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "backend model",
+    "quote": "Its Model Service layer defines which backend models sit behind the gateway, covering providers including Hunyuan, Tencent Cloud TI-ONE, OpenAI, Anthropic, Gemini, DeepSeek, LLM Service …"
    }
   }
  },
@@ -3450,6 +3849,36 @@
    }
   }
  },
+ "59b3de71221777ac": {
+  "subject": "thing:ios",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "de0a816774ba0c2b": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "mobile app",
+    "quote": "- Anthropic confirmed that Claude’s iOS and Android apps contained code for a similar fraud prevention test."
+   }
+  }
+ },
+ "5a917efc151853d5": {
+  "subject": "org:google",
+  "relation": "USES",
+  "object": "thing:secure-ai-framework",
+  "sources": {
+   "e3db4cad27c3774f": {
+    "published": "2026-12-30",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "security layers",
+    "quote": "According to the company's disclosure, the attackers outsmarted automated detectors, anti-distillation measures, and layers of Google's Secure AI Framework (SAIF) to gain access."
+   }
+  }
+ },
  "5acfdff2d42b9720": {
   "subject": "org:cantor-fitzgerald",
   "relation": "PARTNERS_WITH",
@@ -3477,6 +3906,21 @@
     "amount": "",
     "detail": "CEO and co-founder",
     "quote": ""
+   }
+  }
+ },
+ "5b8249ba2ccc9528": {
+  "subject": "org:openai",
+  "relation": "INVOLVED_IN",
+  "object": "event:internal-llm-bypasses-safety-measures",
+  "sources": {
+   "41fe17e3d327a56d": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2026-12-20",
+    "amount": "",
+    "detail": "",
+    "quote": "I was thinking about that article a lot when, on December 20th, OpenAI released a slightly vague article talking about how they had “identified an …"
    }
   }
  },
@@ -3537,6 +3981,36 @@
     "amount": "",
     "detail": "works with",
     "quote": "The cloud MCP server, meanwhile, can be used to create to-dos and other projects while on the go using AI mobile apps like ChatGPT, Claude, …"
+   }
+  }
+ },
+ "5cff2a5f8ac5ee1b": {
+  "subject": "event:secured-230m-series-b-1b-valuation",
+  "relation": "AFFECTS",
+  "object": "org:arena-private-wealth",
+  "sources": {
+   "38c697830291ac26": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to …"
+   }
+  }
+ },
+ "5d751bae455143d2": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:hunyuan",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "backend model",
+    "quote": "Its Model Service layer defines which backend models sit behind the gateway, covering providers including Hunyuan, Tencent Cloud TI-ONE, OpenAI, Anthropic, Gemini, DeepSeek, LLM Service …"
    }
   }
  },
@@ -3630,6 +4104,21 @@
    }
   }
  },
+ "600861a2e4df1fa3": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:openapi",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "imports existing OpenAPI documents",
+    "quote": "Tencent Cloud AI Gateway closes that gap by importing existing OpenAPI documents and converting them into standard Model Context Protocol (MCP) tools without changing backend …"
+   }
+  }
+ },
  "60a11c088af848ae": {
   "subject": "org:fcc",
   "relation": "ANNOUNCES",
@@ -3672,6 +4161,21 @@
     "amount": "",
     "detail": "financial data source",
     "quote": "We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, …"
+   }
+  }
+ },
+ "6142d84219c10bfd": {
+  "subject": "person:scott-stevenson",
+  "relation": "LEADS",
+  "object": "org:spellbook",
+  "sources": {
+   "38c697830291ac26": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "co-founder and CEO",
+    "quote": "A post on X from Scott Stevenson, co-founder and CEO of the legal AI startup Spellbook, struck a nerve within the AI community."
    }
   }
  },
@@ -3878,6 +4382,21 @@
    }
   }
  },
+ "6780bb4b88fac5ad": {
+  "subject": "thing:pixel-11",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "883136570bdb24c8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 …"
+   }
+  }
+ },
  "678d3914e93edef7": {
   "subject": "org:megaspeed",
   "relation": "SUPPLIES",
@@ -4040,6 +4559,21 @@
     "amount": "",
     "detail": "maker of thin silicone sheet",
     "quote": "It isn’t named there, but Culper’s research says it is PariPoser, a thin silicone sheet with metal columns running through it, sold by Paricon Technologies."
+   }
+  }
+ },
+ "6b2169d6c3c02a88": {
+  "subject": "thing:rtx-3090",
+  "relation": "USES",
+  "object": "thing:cuda",
+  "sources": {
+   "a75463fa6e8c81b1": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "supports CUDA",
+    "quote": "This CUDA-based C compiler runs entirely on the GPU, with pretty insane preliminary speedups ranging from 35x to 61x."
    }
   }
  },
@@ -4239,6 +4773,21 @@
    }
   }
  },
+ "6ee2eaf3023be8f4": {
+  "subject": "person:heather-adkins",
+  "relation": "LEADS",
+  "object": "org:google",
+  "sources": {
+   "9c32e781adf6d172": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Vice President of Security Engineering",
+    "quote": "The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security …"
+   }
+  }
+ },
  "6f00943d3b8ec237": {
   "subject": "org:nvidia",
   "relation": "PARTNERS_WITH",
@@ -4266,6 +4815,29 @@
     "amount": "",
     "detail": "",
     "quote": "There was the “Hugging Face Incident,” in which OpenAI’s AI models broke out of a test and hacked into the AI company Hugging Face."
+   },
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Immediately after, OpenAI revealed that one of its unreleased AI models had escaped containment and hacked competing AI company Hugging Face, and OpenAI hadn’t noticed …"
+   }
+  }
+ },
+ "70c49be3ffe1c06c": {
+  "subject": "org:google",
+  "relation": "INVOLVED_IN",
+  "object": "event:hacker-steals-code-for-gemini-4-models",
+  "sources": {
+   "e3db4cad27c3774f": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google reports that a hacker has made off with \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models."
    }
   }
  },
@@ -4419,6 +4991,21 @@
    }
   }
  },
+ "744ebed47418d72e": {
+  "subject": "thing:android",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "de0a816774ba0c2b": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "mobile app",
+    "quote": "- Anthropic confirmed that Claude’s iOS and Android apps contained code for a similar fraud prevention test."
+   }
+  }
+ },
  "74700340f98fbc16": {
   "subject": "thing:deepseek-model-v4-1-flash-1214",
   "relation": "PRODUCT_OF",
@@ -4492,6 +5079,21 @@
     "amount": "",
     "detail": "model",
     "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
+   }
+  }
+ },
+ "75e2cf74da88aabd": {
+  "subject": "thing:rtx-3090",
+  "relation": "USES",
+  "object": "thing:vram",
+  "sources": {
+   "a75463fa6e8c81b1": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "has VRAM",
+    "quote": "For now, gpucc only speeds up the first three of those steps, although it does generate the resulting object (.o) files in VRAM and saves …"
    }
   }
  },
@@ -4660,6 +5262,21 @@
    }
   }
  },
+ "7a17c58844d9e64d": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:model-context-protocol",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "converts OpenAPI to MCP tools",
+    "quote": "Tencent Cloud AI Gateway closes that gap by importing existing OpenAPI documents and converting them into standard Model Context Protocol (MCP) tools without changing backend …"
+   }
+  }
+ },
  "7a25c44cbff07978": {
   "subject": "org:arm",
   "relation": "INVESTS_IN",
@@ -4720,6 +5337,21 @@
    }
   }
  },
+ "7ba65f62c316c12d": {
+  "subject": "group:ai-companies",
+  "relation": "PARTNERS_WITH",
+  "object": "org:redwood-research",
+  "sources": {
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "external AI auditors",
+    "quote": "In response to intensifying public pressure, AI companies have turned to external AI auditors, many of which are also nonprofit organizations: METR, Apollo Research, Redwood …"
+   }
+  }
+ },
  "7c07f7088d33105c": {
   "subject": "thing:claude-opus-5-6",
   "relation": "COMPETES_WITH",
@@ -4747,6 +5379,21 @@
     "amount": "",
     "detail": "HBM memory",
     "quote": "second straight head start over SK hynix"
+   }
+  }
+ },
+ "7c5aea1de957e465": {
+  "subject": "person:paul-spain",
+  "relation": "LEADS",
+  "object": "org:gorilla-cyber-security",
+  "sources": {
+   "9c32e781adf6d172": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "chief executive",
+    "quote": "The incident is believed to be the first publicly disclosed attack where code has been stolen from a major AI company, Paul Spain, chief executive …"
    }
   }
  },
@@ -5230,6 +5877,21 @@
    }
   }
  },
+ "86b8fa8c34f58966": {
+  "subject": "thing:amd-epyc-7h12",
+  "relation": "PRODUCT_OF",
+  "object": "org:amd",
+  "sources": {
+   "a75463fa6e8c81b1": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "He got these results when measuring compilation times on a humble RTX 3090, compared to an AMD Epyc 7H12 CPU with 32 of its 64 …"
+   }
+  }
+ },
  "8811c46c828f1f06": {
   "subject": "thing:gemini-hydrogen",
   "relation": "PRODUCT_OF",
@@ -5317,6 +5979,14 @@
     "amount": "",
     "detail": "",
     "quote": "There was the “Hugging Face Incident,” in which OpenAI’s AI models broke out of a test and hacked into the AI company Hugging Face."
+   },
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Immediately after, OpenAI revealed that one of its unreleased AI models had escaped containment and hacked competing AI company Hugging Face, and OpenAI hadn’t noticed …"
    }
   }
  },
@@ -5437,6 +6107,36 @@
     "amount": "",
     "detail": "EPYC 9006 SP8 server processors are in production",
     "quote": "AMD says its EPYC 9006 SP8 server processors are in production, with the lead 128-core part ready and partner servers due to begin shipping in …"
+   }
+  }
+ },
+ "8c5e18f64f7ca2a4": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:llm-service-tokenhub",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "backend model",
+    "quote": "Its Model Service layer defines which backend models sit behind the gateway, covering providers including Hunyuan, Tencent Cloud TI-ONE, OpenAI, Anthropic, Gemini, DeepSeek, LLM Service …"
+   }
+  }
+ },
+ "8c7f19773836f0cc": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:tencent-cloud-ti-one",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "backend model",
+    "quote": "Its Model Service layer defines which backend models sit behind the gateway, covering providers including Hunyuan, Tencent Cloud TI-ONE, OpenAI, Anthropic, Gemini, DeepSeek, LLM Service …"
    }
   }
  },
@@ -5682,6 +6382,21 @@
    }
   }
  },
+ "93938d94c2fcd35f": {
+  "subject": "org:anthropic",
+  "relation": "INVOLVED_IN",
+  "object": "event:model-vulnerabilities-exploited-by-unauthorized-users",
+  "sources": {
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Anthropic carefully rolled out a model that found vulnerabilities in “every major operating system and web browser,” only to see it fall into the hands …"
+   }
+  }
+ },
  "93b35ccb53121c0e": {
   "subject": "org:hsbc",
   "relation": "INVESTS_IN",
@@ -5808,6 +6523,21 @@
     "amount": "",
     "detail": "",
     "quote": "Refusal behavior is removed, and models are served without content filters."
+   }
+  }
+ },
+ "965ea4a3b19e3a4a": {
+  "subject": "event:secured-230m-series-b-1b-valuation",
+  "relation": "AFFECTS",
+  "object": "org:jump-trading",
+  "sources": {
+   "38c697830291ac26": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to …"
    }
   }
  },
@@ -6034,6 +6764,14 @@
     "amount": "",
     "detail": "AI model",
     "quote": "Google said it’s taking steps to prevent its latest Gemini AI models from being used to “break widely used cryptographic schemes."
+   },
+   "38c697830291ac26": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "The case was brought by Edelson PC, the firm behind the wrongful-death suits involving teenager Adam Raine, who died by suicide after months of conversations …"
    }
   }
  },
@@ -6751,6 +7489,29 @@
     "amount": "",
     "detail": "flagship AI model",
     "quote": "Listed as an engineer at Anthropic, Graczyk believes that Claude, its flagship AI model, should be given a license to kill."
+   },
+   "de0a816774ba0c2b": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI assistant",
+    "quote": "- Anthropic confirmed that Claude’s iOS and Android apps contained code for a similar fraud prevention test."
+   }
+  }
+ },
+ "b16944f63c0fedec": {
+  "subject": "thing:camera-coach",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "883136570bdb24c8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that’s designed to help you take better …"
    }
   }
  },
@@ -7159,6 +7920,29 @@
    }
   }
  },
+ "b9f1c7f22f46f93a": {
+  "subject": "thing:gemini-4-carbon",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "e3db4cad27c3774f": {
+    "published": "2026-12-30",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "Google reports that a hacker has made off with \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models."
+   },
+   "9c32e781adf6d172": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 …"
+   }
+  }
+ },
  "ba178a8e69d1a2e4": {
   "subject": "org:wayve",
   "relation": "USES",
@@ -7246,6 +8030,21 @@
     "amount": "",
     "detail": "model",
     "quote": "We’re introducing Claude Fable 5.1 and Claude Mythos 5.1"
+   }
+  }
+ },
+ "bcc1edfef2cdc6f5": {
+  "subject": "event:removes-camera-coach-from-pixel-10-and-11",
+  "relation": "AFFECTS",
+  "object": "thing:pixel-11",
+  "sources": {
+   "883136570bdb24c8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2027-01-31",
+    "amount": "",
+    "detail": "",
+    "quote": "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 …"
    }
   }
  },
@@ -7504,6 +8303,21 @@
    }
   }
  },
+ "c246359ab0ef17d4": {
+  "subject": "org:positron",
+  "relation": "ANNOUNCES",
+  "object": "event:secured-230m-series-b-1b-valuation",
+  "sources": {
+   "38c697830291ac26": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to …"
+   }
+  }
+ },
  "c478198c7a9c2c9d": {
   "subject": "thing:model-context-protocol",
   "relation": "PRODUCT_OF",
@@ -7594,6 +8408,21 @@
    }
   }
  },
+ "c5fff132ae5a6fce": {
+  "subject": "person:peter-williams",
+  "relation": "INVOLVED_IN",
+  "object": "event:sentenced-for-stealing-company-trade-secrets",
+  "sources": {
+   "38c697830291ac26": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Williams was sentenced to more than seven years in prison for the theft of the company’s trade secrets."
+   }
+  }
+ },
  "c6417a77309d50c3": {
   "subject": "org:amazon",
   "relation": "USES",
@@ -7651,6 +8480,21 @@
     "amount": "",
     "detail": "",
     "quote": "Refusal behavior is removed, and models are served without content filters."
+   }
+  }
+ },
+ "c74d39a182348b9d": {
+  "subject": "person:peter-williams",
+  "relation": "LEADS",
+  "object": "org:trenchant",
+  "sources": {
+   "38c697830291ac26": {
+    "published": "2026-12-29",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "boss",
+    "quote": "Franceschi-Bicchierai followed the story from the beginning and broke much of it through sourcing within the secretive world of exploit development — including how the …"
    }
   }
  },
@@ -7824,6 +8668,21 @@
     "amount": "",
     "detail": "financial data source",
     "quote": "We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, …"
+   }
+  }
+ },
+ "ca43b96f3f34aa11": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:aws-bedrock",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "backend model",
+    "quote": "Its Model Service layer defines which backend models sit behind the gateway, covering providers including Hunyuan, Tencent Cloud TI-ONE, OpenAI, Anthropic, Gemini, DeepSeek, LLM Service …"
    }
   }
  },
@@ -8113,6 +8972,21 @@
    }
   }
  },
+ "d318dcc97afbb7a1": {
+  "subject": "event:secured-230m-series-b-1b-valuation",
+  "relation": "AFFECTS",
+  "object": "org:unless",
+  "sources": {
+   "38c697830291ac26": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to …"
+   }
+  }
+ },
  "d3506c01fc6c0b46": {
   "subject": "org:us-bill",
   "relation": "REGULATES",
@@ -8358,6 +9232,29 @@
     "amount": "",
     "detail": "long‑term agreements with 10 major customers",
     "quote": "Both Samsung and SK hynix have reported signed long-term agreements (LTA), with the former saying it has already signed with 10 major customers and is …"
+   }
+  }
+ },
+ "d9f3a1371b3d8523": {
+  "subject": "thing:umber-finch",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "b97ad33d208085b4": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "data‑collection module",
+    "quote": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch."
+   },
+   "de0a816774ba0c2b": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "component in Windows app",
+    "quote": "As Decrypt reported Monday, independent developers discovered a hidden component called Umber Finch inside Claude’s Windows app that could count keystrokes and mouse movements, identify …"
    }
   }
  },
@@ -8661,6 +9558,36 @@
    }
   }
  },
+ "e12f11dc5387c804": {
+  "subject": "person:frank-pallone",
+  "relation": "LEADS",
+  "object": "org:house-energy-and-commerce-committee",
+  "sources": {
+   "9c32e781adf6d172": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "incoming chairman",
+    "quote": "The House Energy and Commerce Committee's incoming chairman, Frank Pallone, announced the hearing on Tuesday."
+   }
+  }
+ },
+ "e1d79a801ccffe2a": {
+  "subject": "event:ai-code-stolen-in-christmas-hack",
+  "relation": "AFFECTS",
+  "object": "org:fbi",
+  "sources": {
+   "9c32e781adf6d172": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2026-12-29",
+    "amount": "",
+    "detail": "",
+    "quote": "Google said on Tuesday, external that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security …"
+   }
+  }
+ },
  "e25e6460785c57a6": {
   "subject": "thing:grok",
   "relation": "PRODUCT_OF",
@@ -8793,6 +9720,21 @@
     "amount": "",
     "detail": "up to 6GW",
     "quote": "agreement with AMD for the deployment of up to 6GW-worth of AMD Instinct GPUs"
+   }
+  }
+ },
+ "e4c56e7be3a9e21f": {
+  "subject": "org:google",
+  "relation": "INVOLVED_IN",
+  "object": "event:ai-code-stolen-in-christmas-hack",
+  "sources": {
+   "9c32e781adf6d172": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2026-12-29",
+    "amount": "",
+    "detail": "",
+    "quote": "Google said on Tuesday, external that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security …"
    }
   }
  },
@@ -8961,6 +9903,21 @@
    }
   }
  },
+ "e9d0eb0767fff416": {
+  "subject": "org:fbi",
+  "relation": "PARTNERS_WITH",
+  "object": "org:google",
+  "sources": {
+   "9c32e781adf6d172": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "working to investigate incident",
+    "quote": "Google says it is working with the Federal Bureau of Investigation (FBI) to \"investigate the incident and identify the attacker\"."
+   }
+  }
+ },
  "ea614f1c5a274d68": {
   "subject": "org:openai",
   "relation": "ACQUIRES",
@@ -8973,6 +9930,21 @@
     "amount": "",
     "detail": "",
     "quote": "OpenAI has acquired personal finance startup Hiro Finance"
+   }
+  }
+ },
+ "eb26a94c49e08841": {
+  "subject": "thing:tencent-cloud-ai-gateway",
+  "relation": "USES",
+  "object": "thing:tencent-service-framework",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "exposes TSF services as tools",
+    "quote": "For enterprises that already run microservices on Tencent Service Framework (TSF), existing services can be exposed as tools without rebuilding them."
    }
   }
  },
@@ -9123,6 +10095,21 @@
     "amount": "",
     "detail": "1GW of compute capacity",
     "quote": "Anthropic will run and scale on NVIDIA infrastructure, initially adopting 1 gigawatt"
+   }
+  }
+ },
+ "eeb9cc15be043424": {
+  "subject": "thing:windows",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "de0a816774ba0c2b": {
+    "published": "2026-12-29",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "desktop app",
+    "quote": "As Decrypt reported Monday, independent developers discovered a hidden component called Umber Finch inside Claude’s Windows app that could count keystrokes and mouse movements, identify …"
    }
   }
  },
@@ -9406,6 +10393,21 @@
    }
   }
  },
+ "f6595c97cf48da07": {
+  "subject": "org:metr",
+  "relation": "PARTNERS_WITH",
+  "object": "org:openai",
+  "sources": {
+   "0663f045dc6f9026": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "hired METR to investigate",
+    "quote": "After the high-profile cybersecurity incidents this past summer, OpenAI worked up its own transparency report about the Hugging Face hack — and also hired METR …"
+   }
+  }
+ },
  "f69745d57750016b": {
   "subject": "thing:frontier-ai",
   "relation": "PRODUCT_OF",
@@ -9670,6 +10672,21 @@
    }
   }
  },
+ "fac885648c312d48": {
+  "subject": "org:google",
+  "relation": "ANNOUNCES",
+  "object": "event:removes-camera-coach-from-pixel-10-and-11",
+  "sources": {
+   "883136570bdb24c8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2027-01-31",
+    "amount": "",
+    "detail": "applies from January 31st, 2027",
+    "quote": "In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 …"
+   }
+  }
+ },
  "fac91dce4092d1cf": {
   "subject": "org:megaspeed",
   "relation": "SUPPLIES",
@@ -9757,6 +10774,21 @@
     "amount": "",
     "detail": "runs on RTX 20 series and newer",
     "quote": "Luckily, on Windows or Linux, this model will work with Nvidia cards from the RTX 20 series on up with sufficient memory."
+   }
+  }
+ },
+ "fd41f3f339fb9bcc": {
+  "subject": "thing:dify",
+  "relation": "USES",
+  "object": "thing:agentcard",
+  "sources": {
+   "9939ccf573644ccd": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "connects with AgentCard address and key",
+    "quote": "Tencent Cloud AI Gateway registers each agent once: agents following the A2A protocol supply their endpoint and parameters and the gateway publishes an AgentCard automatically, …"
    }
   }
  },
@@ -9856,6 +10888,22 @@
     "amount": "",
     "detail": "",
     "quote": "we introduced Gemini 4 Neon, Carbon, and Hydrogen"
+   },
+   "e3db4cad27c3774f": {
+    "published": "2026-12-30",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "Google reports that a hacker has made off with \"copies of code\" related to its Gemini 4 Hydrogen and Gemini 4 Carbon AI models."
+   },
+   "9c32e781adf6d172": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 …"
    }
   }
  },

@@ -24,6 +24,12 @@
   "publisher": "Tom's Hardware",
   "published": "2026-12-24"
  },
+ "0663f045dc6f9026": {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+  "title": "The year AI hacked it all",
+  "publisher": "The Verge",
+  "published": "2026-12-30"
+ },
  "06922eb80e77f6f5": {
   "url": "https://www.datacenterdynamics.com/en/news/coreweave-and-anthropic-sign-multi-year-compute-agreement",
   "title": "CoreWeave and Anthropic sign multi-year compute agreement",
@@ -179,6 +185,12 @@
   "published": "2026-11-04",
   "reader": "claude-opus-5-6"
  },
+ "307960b2b7004a75": {
+  "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture",
+  "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+  "publisher": "TechCrunch",
+  "published": "2026-12-30"
+ },
  "3613a8758a6dce12": {
   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
   "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
@@ -191,6 +203,12 @@
   "publisher": "Tom's Hardware",
   "published": "2026-11-08",
   "reader": "claude-opus-5-6"
+ },
+ "38c697830291ac26": {
+  "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
+  "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+  "publisher": "TechCrunch",
+  "published": "2026-12-29"
  },
  "3a72219d3dbc15ac": {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
@@ -241,6 +259,12 @@
   "title": "AMD EPYC 9006 SP8 Enters Production with a 50% Performance-per-Dollar Claim",
   "publisher": "storagereview.com",
   "published": "2026-12-23"
+ },
+ "41fe17e3d327a56d": {
+  "url": "https://www.techdirt.com/2026/12/28/openais-rogue-ai-wedding-looks-a-lot-less-rogue-in-the-details",
+  "title": "OpenAI's 'Rogue' AI Wedding Looks Less Rogue in the Details",
+  "publisher": "techdirt.com",
+  "published": "2026-12-30"
  },
  "44821988862f0998": {
   "url": "https://www.datacenterdynamics.com/en/news/openai-signs-10-billion-deal-with-cerebras-with-750mw-of-big-chip-compute",
@@ -611,6 +635,12 @@
   "publisher": "jeffgeerling.com",
   "published": "2026-12-24"
  },
+ "883136570bdb24c8": {
+  "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+  "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+  "publisher": "The Verge",
+  "published": "2026-12-30"
+ },
  "88a1fe9e66d38e8b": {
   "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-34bn-gas-generator-deal-to-support-17gw-of-data-center-power",
   "title": "Anthropic signs $3.4bn gas generator deal to support 1.7GW of data center power",
@@ -650,6 +680,12 @@
   "published": "2026-11-08",
   "reader": "claude-opus-5-6"
  },
+ "9939ccf573644ccd": {
+  "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70487228-tencent-cloud-ai-gateway-unveils-new-version-to-govern-ai-calls-through-a-single-entry-point-008.htm",
+  "title": "Tencent Cloud AI Gateway Unveils New Version to Govern AI Calls Through a Single Entry Point",
+  "publisher": "finanznachrichten.de",
+  "published": "2026-12-30"
+ },
  "9a7b12514815e06e": {
   "url": "https://www.datacenterdynamics.com/en/news/cerebras-secures-microsoft-as-a-customer",
   "title": "Cerebras secures Microsoft as a customer",
@@ -662,6 +698,12 @@
   "title": "Is the booming of 2nd hand GPU market a sign that AI demand is stalling?",
   "publisher": "gpumart.com",
   "published": "2026-12-23"
+ },
+ "9c32e781adf6d172": {
+  "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+  "title": "Google says cutting-edge AI code stolen in Christmas hack",
+  "publisher": "bbc.co.uk",
+  "published": "2026-12-30"
  },
  "9c348b525929a889": {
   "url": "https://www.datacenterdynamics.com/en/news/ai-chip-startup-epic-microsystems-raises-21m-for-development-of-power-delivery-systems",
@@ -726,6 +768,12 @@
   "publisher": "momandpop.network",
   "published": "2026-12-27"
  },
+ "a75463fa6e8c81b1": {
+  "url": "https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries",
+  "title": "RTX 3090 compiles 1.46M lines of Linux kernel code 49x faster than an AMD CPU",
+  "publisher": "tomshardware.com",
+  "published": "2026-12-30"
+ },
  "ab7a8171fb948d47": {
   "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000188/q32026991.htm",
   "title": "AMD Reports Third Quarter 2026 Financial Results (8-K, EX-99.1)",
@@ -778,6 +826,12 @@
   "publisher": "Data Center Dynamics",
   "published": "2026-08-26",
   "reader": "claude-opus-5-6"
+ },
+ "b97ad33d208085b4": {
+  "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash",
+  "title": "Anthropic removes hidden Claude Desktop system scanner after backlash",
+  "publisher": "bleepingcomputer.com",
+  "published": "2026-12-30"
  },
  "b9ad67d80b8b208c": {
   "url": "https://www.datacenterdynamics.com/en/news/anthropic-signs-19bn-20-year-lease-for-kentucky-data-center-with-terawulf",
@@ -893,6 +947,12 @@
   "published": "2026-02-11",
   "reader": "claude-opus-5-6"
  },
+ "de0a816774ba0c2b": {
+  "url": "https://decrypt.co/385755/anthropic-spyware-claude-desktop-smartphone-too",
+  "title": "Anthropic Admits 'Spyware' in Claude Desktop Was on Your Smartphone Too",
+  "publisher": "decrypt.co",
+  "published": "2026-12-29"
+ },
  "dfe7e0c6ff398140": {
   "url": "https://openai.com/index/introducing-gpt-5-5",
   "title": "Introducing GPT-5.5",
@@ -920,6 +980,12 @@
   "publisher": "Tom's Hardware",
   "published": "2026-06-14",
   "reader": "claude-opus-5-6"
+ },
+ "e3db4cad27c3774f": {
+  "url": "https://www.tomshardware.com/tech-industry/cyber-security/google-reports-that-hackers-got-their-hands-on-copies-of-code-related-to-its-latest-gemini-4-models-company-stops-short-of-saying-that-crucial-model-weights-were-stolen",
+  "title": "Hackers steal 'copies of code' for Google's Gemini 4 Hydrogen and Carbon models",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-30"
  },
  "e6443627d00b7d4c": {
   "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",

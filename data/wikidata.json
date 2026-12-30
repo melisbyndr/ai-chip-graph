@@ -21,6 +21,8 @@
   "description": "American artificial intelligence corporation",
   "qid": "Q116758847"
  },
+ "company|Apollo Research": null,
+ "company|Arena Private Wealth": null,
  "company|Axelspace Corporation": {
   "description": "Japanese space technologies company",
   "qid": "Q24876408"
@@ -48,6 +50,7 @@
   "qid": "Q24890758"
  },
  "company|Cybastion": null,
+ "company|Decrypt": null,
  "company|DeepRSI": null,
  "company|DeepSeek": {
   "description": "Chinese artificial intelligence company",
@@ -78,8 +81,13 @@
   "description": "artificial intelligence company owned by Google",
   "qid": "Q15733006"
  },
+ "company|Gorilla Cyber Security": null,
  "company|Granta": null,
  "company|Grata Intelligence": null,
+ "company|Greenoaks": {
+  "description": "Investment firm based in San Francisco",
+  "qid": "Q108704611"
+ },
  "company|HPE": {
   "description": "American information technology company",
   "qid": "Q19923099"
@@ -91,6 +99,10 @@
  "company|Intel": {
   "description": "American multinational technology company",
   "qid": "Q248"
+ },
+ "company|Jump Trading": {
+  "description": "American financial market trading firm",
+  "qid": "Q97358429"
  },
  "company|Kimi": null,
  "company|Kioxia Corporation": {
@@ -143,6 +155,7 @@
   "qid": "Q7128508"
  },
  "company|Paricon Technologies": null,
+ "company|Positron": null,
  "company|Pretty Soon": null,
  "company|Rabbit": null,
  "company|Raspberry Pi": {
@@ -150,6 +163,7 @@
   "qid": "Q65518082"
  },
  "company|Raspberry Pi 5": null,
+ "company|Redwood Research": null,
  "company|SK hynix": null,
  "company|Samsung": {
   "description": "South Korean multinational conglomerate",
@@ -166,6 +180,10 @@
   "qid": "Q193701"
  },
  "company|SpaceXSI": null,
+ "company|Spellbook": {
+  "description": "Canadian legal AI software company",
+  "qid": "Q142107843"
+ },
  "company|Thelio": null,
  "company|Thelio Astra": null,
  "company|Thinking Machines": {
@@ -176,6 +194,11 @@
   "description": "American artificial intelligence company",
   "qid": "Q132532850"
  },
+ "company|Trenchant": {
+  "description": "British quantitative finance research and technology firm",
+  "qid": "Q116679867"
+ },
+ "company|Unless": null,
  "company|Vistra": {
   "description": "US electricity company",
   "qid": "Q104158381"
@@ -209,12 +232,21 @@
  "organization|Employment Tribunals": null,
  "organization|Entrepreneur magazine": null,
  "organization|Export Controls Modernization Act": null,
+ "organization|FBI": {
+  "description": "U.S. federal law enforcement agency",
+  "qid": "Q8333"
+ },
  "organization|FCC": {
   "description": "independent U.S. government agency",
   "qid": "Q128831"
  },
  "organization|Fairwind Beacon": null,
+ "organization|Federal Bureau of Investigation": {
+  "description": "U.S. federal law enforcement agency",
+  "qid": "Q8333"
+ },
  "organization|Gulf States Newsroom": null,
+ "organization|House Energy and Commerce Committee": null,
  "organization|Hugging Face": null,
  "organization|INRIA": null,
  "organization|JAXA": {
@@ -247,6 +279,7 @@
   "qid": "Q11209"
  },
  "organization|PitchBook Data Essential Feed": null,
+ "organization|Qatar Investment Authority": null,
  "organization|Qwen team": null,
  "organization|Richland Parish Police Jury": null,
  "organization|Type Investigations": null,
