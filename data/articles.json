@@ -56,6 +56,12 @@
   "published": "2026-09-22",
   "reader": "claude-opus-5-6"
  },
+ "0f4311277f3cca48": {
+  "url": "https://www.hallattorneys.com/anthropic",
+  "title": "Anthropic Claude Desktop Privacy Class Action",
+  "publisher": "hallattorneys.com",
+  "published": "2026-12-31"
+ },
  "102f784c679e8faf": {
   "url": "https://www.datacenterdynamics.com/en/news/furiosaai-raises-620m-at-a-post-money-valuation-of-approximately-29bn",
   "title": "FuriosaAI raises $620m at a post-money valuation of approximately $2.9bn",
@@ -210,6 +216,12 @@
   "publisher": "TechCrunch",
   "published": "2026-12-29"
  },
+ "39e21f13b5160be1": {
+  "url": "https://www.datacenterdynamics.com/en/opinions/the-ai-boom-is-creating-a-new-opportunity-in-urban-mining",
+  "title": "The AI boom is creating a new opportunity in urban mining",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-12-30"
+ },
  "3a72219d3dbc15ac": {
   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
@@ -349,6 +361,12 @@
   "publisher": "Anthropic",
   "published": "2026-12-21",
   "reader": "claude-opus-5-6"
+ },
+ "57088c3faf720e9a": {
+  "url": "https://www.dailyherald.com/2026/12/30/ai-turbulent-2026",
+  "title": "AI turbulent 2026 : Rogue agents , US - China race and Nvidia scandal",
+  "publisher": "dailyherald.com",
+  "published": "2026-12-30"
  },
  "574c83d08b03d1ff": {
   "url": "https://techcrunch.com/2026/04/13/openai-has-bought-ai-personal-finance-startup-hiro",
@@ -673,6 +691,12 @@
   "published": "2026-03-30",
   "reader": "claude-opus-5-6"
  },
+ "8fc32d8966601f43": {
+  "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+  "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+  "publisher": "The Verge",
+  "published": "2026-12-30"
+ },
  "96003a95fd488511": {
   "url": "https://www.cnbc.com/2026/11/08/anthropic-generator-deal-ai-data-centers.html",
   "title": "Anthropic secures $3.4 billion generator deal for AI data centers, FT reports",
@@ -692,6 +716,12 @@
   "publisher": "Data Center Dynamics",
   "published": "2026-11-13",
   "reader": "claude-opus-5-6"
+ },
+ "9c0396797ea1a6d8": {
+  "url": "https://sff-index.com/en/news/houmo-m50-lq50-local-ai-accelerator",
+  "title": "China Is Reinventing Local AI with a 13W Chip That Packs 24GB of Memory",
+  "publisher": "sff-index.com",
+  "published": "2026-12-30"
  },
  "9c2a573a316959e0": {
   "url": "https://gpumart.com/listings",
@@ -717,6 +747,12 @@
   "title": "The year AI broke our faith in the written world",
   "publisher": "The Verge",
   "published": "2026-12-28"
+ },
+ "9e53f3a6958ad742": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype",
+  "title": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-30"
  },
  "9efbcfcba76c2a0a": {
   "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding",
@@ -749,6 +785,12 @@
   "title": "Popular to-do app Things now works with ChatGPT and Claude",
   "publisher": "TechCrunch",
   "published": "2026-12-24"
+ },
+ "a21a390254bae0cf": {
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/silver-smuggling-seizures-surge-7x-in-hong-kong-semiconductor-and-electronics-industries-drive-demand-for-precious-metal",
+  "title": "Silver smuggling seizures surge 7X in Hong Kong — semiconductor and electronics industries drive demand for precious metal",
+  "publisher": "Tom's Hardware Chips",
+  "published": "2026-12-31"
  },
  "a3701bbd8a39787f": {
   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/streamer-clones-unreleased-indie-game-with-claude-in-20-minutes-spurring-backlash-what-if-i-stole-this-guys-game-dev-fears-more-ai-copycats-will-follow",
@@ -840,6 +882,12 @@
   "published": "2026-07-06",
   "reader": "claude-opus-5-6"
  },
+ "babde812a729b6f8": {
+  "url": "https://www.techtimes.com/articles/333174/20261230/google-expects-2027-tpu-output-match-nvidia-rubin-chip-lists-nearly-triple-training-peak.htm",
+  "title": "Google Expects 2027 TPU Output to Match Nvidia ; Rubin Chip Lists Nearly Triple Training Peak",
+  "publisher": "techtimes.com",
+  "published": "2026-12-31"
+ },
  "bac405b6a5de549c": {
   "url": "https://www.datacenterdynamics.com/en/news/coreweave-signs-multi-year-cloud-agreement-with-wayve",
   "title": "CoreWeave signs multi-year cloud agreement with Wayve",
@@ -877,6 +925,12 @@
   "title": "AI lab crams an entire text-to-speech AI into a 2,795-byte QR code",
   "publisher": "Tom's Hardware",
   "published": "2026-12-25"
+ },
+ "c8f672d5cfdf7afc": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted",
+  "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
+  "publisher": "Tom's Hardware",
+  "published": "2026-12-30"
  },
  "d17de365533d5f75": {
   "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
@@ -1037,6 +1091,12 @@
   "published": "2026-08-26",
   "reader": "claude-opus-5-6"
  },
+ "f1ae40b8f953705d": {
+  "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+  "title": "2026’s biggest power play",
+  "publisher": "The Verge",
+  "published": "2026-12-31"
+ },
  "f1ea883f120616cf": {
   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
   "title": "Can a word-guessing game keep AI under control?",
@@ -1062,6 +1122,12 @@
   "publisher": "TechCrunch",
   "published": "2026-12-17",
   "reader": "claude-opus-5-6"
+ },
+ "fd4f1e2541cf0cd0": {
+  "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs",
+  "title": "How to get the AI pop-ups in your Google Docs to go away",
+  "publisher": "TechCrunch",
+  "published": "2026-12-30"
  },
  "fd9501555129fca1": {
   "url": "https://www.tomshardware.com/tech-industry/big-tech/anthropic-openai-spacexai-and-google-face-antitrust-lawsuit-for-agreeing-to-slow-ai-development-plaintiffs-say-plan-has-been-in-motion-for-months-before-calls-agreement-self-serving",

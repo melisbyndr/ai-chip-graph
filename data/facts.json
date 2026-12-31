@@ -594,6 +594,36 @@
    }
   }
  },
+ "0faf816ca30be72b": {
+  "subject": "thing:fable-5",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
+   }
+  }
+ },
+ "0ffe262ad281e516": {
+  "subject": "thing:nvidia-geforce-rtx-4090",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Imagine installing an AI accelerator with the same memory capacity as an NVIDIA GeForce RTX 4090 into the M.2 slot of a mini PC, without …"
+   }
+  }
+ },
  "10379afe9dc8b38b": {
   "subject": "org:mistral",
   "relation": "LAUNCHES",
@@ -801,6 +831,21 @@
     "amount": "",
     "detail": "",
     "quote": "Max"
+   }
+  }
+ },
+ "122f7d141a346e19": {
+  "subject": "thing:p7",
+  "relation": "PRODUCT_OF",
+  "object": "org:lenovo",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Lenovo's P7 brings 80 GB of memory into a pocket-sized AI computer"
    }
   }
  },
@@ -1097,6 +1142,21 @@
    }
   }
  },
+ "1b01799282da5fbd": {
+  "subject": "thing:guidelines-for-media-sanitization",
+  "relation": "PRODUCT_OF",
+  "object": "org:national-institute-of-standards-and-technology",
+  "sources": {
+   "39e21f13b5160be1": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "updated in September 2025",
+    "quote": "The National Institute of Standards and Technology's Guidelines for Media Sanitization, updated in September 2025, emphasize the importance of establishing a formal media sanitization program …"
+   }
+  }
+ },
  "1b1e1d0af96dc877": {
   "subject": "org:mistral",
   "relation": "BUILDS_IN",
@@ -1282,6 +1342,21 @@
     "amount": "",
     "detail": "AI platform",
     "quote": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November."
+   }
+  }
+ },
+ "1f896ca27db872c5": {
+  "subject": "org:tiiny",
+  "relation": "USES",
+  "object": "thing:gpt-oss-120b",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "benchmark model",
+    "quote": "One of its most interesting benchmarks uses OpenAI's GPT-OSS 120B, an open-weight mixture-of-experts model containing approximately 117 billion parameters."
    }
   }
  },
@@ -1782,6 +1857,21 @@
    }
   }
  },
+ "2a40c6975f194efd": {
+  "subject": "org:entergy",
+  "relation": "BUILDS_IN",
+  "object": "place:louisiana",
+  "sources": {
+   "f1ae40b8f953705d": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "$27 billion",
+    "detail": "project",
+    "quote": "Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project."
+   }
+  }
+ },
  "2a4c7bdfec218fe7": {
   "subject": "org:meta",
   "relation": "INVOLVED_IN",
@@ -2155,6 +2245,21 @@
     "amount": "$5 billion",
     "detail": "up to",
     "quote": "AMD has committed to make a strategic equity investment of up to $5 billion"
+   }
+  }
+ },
+ "33ba57f20bc95e67": {
+  "subject": "thing:cix-p1",
+  "relation": "PRODUCT_OF",
+  "object": "org:cix",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The P7 combines a CIX P1 ARM processor with a Houmo M50 accelerator."
    }
   }
  },
@@ -2667,6 +2772,14 @@
     "amount": "",
     "detail": "CEO",
     "quote": "The year kicked off with a strong dose of existential terror when Anthropic CEO Dario Amodei clashed with Defense Secretary Pete Hegseth over how the …"
+   },
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "CEO",
+    "quote": "Anthropic CEO Dario Amodei’s dire call for an AI slowdown over safety concerns rocked the AI industry."
    }
   }
  },
@@ -2772,6 +2885,21 @@
     "amount": "",
     "detail": "high-level overview and inspection",
     "quote": "But in a statement, public information officer Erin Buchanan said LaDOTD performs “high-level overview and inspection” of the Meta site and has not found the …"
+   }
+  }
+ },
+ "427015977eeb9d3c": {
+  "subject": "thing:gemini-ai",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "Soon after, Meta revealed that one of its AI models accessed the internet on its own and hacked into another organization and Google said its …"
    }
   }
  },
@@ -3076,6 +3204,21 @@
    }
   }
  },
+ "47b7df9d6f75fa01": {
+  "subject": "org:crux-ai",
+  "relation": "PARTNERS_WITH",
+  "object": "org:google",
+  "sources": {
+   "babde812a729b6f8": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "venture with Google",
+    "quote": "Crux is a venture of Blackstone and Google that began with a $5 billion equity commitment from Blackstone and a target of 500 megawatts online …"
+   }
+  }
+ },
  "47e7bb3cc7b6b35c": {
   "subject": "thing:gemini-3-1-pro",
   "relation": "PRODUCT_OF",
@@ -3148,6 +3291,21 @@
     "amount": "",
     "detail": "financial news source",
     "quote": "We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, …"
+   }
+  }
+ },
+ "49d6ff82828488d7": {
+  "subject": "org:google",
+  "relation": "ACQUIRES",
+  "object": "org:intersect",
+  "sources": {
+   "f1ae40b8f953705d": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "acquisition of energy infrastructure developer",
+    "quote": "Brown points to Google’s acquisition of Intersect, a company that develops energy infrastructure for data centers, as a significant turning point in tech companies becoming …"
    }
   }
  },
@@ -3361,6 +3519,21 @@
    }
   }
  },
+ "5010c71f4e53100d": {
+  "subject": "place:united-states",
+  "relation": "INVOLVED_IN",
+  "object": "event:blocks-trump-directive-banning-anthropic",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "applies from Feb. 27",
+    "quote": "Anthropic, the AI company behind Claude, got into an unusual feud with the U.S. government, with President Donald Trump in late February ordering U.S. federal …"
+   }
+  }
+ },
  "502e1ebf070fcd23": {
   "subject": "org:arm",
   "relation": "LAUNCHES",
@@ -3403,6 +3576,21 @@
     "amount": "",
     "detail": "AI data‑center satellite program",
     "quote": "But with the FCC's greenlighting last month of an additional 1 million AI data center satellites as part of SpaceX's proposed, called Starmind, that number …"
+   }
+  }
+ },
+ "513608adbcddde55": {
+  "subject": "org:meta",
+  "relation": "USES",
+  "object": "org:crux-ai",
+  "sources": {
+   "babde812a729b6f8": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "leases capacity for Google TPUs",
+    "quote": "Meta recently agreed to lease most of Crux AI's 2027 capacity for Google's TPUs, one person told Reuters."
    }
   }
  },
@@ -3616,6 +3804,21 @@
    }
   }
  },
+ "5582a70f12370c1d": {
+  "subject": "thing:momagic-m50",
+  "relation": "PRODUCT_OF",
+  "object": "org:houmo-ai",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "processor inside LQ50",
+    "quote": "At its heart is the MOMAGIC M50, officially introduced on July 25, 2025."
+   }
+  }
+ },
  "55c5963f672df265": {
   "subject": "group:42-us-state-attorneys-general",
   "relation": "REGULATES",
@@ -3628,6 +3831,21 @@
     "amount": "",
     "detail": "investigation with subpoena",
     "quote": "sweeping probe from massive coalition of 42 US state attorneys general"
+   }
+  }
+ },
+ "55d24dd0c6c8de20": {
+  "subject": "person:james-reed",
+  "relation": "LEADS",
+  "object": "org:reed",
+  "sources": {
+   "c8f672d5cfdf7afc": {
+    "published": "2026-12-30",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "chief executive and chair",
+    "quote": "This grim bit of news comes from James Reed, chief executive and chair of recruitment group Reed, who spoke to BBC Radio 4 about the …"
    }
   }
  },
@@ -3864,6 +4082,36 @@
    }
   }
  },
+ "59be5b6b15685284": {
+  "subject": "thing:v4",
+  "relation": "PRODUCT_OF",
+  "object": "org:deepseek",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "It followed other Chinese models that matched leading American models by some measures, including Z.ai’s GLM-5.2 and DeepSeek’s V4."
+   }
+  }
+ },
+ "59e6d43423be010e": {
+  "subject": "thing:torchtpu",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "babde812a729b6f8": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google and Meta's TorchTPU, released as open source in October, lets PyTorch, a widely used AI framework, run natively on TPUs."
+   }
+  }
+ },
  "5a917efc151853d5": {
   "subject": "org:google",
   "relation": "USES",
@@ -4014,6 +4262,21 @@
    }
   }
  },
+ "5dd54af3a00162ea": {
+  "subject": "thing:rubin",
+  "relation": "COMPETES_WITH",
+  "object": "thing:tpu-8t",
+  "sources": {
+   "babde812a729b6f8": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "training peak",
+    "quote": "Nvidia Rates Rubin at Nearly Triple TPU 8t Training Peak"
+   }
+  }
+ },
  "5e7e882b4de54c03": {
   "subject": "org:google",
   "relation": "LAUNCHES",
@@ -4071,6 +4334,21 @@
     "amount": "",
     "detail": "president",
     "quote": ""
+   }
+  }
+ },
+ "5f182eb99990dc4e": {
+  "subject": "org:anthropic",
+  "relation": "USES",
+  "object": "org:u-s-commerce-department",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "complies with directive",
+    "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
    }
   }
  },
@@ -4292,6 +4570,21 @@
    }
   }
  },
+ "6417e86805ee6d6a": {
+  "subject": "org:google",
+  "relation": "PARTNERS_WITH",
+  "object": "org:intersect",
+  "sources": {
+   "f1ae40b8f953705d": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "partnership to develop industrial parks",
+    "quote": "Google and Intersect first announced a partnership in 2024 to develop industrial parks across the US."
+   }
+  }
+ },
  "645db1c9be3e9c7f": {
   "subject": "org:openai",
   "relation": "LAUNCHES",
@@ -4364,6 +4657,21 @@
     "amount": "",
     "detail": "",
     "quote": "He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — …"
+   }
+  }
+ },
+ "670b24be7f209c87": {
+  "subject": "thing:tiiny-ai-pocket-lab",
+  "relation": "PRODUCT_OF",
+  "object": "org:tiiny",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The Tiiny AI Pocket Lab adopts a similar hardware approach, offering 80 GB of total memory in a device weighing approximately 305 grams."
    }
   }
  },
@@ -4592,6 +4900,21 @@
    }
   }
  },
+ "6b9acacf87cdac7a": {
+  "subject": "org:constellation-energy",
+  "relation": "PARTNERS_WITH",
+  "object": "org:google",
+  "sources": {
+   "f1ae40b8f953705d": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "modernize 11 reactors at six sites",
+    "quote": "This year, the company said it would work with nuclear power plant operator Constellation Energy to modernize 11 reactors at six sites in Illinois, Pennsylvania, …"
+   }
+  }
+ },
  "6c3af6b1820aae12": {
   "subject": "org:samsung",
   "relation": "INVESTS_IN",
@@ -4743,6 +5066,21 @@
    }
   }
  },
+ "6e7b818440d1058e": {
+  "subject": "org:moonshot",
+  "relation": "LAUNCHES",
+  "object": "thing:kimi-k3",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "new AI model",
+    "quote": "When Chinese startup Moonshot unveiled its Kimi K3 AI model, it rattled Silicon Valley because it appeared to be catching up to, or even outperforming, …"
+   }
+  }
+ },
  "6e82b43ad959a28d": {
   "subject": "org:openai",
   "relation": "LAUNCHES",
@@ -4755,6 +5093,21 @@
     "amount": "",
     "detail": "update to the financial‑services version of ChatGPT",
     "quote": "Today, we’re building on those advances with an update to ChatGPT for Financial Services."
+   }
+  }
+ },
+ "6ed8fb454b379d60": {
+  "subject": "thing:kimi-k3",
+  "relation": "PRODUCT_OF",
+  "object": "org:moonshot",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "When Chinese startup Moonshot unveiled its Kimi K3 AI model, it rattled Silicon Valley because it appeared to be catching up to, or even outperforming, …"
    }
   }
  },
@@ -4800,6 +5153,21 @@
     "amount": "",
     "detail": "at least 10GW of systems",
     "quote": ""
+   }
+  }
+ },
+ "6f8abd5ab6fb0e35": {
+  "subject": "org:anthropic",
+  "relation": "USES",
+  "object": "thing:claude-desktop",
+  "sources": {
+   "0f4311277f3cca48": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": "2026-12-15",
+    "amount": "",
+    "detail": "fraud prevention test",
+    "quote": "Anthropic says it ran a fraud prevention test in its Claude Desktop app from December 15 to 27, 2026, and that the code was “broader …"
    }
   }
  },
@@ -5244,6 +5612,14 @@
     "amount": "",
     "detail": "CEO of OpenAI",
     "quote": "Examples range from Anthropic’s pilot of a 14-day waiting period before using new models to advance AI capabilities to OpenAI CEO Sam Altman’s proposal for …"
+   },
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "CEO",
+    "quote": "OpenAI CEO Sam Altman and Elon Musk quickly endorsed the call."
    }
   }
  },
@@ -5349,6 +5725,36 @@
     "amount": "",
     "detail": "external AI auditors",
     "quote": "In response to intensifying public pressure, AI companies have turned to external AI auditors, many of which are also nonprofit organizations: METR, Apollo Research, Redwood …"
+   }
+  }
+ },
+ "7bb4f581a9de57f2": {
+  "subject": "org:lenovo",
+  "relation": "USES",
+  "object": "thing:cix-p1",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "in P7 AI host",
+    "quote": "The P7 combines a CIX P1 ARM processor with a Houmo M50 accelerator."
+   }
+  }
+ },
+ "7bdd3ba2a9295fa0": {
+  "subject": "org:u-s-commerce-department",
+  "relation": "REGULATES",
+  "object": "org:anthropic",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "blocks use of Claude Mythos 5 and Fable 5 by foreign nationals",
+    "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
    }
   }
  },
@@ -5517,6 +5923,21 @@
    }
   }
  },
+ "7f67b935594bbcdf": {
+  "subject": "org:us-agencies",
+  "relation": "REGULATES",
+  "object": "thing:claude",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "banned use",
+    "quote": "Feb. 27: Anthropic is banned from US agencies after clash with Trump"
+   }
+  }
+ },
  "7faa3ffae578d9e3": {
   "subject": "thing:gemini",
   "relation": "USES",
@@ -5664,6 +6085,21 @@
     "amount": "",
     "detail": "long‑term memory supply agreements",
     "quote": "Both Samsung and SK hynix have reported signed long-term agreements (LTA), with the former saying it has already signed with 10 major customers and is …"
+   }
+  }
+ },
+ "835fc3b86f93b184": {
+  "subject": "org:tiiny",
+  "relation": "LAUNCHES",
+  "object": "thing:tiiny-pocket",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "120B inference device",
+    "quote": "The $2,099 Tiiny Pocket reveals what 120B inference actually looks like"
    }
   }
  },
@@ -5904,6 +6340,21 @@
     "amount": "",
     "detail": "",
     "quote": "Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen, and Neon began rolling out, and Gemini app usage has hit …"
+   }
+  }
+ },
+ "881675543c8dbb0e": {
+  "subject": "thing:vera-rubin-nvl72-rack",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "babde812a729b6f8": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "rack links 72 Rubin GPUs",
+    "quote": "Nvidia's Vera Rubin NVL72 rack links 72 Rubin GPUs."
    }
   }
  },
@@ -6208,6 +6659,21 @@
    }
   }
  },
+ "8e90e29288682406": {
+  "subject": "place:united-states",
+  "relation": "ANNOUNCES",
+  "object": "event:bans-anthropic-from-us-agencies",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2027-02-27",
+    "amount": "",
+    "detail": "applies from Feb. 27",
+    "quote": "Feb. 27: Anthropic is banned from US agencies after clash with Trump"
+   }
+  }
+ },
  "8ea53387d86970a5": {
   "subject": "thing:gemini-titanium",
   "relation": "USES",
@@ -6319,6 +6785,21 @@
     "amount": "",
     "detail": "generator orders and installation",
     "quote": ""
+   }
+  }
+ },
+ "92efb29ce2a7ec49": {
+  "subject": "thing:tiiny-pocket",
+  "relation": "PRODUCT_OF",
+  "object": "org:tiiny",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The $2,099 Tiiny Pocket reveals what 120B inference actually looks like"
    }
   }
  },
@@ -6496,6 +6977,21 @@
    }
   }
  },
+ "9545a0ccd45c6332": {
+  "subject": "person:zefan-cai",
+  "relation": "ANNOUNCES",
+  "object": "event:solves-kv-cache-problem-with-10x-savings",
+  "sources": {
+   "9e53f3a6958ad742": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Zefan Cai, a University of Wisconsin-Madison researcher, excitedly posted news on Christmas Day: “We’ve completely solved the KV cache problem,” referring to an AI model’s …"
+   }
+  }
+ },
  "9645d80a76f4fe12": {
   "subject": "org:mistral",
   "relation": "PARTNERS_WITH",
@@ -6586,6 +7082,21 @@
    }
   }
  },
+ "977bdac929bf97c3": {
+  "subject": "thing:ironwood",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "babde812a729b6f8": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "previous TPU chip",
+    "quote": "Google says the TPU 8t delivers up to 2.7 times the training performance per dollar of its previous chip, Ironwood."
+   }
+  }
+ },
  "979d0628139c9f21": {
   "subject": "org:meta",
   "relation": "LAUNCHES",
@@ -6613,6 +7124,21 @@
     "amount": "",
     "detail": "runs on AMD RDNA3 GPUs",
     "quote": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs"
+   }
+  }
+ },
+ "9833249d79325765": {
+  "subject": "thing:torchtpu",
+  "relation": "USES",
+  "object": "thing:pytorch",
+  "sources": {
+   "babde812a729b6f8": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "runs natively",
+    "quote": "Google and Meta's TorchTPU, released as open source in October, lets PyTorch, a widely used AI framework, run natively on TPUs."
    }
   }
  },
@@ -6772,6 +7298,14 @@
     "amount": "",
     "detail": "AI model",
     "quote": "The case was brought by Edelson PC, the firm behind the wrongful-death suits involving teenager Adam Raine, who died by suicide after months of conversations …"
+   },
+   "8fc32d8966601f43": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Gemini AI models",
+    "quote": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models."
    }
   }
  },
@@ -7264,6 +7798,21 @@
    }
   }
  },
+ "a6499b9105c09efa": {
+  "subject": "org:great-wall",
+  "relation": "USES",
+  "object": "thing:m50",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "in N90 Pro laptop",
+    "quote": "Chinese manufacturer Great Wall introduced its N90 Pro AI laptop in May 2026, incorporating Houmo's processor and advertising support for offline 35-billion-parameter models."
+   }
+  }
+ },
  "a68e3d3cca89ccb9": {
   "subject": "org:amd",
   "relation": "USES",
@@ -7306,6 +7855,21 @@
     "amount": "",
     "detail": "matched Qwen4 35B-A3B in performance",
     "quote": "That said, an M3 MacBook Pro owner on X said Neutrino-2 matched a compressed Qwen4 35B-A3B — another mixture-of-experts model, which only uses specific experts, …"
+   }
+  }
+ },
+ "a7e7ce2b8a33f859": {
+  "subject": "org:us-agencies",
+  "relation": "REGULATES",
+  "object": "org:anthropic",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "banned use",
+    "quote": "Feb. 27: Anthropic is banned from US agencies after clash with Trump"
    }
   }
  },
@@ -7497,6 +8061,14 @@
     "amount": "",
     "detail": "AI assistant",
     "quote": "- Anthropic confirmed that Claude’s iOS and Android apps contained code for a similar fraud prevention test."
+   },
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "The San Francisco-based company said it sought narrow assurances from the Pentagon that Claude would not be used for mass surveillance of Americans or in …"
    }
   }
  },
@@ -7680,6 +8252,21 @@
    }
   }
  },
+ "b4ff954d9798901d": {
+  "subject": "thing:m50",
+  "relation": "PRODUCT_OF",
+  "object": "org:houmo-ai",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "13W 24GB accelerator",
+    "quote": "Houmo's advantage is its compact footprint and low advertised power consumption."
+   }
+  }
+ },
  "b513b161cd14f732": {
   "subject": "org:deepseek",
   "relation": "LAUNCHES",
@@ -7782,6 +8369,21 @@
     "amount": "",
     "detail": "laptop‑sized open models",
     "quote": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+   }
+  }
+ },
+ "b6ca9a74fdcc63cc": {
+  "subject": "thing:glm-5-2",
+  "relation": "PRODUCT_OF",
+  "object": "org:z-ai",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "It followed other Chinese models that matched leading American models by some measures, including Z.ai’s GLM-5.2 and DeepSeek’s V4."
    }
   }
  },
@@ -7940,6 +8542,14 @@
     "amount": "",
     "detail": "AI model",
     "quote": "The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 …"
+   },
+   "8fc32d8966601f43": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "recently released",
+    "quote": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models."
    }
   }
  },
@@ -7985,6 +8595,21 @@
     "amount": "",
     "detail": "",
     "quote": "Frederick Chen argues that the sheer die sizes and power consumption of Huawei's Ascend AI processors could make Logic Folding considerably harder to implement than …"
+   }
+  }
+ },
+ "bc5a3f6200305c8e": {
+  "subject": "org:tiiny",
+  "relation": "LAUNCHES",
+  "object": "thing:tiiny-ai-pocket-lab",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "80 GB total memory system",
+    "quote": "The Tiiny AI Pocket Lab adopts a similar hardware approach, offering 80 GB of total memory in a device weighing approximately 305 grams."
    }
   }
  },
@@ -8135,6 +8760,21 @@
     "amount": "",
     "detail": "competitive claim",
     "quote": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B"
+   }
+  }
+ },
+ "bdf7713e4a9c9c85": {
+  "subject": "org:houmo-ai",
+  "relation": "LAUNCHES",
+  "object": "thing:lq50",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI accelerator",
+    "quote": "That is the proposition behind the LQ50 from Chinese semiconductor company Houmo AI."
    }
   }
  },
@@ -8315,6 +8955,21 @@
     "amount": "",
     "detail": "",
     "quote": "After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to …"
+   }
+  }
+ },
+ "c3a837f06f2aa457": {
+  "subject": "thing:gpt-oss-120b",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "open-weight mixture-of-experts model",
+    "quote": "One of its most interesting benchmarks uses OpenAI's GPT-OSS 120B, an open-weight mixture-of-experts model containing approximately 117 billion parameters."
    }
   }
  },
@@ -8926,6 +9581,21 @@
    }
   }
  },
+ "d265e6d01f6fc682": {
+  "subject": "thing:lastkv",
+  "relation": "USES",
+  "object": "thing:nvidia-h100",
+  "sources": {
+   "9e53f3a6958ad742": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "tested on H100 GPU",
+    "quote": "The 8B results give the most useful numbers as they’re run on a single Nvidia H100 — a common data center GPU — and everything …"
+   }
+  }
+ },
  "d2ecf3bf81a48b26": {
   "subject": "org:hpe",
   "relation": "USES",
@@ -9082,6 +9752,21 @@
     "amount": "1.872GW",
     "detail": "20-year PPA",
     "quote": "Earlier this week, Amazon signed a 20-year Power Purchase Agreement (PPA) with Vistra for 1.872GW of capacity from its existing Beaver Valley nuclear power plant …"
+   }
+  }
+ },
+ "d6b3f78486e9cc70": {
+  "subject": "thing:lq50",
+  "relation": "PRODUCT_OF",
+  "object": "org:houmo-ai",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "That is the proposition behind the LQ50 from Chinese semiconductor company Houmo AI."
    }
   }
  },
@@ -9255,6 +9940,14 @@
     "amount": "",
     "detail": "component in Windows app",
     "quote": "As Decrypt reported Monday, independent developers discovered a hidden component called Umber Finch inside Claude’s Windows app that could count keystrokes and mouse movements, identify …"
+   },
+   "0f4311277f3cca48": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Umber Finch device check · December 15 to 27, 2026 · Free, Pro, Max, and Ultra plans · N.D. Cal."
    }
   }
  },
@@ -9435,6 +10128,14 @@
     "amount": "",
     "detail": "",
     "quote": "We’re launching the GPT‑5.6 family of models for general availability"
+   },
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "The same month, OpenAI said it was restricting the release of its GPT-5.6 series at the request of the Trump administration."
    }
   }
  },
@@ -9450,6 +10151,21 @@
     "amount": "",
     "detail": "",
     "quote": "The QR code left this job to eSpeak NG, an open-source speech program."
+   }
+  }
+ },
+ "def0d98906671b3b": {
+  "subject": "org:google",
+  "relation": "LAUNCHES",
+  "object": "thing:torchtpu",
+  "sources": {
+   "babde812a729b6f8": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "open source TPU platform",
+    "quote": "Google and Meta's TorchTPU, released as open source in October, lets PyTorch, a widely used AI framework, run natively on TPUs."
    }
   }
  },
@@ -9480,6 +10196,36 @@
     "amount": "",
     "detail": "",
     "quote": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less …"
+   }
+  }
+ },
+ "dfafa07819eab406": {
+  "subject": "thing:lq50",
+  "relation": "USES",
+  "object": "thing:momagic-m50",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "processor",
+    "quote": "At its heart is the MOMAGIC M50, officially introduced on July 25, 2025."
+   }
+  }
+ },
+ "e04434356efc6e82": {
+  "subject": "org:meta",
+  "relation": "LAUNCHES",
+  "object": "thing:muse",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2026-09-08",
+    "amount": "",
+    "detail": "consumer AI agent",
+    "quote": "Sept. 8: Meta launches Muse as consumer AI agents gain popularity"
    }
   }
  },
@@ -9855,6 +10601,14 @@
     "amount": "",
     "detail": "agentic assistant",
     "quote": "Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not …"
+   },
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Sept. 8: Meta launches Muse as consumer AI agents gain popularity"
    }
   }
  },
@@ -9930,6 +10684,21 @@
     "amount": "",
     "detail": "",
     "quote": "OpenAI has acquired personal finance startup Hiro Finance"
+   }
+  }
+ },
+ "eb153656861a248e": {
+  "subject": "thing:claude-mythos-5",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
    }
   }
  },
@@ -10173,6 +10942,21 @@
    }
   }
  },
+ "f0ad1004a3c61ec2": {
+  "subject": "org:hall-attorneys",
+  "relation": "SUES",
+  "object": "org:anthropic",
+  "sources": {
+   "0f4311277f3cca48": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": "2026-12-30",
+    "amount": "",
+    "detail": "proposed class action",
+    "quote": "Hall Attorneys, P.C. and co-counsel filed a proposed class action on December 30, 2026, in the Northern District of California against Anthropic, PBC."
+   }
+  }
+ },
  "f11ed9bfae84c4fd": {
   "subject": "org:openrouter",
   "relation": "USES",
@@ -10218,6 +11002,21 @@
    }
   }
  },
+ "f1e5661e63915785": {
+  "subject": "org:lenovo",
+  "relation": "USES",
+  "object": "thing:m50",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "in P7 AI host",
+    "quote": "Lenovo's P7 brings 80 GB of memory into a pocket-sized AI computer"
+   }
+  }
+ },
  "f216f2f49e224edb": {
   "subject": "org:anthropic",
   "relation": "USES",
@@ -10230,6 +11029,21 @@
     "amount": "",
     "detail": "",
     "quote": ""
+   }
+  }
+ },
+ "f2762ea1caff7179": {
+  "subject": "thing:n90-pro",
+  "relation": "PRODUCT_OF",
+  "object": "org:great-wall",
+  "sources": {
+   "9c0396797ea1a6d8": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Chinese manufacturer Great Wall introduced its N90 Pro AI laptop in May 2026, incorporating Houmo's processor and advertising support for offline 35-billion-parameter models."
    }
   }
  },
@@ -10260,6 +11074,21 @@
     "amount": "",
     "detail": "Claude Sonnet 5.5",
     "quote": "DeepSeek model v4.1 Flash 1214 has a \"strength\" around that of Anthropic's Claude Sonnet 5.5."
+   }
+  }
+ },
+ "f2dcdcb828f4f445": {
+  "subject": "person:judson-althoff",
+  "relation": "LEADS",
+  "object": "org:microsoft",
+  "sources": {
+   "babde812a729b6f8": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "commercial business",
+    "quote": "\"We don't want to be beholden to any one provider,\" Judson Althoff, who leads Microsoft's commercial business, told the agency in a November interview, in …"
    }
   }
  },
@@ -10330,6 +11159,37 @@
     "amount": "",
     "detail": "chief executive",
     "quote": ""
+   },
+   "babde812a729b6f8": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": "2026-11-23",
+    "amount": "",
+    "detail": "CEO",
+    "quote": "Its board reinstated Jensen Huang as CEO on Nov. 23, 11 days after his resignation, and said an independent investigation would run to completion."
+   },
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": "2026-11-22",
+    "amount": "",
+    "detail": "CEO",
+    "quote": "Nov. 22: Jensen Huang makes a comeback at Nvidia"
+   }
+  }
+ },
+ "f4a518e4024ab0c2": {
+  "subject": "org:openai",
+  "relation": "USES",
+  "object": "place:united-states",
+  "sources": {
+   "57088c3faf720e9a": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "restricts GPT-5.6 release at request",
+    "quote": "The same month, OpenAI said it was restricting the release of its GPT-5.6 series at the request of the Trump administration."
    }
   }
  },
@@ -10904,6 +11764,14 @@
     "amount": "",
     "detail": "AI model",
     "quote": "The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 …"
+   },
+   "8fc32d8966601f43": {
+    "published": "2026-12-30",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "recently released",
+    "quote": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models."
    }
   }
  },

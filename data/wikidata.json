@@ -28,6 +28,7 @@
   "qid": "Q24876408"
  },
  "company|BBVA": null,
+ "company|CIX": null,
  "company|Cantor Fitzgerald": null,
  "company|Cerebras": {
   "description": "business",
@@ -49,6 +50,7 @@
   "description": "American cybersecurity technology company",
   "qid": "Q24890758"
  },
+ "company|Crux AI": null,
  "company|Cybastion": null,
  "company|Decrypt": null,
  "company|DeepRSI": null,
@@ -57,6 +59,10 @@
   "qid": "Q131577453"
  },
  "company|Endeavor Energy": null,
+ "company|Entergy": {
+  "description": "American energy company",
+  "qid": "Q1344587"
+ },
  "company|Epic Games": {
   "description": "American video game and software developer",
   "qid": "Q739711"
@@ -84,6 +90,7 @@
  "company|Gorilla Cyber Security": null,
  "company|Granta": null,
  "company|Grata Intelligence": null,
+ "company|Great Wall": null,
  "company|Greenoaks": {
   "description": "Investment firm based in San Francisco",
   "qid": "Q108704611"
@@ -92,6 +99,8 @@
   "description": "American information technology company",
   "qid": "Q19923099"
  },
+ "company|Hall Attorneys": null,
+ "company|Houmo AI": null,
  "company|Huawei": {
   "description": "Chinese multinational technology enterprise",
   "qid": "Q160120"
@@ -100,6 +109,7 @@
   "description": "American multinational technology company",
   "qid": "Q248"
  },
+ "company|Intersect": null,
  "company|Jump Trading": {
   "description": "American financial market trading firm",
   "qid": "Q97358429"
@@ -126,6 +136,10 @@
   "qid": "Q125392959"
  },
  "company|Latitude.sh": null,
+ "company|Lenovo": {
+  "description": "Chinese multinational technology company established in 1984",
+  "qid": "Q14799"
+ },
  "company|Loyal AI": null,
  "company|Megaport": {
   "description": "Australian telecoms company",
@@ -141,6 +155,7 @@
   "qid": "Q119718658"
  },
  "company|Mistral.ai": null,
+ "company|Moonshot": null,
  "company|Nvidia": {
   "description": "American multinational technology company",
   "qid": "Q182477"
@@ -164,6 +179,7 @@
  },
  "company|Raspberry Pi 5": null,
  "company|Redwood Research": null,
+ "company|Reed": null,
  "company|SK hynix": null,
  "company|Samsung": {
   "description": "South Korean multinational conglomerate",
@@ -194,6 +210,7 @@
   "description": "American artificial intelligence company",
   "qid": "Q132532850"
  },
+ "company|Tiiny": null,
  "company|Trenchant": {
   "description": "British quantitative finance research and technology firm",
   "qid": "Q116679867"
@@ -206,6 +223,10 @@
  "company|Xerox": {
   "description": "American document management corporation",
   "qid": "Q152433"
+ },
+ "company|Z.ai": {
+  "description": "Chinese technology company based in Beijing",
+  "qid": "Q129572031"
  },
  "company|a16z": {
   "description": "private American venture capital firm founded in 2009",
@@ -265,6 +286,7 @@
  "organization|MATCH Act": null,
  "organization|METR": null,
  "organization|MIT and Microsoft": null,
+ "organization|National Institute of Standards and Technology": null,
  "organization|Office of Science and Technology Policy": {
   "description": "department of the United States government, part of the Executive Office of the President",
   "qid": "Q3349673"
@@ -283,10 +305,12 @@
  "organization|Qwen team": null,
  "organization|Richland Parish Police Jury": null,
  "organization|Type Investigations": null,
+ "organization|U.S. Commerce Department": null,
  "organization|US Department of Commerce": {
   "description": "U.S. federal executive department overseeing commerce",
   "qid": "Q503577"
  },
+ "organization|US agencies": null,
  "organization|US bill": null,
  "organization|University of Arizona": {
   "description": "public university in Tucson, Arizona, United States",
