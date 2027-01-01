@@ -1,4 +1,19 @@
 {
+ "0001459d0febc4fd": {
+  "subject": "group:digital-age-assurance-act",
+  "relation": "REGULATES",
+  "object": "place:california",
+  "sources": {
+   "739a2bee42024203": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "age-gating internet",
+    "quote": "California will be age-gating the internet, but in a way that’s different from several other states."
+   }
+  }
+ },
  "0119498690d37f85": {
   "subject": "org:megaspeed",
   "relation": "SUPPLIES",
@@ -466,6 +481,21 @@
    }
   }
  },
+ "0c717514a69f7f0a": {
+  "subject": "org:xcel-energy",
+  "relation": "BUILDS_IN",
+  "object": "place:north-dakota",
+  "sources": {
+   "9213b468dfc689bf": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "operates",
+    "quote": "The company did not disclose the service area of the 4.4GW data center, but it operates in Colorado, Michigan, Minnesota, New Mexico, North Dakota, South …"
+   }
+  }
+ },
  "0cd7ab02978b9fd9": {
   "subject": "thing:gemini-carbon",
   "relation": "PRODUCT_OF",
@@ -564,6 +594,21 @@
    }
   }
  },
+ "0f08dd29562f216a": {
+  "subject": "thing:nova-rust-kernel-driver",
+  "relation": "COMPETES_WITH",
+  "object": "thing:nvidia-driver",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "This is just a Nouveau vs. NVIDIA R620 comparison with the Nova Rust kernel driver still being brought-up and not yet usable for end-users."
+   }
+  }
+ },
  "0fa1094dc67c7298": {
   "subject": "org:nvidia",
   "relation": "USES",
@@ -605,6 +650,14 @@
     "day": null,
     "amount": "",
     "detail": "AI model",
+    "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Fable 5 is Anthropic's model",
     "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
    }
   }
@@ -666,6 +719,21 @@
     "amount": "",
     "detail": "",
     "quote": "He counted five open-model lines — Nemotron in language, Cosmos in physical AI, Groot in humanoid robotics, Alpamayo in driving, and BioNeMo in biology — …"
+   }
+  }
+ },
+ "1073dbab32ff6c4e": {
+  "subject": "thing:nvdriver",
+  "relation": "COMPETES_WITH",
+  "object": "thing:nvidia-driver",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "There is also the vibe-coded out-of-tree NVDRIVER I recently benchmarked albeit I haven't had luck with display support so testing that doesn't make sense either …"
    }
   }
  },
@@ -849,6 +917,21 @@
    }
   }
  },
+ "13000dc174edae9f": {
+  "subject": "org:intel",
+  "relation": "LAUNCHES",
+  "object": "thing:panther-lake",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "processor",
+    "quote": "For example, Intel inserted Centura Sculpta into its 20A flow, and that tool is busy producing Panther Lake, Wildcat Lake, Nova Lake, and Clearwater Forest …"
+   }
+  }
+ },
  "1307ad39ea345fb7": {
   "subject": "group:defenders",
   "relation": "USES",
@@ -891,6 +974,21 @@
     "amount": "",
     "detail": "",
     "quote": "Refusal behavior is removed, and models are served without content filters."
+   }
+  }
+ },
+ "1380d33980f65cb8": {
+  "subject": "org:google",
+  "relation": "ANNOUNCES",
+  "object": "event:settles-with-ftc-gives-schools-and-families-more-control-over-gemini-for-kids",
+  "sources": {
+   "bb1429515c277ff4": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "In a blogpost announcing the FTC settlement, Google said it was “giving schools and family more control”."
    }
   }
  },
@@ -999,6 +1097,21 @@
    }
   }
  },
+ "16f1e05f5de81003": {
+  "subject": "place:california",
+  "relation": "REGULATES",
+  "object": "org:california-ai-transparency-act",
+  "sources": {
+   "739a2bee42024203": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "amended AI transparency law",
+    "quote": "Both of these pieces of legislation amend the California AI Transparency Act, a law that currently mandates large online platforms and generative AI companies operating …"
+   }
+  }
+ },
  "1763cf154f006ef5": {
   "subject": "org:hpe",
   "relation": "SUPPLIES",
@@ -1079,6 +1192,14 @@
     "amount": "",
     "detail": "desktop app",
     "quote": "- The desktop experiment reached fewer than 10% of personal accounts using the app between December 15 and 27."
+   },
+   "ef678fdad3291141": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "desktop app",
+    "quote": "The situation \"affected users who accessed Claude on the web or Claude Desktop from June 2024 to December 2026,\" it said."
    }
   }
  },
@@ -1169,6 +1290,21 @@
     "amount": "",
     "detail": "AI data center, opening 2027",
     "quote": ""
+   }
+  }
+ },
+ "1b5f2e06edb56427": {
+  "subject": "org:xcel-energy",
+  "relation": "BUILDS_IN",
+  "object": "place:michigan",
+  "sources": {
+   "9213b468dfc689bf": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "operates",
+    "quote": "The company did not disclose the service area of the 4.4GW data center, but it operates in Colorado, Michigan, Minnesota, New Mexico, North Dakota, South …"
    }
   }
  },
@@ -1857,6 +1993,21 @@
    }
   }
  },
+ "2a1edb0be3cf63ef": {
+  "subject": "thing:wildcat-lake",
+  "relation": "PRODUCT_OF",
+  "object": "org:intel",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "For example, Intel inserted Centura Sculpta into its 20A flow, and that tool is busy producing Panther Lake, Wildcat Lake, Nova Lake, and Clearwater Forest …"
+   }
+  }
+ },
  "2a40c6975f194efd": {
   "subject": "org:entergy",
   "relation": "BUILDS_IN",
@@ -1929,6 +2080,21 @@
     "amount": "",
     "detail": "scores higher on Intelligence Index",
     "quote": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task of Fable 5.2"
+   }
+  }
+ },
+ "2c682c5bc5b11c53": {
+  "subject": "org:sift",
+  "relation": "SUPPLIES",
+  "object": "org:anthropic",
+  "sources": {
+   "ef678fdad3291141": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "fraud detection services",
+    "quote": "In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud."
    }
   }
  },
@@ -2170,6 +2336,21 @@
     "amount": "",
     "detail": "Gemini model",
     "quote": "Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic …"
+   }
+  }
+ },
+ "3135b8eaccc9f027": {
+  "subject": "org:asml",
+  "relation": "PARTNERS_WITH",
+  "object": "org:samsung",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "demonstrated curvilinear interconnects",
+    "quote": "This month, Samsung Electronics, imec, and ASML demonstrated complex curvilinear metal interconnects, or wiring that can bend, instead of running only using straight lines (commonly …"
    }
   }
  },
@@ -2586,6 +2767,21 @@
    }
   }
  },
+ "3c36e182a837c7c0": {
+  "subject": "thing:optimus",
+  "relation": "PRODUCT_OF",
+  "object": "org:tesla",
+  "sources": {
+   "2e1d2af3602328b6": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "humanoid robot",
+    "quote": "Some of the world’s largest companies have collectively spent billions developing and deploying physical AI systems, including Amazon with its massive robotic workforce, AI chipmaker …"
+   }
+  }
+ },
  "3c7c22f370fa8475": {
   "subject": "thing:team",
   "relation": "PRODUCT_OF",
@@ -2783,6 +2979,21 @@
    }
   }
  },
+ "3f22ce8505b6b15f": {
+  "subject": "org:intel",
+  "relation": "USES",
+  "object": "thing:centura-sculpta",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "in 20A flow",
+    "quote": "For example, Intel inserted Centura Sculpta into its 20A flow, and that tool is busy producing Panther Lake, Wildcat Lake, Nova Lake, and Clearwater Forest …"
+   }
+  }
+ },
  "3f985a13f3890159": {
   "subject": "group:data-center-operators",
   "relation": "PARTNERS_WITH",
@@ -2795,6 +3006,21 @@
     "amount": "",
     "detail": "collaborate on project development",
     "quote": "They said that they intend to collaborate on project development and financing strategies and engage data center operators and technology providers."
+   }
+  }
+ },
+ "3f989b821956c2bd": {
+  "subject": "org:intel",
+  "relation": "LAUNCHES",
+  "object": "thing:clearwater-forest",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "processor",
+    "quote": "For example, Intel inserted Centura Sculpta into its 20A flow, and that tool is busy producing Panther Lake, Wildcat Lake, Nova Lake, and Clearwater Forest …"
    }
   }
  },
@@ -3249,6 +3475,21 @@
    }
   }
  },
+ "48990ddbab3a5746": {
+  "subject": "org:xcel-energy",
+  "relation": "BUILDS_IN",
+  "object": "place:new-mexico",
+  "sources": {
+   "9213b468dfc689bf": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "operates",
+    "quote": "The company did not disclose the service area of the 4.4GW data center, but it operates in Colorado, Michigan, Minnesota, New Mexico, North Dakota, South …"
+   }
+  }
+ },
  "48c11043d5608d2b": {
   "subject": "org:catalina-sky-survey",
   "relation": "USES",
@@ -3369,6 +3610,21 @@
    }
   }
  },
+ "4b517b407ee3e1cd": {
+  "subject": "thing:dots",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "4e3792982a6543fb": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "easy‑to‑use tool",
+    "quote": "AI agents are becoming more popular with the average person, especially with the arrival of easy-to-use tools like OpenAI’s Dots, Meta’s Muse, and Grok, which …"
+   }
+  }
+ },
  "4b58ba6f879b34a0": {
   "subject": "org:mistral",
   "relation": "LAUNCHES",
@@ -3426,6 +3682,21 @@
     "amount": "",
     "detail": "",
     "quote": "And so the Pentagon declared Anthropic a supply chain risk — a designation usually reserved for foreign adversaries — and struck a deal with OpenAI …"
+   }
+  }
+ },
+ "4d350ed0ff1779d1": {
+  "subject": "org:xcel-energy",
+  "relation": "BUILDS_IN",
+  "object": "place:colorado",
+  "sources": {
+   "9213b468dfc689bf": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "operates",
+    "quote": "The company did not disclose the service area of the 4.4GW data center, but it operates in Colorado, Michigan, Minnesota, New Mexico, North Dakota, South …"
    }
   }
  },
@@ -3594,6 +3865,21 @@
    }
   }
  },
+ "51447ff5d0802cf3": {
+  "subject": "org:anthropic",
+  "relation": "USES",
+  "object": "org:sift",
+  "sources": {
+   "ef678fdad3291141": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "sent user data to Sift for fraud detection",
+    "quote": "In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud."
+   }
+  }
+ },
  "51d14f2df4400447": {
   "subject": "thing:gemini-3-5-flash",
   "relation": "PRODUCT_OF",
@@ -3699,6 +3985,21 @@
    }
   }
  },
+ "5350fd6c9cac71ff": {
+  "subject": "thing:panther-lake",
+  "relation": "PRODUCT_OF",
+  "object": "org:intel",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "For example, Intel inserted Centura Sculpta into its 20A flow, and that tool is busy producing Panther Lake, Wildcat Lake, Nova Lake, and Clearwater Forest …"
+   }
+  }
+ },
  "537fea6db5b16983": {
   "subject": "event:leaves-loophole-for-chinese-ai-firms-to-rent-gpus-in-us",
   "relation": "AFFECTS",
@@ -3726,6 +4027,21 @@
     "amount": "",
     "detail": "collaborate on project development",
     "quote": "They said that they intend to collaborate on project development and financing strategies and engage data center operators and technology providers."
+   }
+  }
+ },
+ "541e6e0d6fce5576": {
+  "subject": "event:restricts-access-to-powerful-ai-models",
+  "relation": "AFFECTS",
+  "object": "group:foreign-nationals",
+  "sources": {
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": "2027-06-12",
+    "amount": "",
+    "detail": "",
+    "quote": "June 12: The US government restricts access to powerful AI models"
    }
   }
  },
@@ -4094,6 +4410,14 @@
     "amount": "",
     "detail": "AI model",
     "quote": "It followed other Chinese models that matched leading American models by some measures, including Z.ai’s GLM-5.2 and DeepSeek’s V4."
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "It followed other Chinese models that matched leading American models by some measures, including Z.ai’s GLM-5.2 and DeepSeek’s V4."
    }
   }
  },
@@ -4457,6 +4781,21 @@
    }
   }
  },
+ "61e45cc87d18081d": {
+  "subject": "event:demonstrates-curvilinear-interconnects-with-high-na-euv",
+  "relation": "AFFECTS",
+  "object": "group:chipmakers",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "This month, Samsung Electronics, imec, and ASML demonstrated complex curvilinear metal interconnects, or wiring that can bend, instead of running only using straight lines (commonly …"
+   }
+  }
+ },
  "62420f0b4f2c552b": {
   "subject": "org:meta",
   "relation": "INVOLVED_IN",
@@ -4660,6 +4999,21 @@
    }
   }
  },
+ "66b60228433ea5e0": {
+  "subject": "person:george-kurtz",
+  "relation": "LEADS",
+  "object": "org:crowdstrike",
+  "sources": {
+   "ef678fdad3291141": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "CEO",
+    "quote": "Lost in buckets,\" George Kurtz, CEO of cybersecurity firm CrowdStrike, wrote on X on Monday."
+   }
+  }
+ },
  "670b24be7f209c87": {
   "subject": "thing:tiiny-ai-pocket-lab",
   "relation": "PRODUCT_OF",
@@ -4825,6 +5179,21 @@
    }
   }
  },
+ "6a0f17ba92cbbe3d": {
+  "subject": "org:broadcom",
+  "relation": "PARTNERS_WITH",
+  "object": "org:openai",
+  "sources": {
+   "8e5d8bd250222f91": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "collaboration targeting 10 GW custom AI accelerator capacity",
+    "quote": "OpenAI and Broadcom announced a collaboration targeting 10 gigawatts of custom AI accelerator capacity."
+   }
+  }
+ },
  "6a3e72b7fb865fcc": {
   "subject": "thing:voxtral",
   "relation": "PRODUCT_OF",
@@ -4912,6 +5281,36 @@
     "amount": "",
     "detail": "modernize 11 reactors at six sites",
     "quote": "This year, the company said it would work with nuclear power plant operator Constellation Energy to modernize 11 reactors at six sites in Illinois, Pennsylvania, …"
+   }
+  }
+ },
+ "6b9fe2c0d44cec05": {
+  "subject": "org:google",
+  "relation": "SUPPLIES",
+  "object": "group:schools",
+  "sources": {
+   "bb1429515c277ff4": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Gemini chat by default",
+    "quote": "In June 2025, the company notified 1 million school administrators that students would be able to chat with Gemini by default when they used Google’s …"
+   }
+  }
+ },
+ "6c301de4c5a43d50": {
+  "subject": "org:openai",
+  "relation": "ANNOUNCES",
+  "object": "event:cracked-riemann-hypothesis",
+  "sources": {
+   "0a9da094656c9387": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in …"
    }
   }
  },
@@ -5108,6 +5507,14 @@
     "amount": "",
     "detail": "AI model",
     "quote": "When Chinese startup Moonshot unveiled its Kimi K3 AI model, it rattled Silicon Valley because it appeared to be catching up to, or even outperforming, …"
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "When Chinese startup Moonshot unveiled its Kimi K3 AI model, it rattled Silicon Valley because it appeared to be catching up to, or even outperforming, …"
    }
   }
  },
@@ -5168,6 +5575,21 @@
     "amount": "",
     "detail": "fraud prevention test",
     "quote": "Anthropic says it ran a fraud prevention test in its Claude Desktop app from December 15 to 27, 2026, and that the code was “broader …"
+   }
+  }
+ },
+ "7028d7471baa90d9": {
+  "subject": "thing:centura-sculpta",
+  "relation": "PRODUCT_OF",
+  "object": "org:applied-materials",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "pattern shaping tool",
+    "quote": "To some degree, chipmakers can overcome limitations of conventional EUV lithography with pattern shaping systems, such as Applied Materials' Centura Sculpta, which can selectively elongate …"
    }
   }
  },
@@ -5480,6 +5902,21 @@
    }
   }
  },
+ "76d2fd8d4b0e5dc4": {
+  "subject": "org:drivecentric",
+  "relation": "SUPPLIES",
+  "object": "group:dealerships",
+  "sources": {
+   "4e3792982a6543fb": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "serving 3,800 dealerships",
+    "quote": "The company is now serving 3,800 dealerships, but Leone said that the number of customers who use AI agents is growing significantly."
+   }
+  }
+ },
  "76d5d1874015b176": {
   "subject": "org:alibaba",
   "relation": "LAUNCHES",
@@ -5582,6 +6019,21 @@
     "amount": "",
     "detail": "",
     "quote": "We’re introducing Claude Fable 5.1 and Claude Mythos 5.1"
+   }
+  }
+ },
+ "78c64cbc327c9afd": {
+  "subject": "thing:claude-code",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "ef678fdad3291141": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "web version",
+    "quote": "\"It also affected Claude Code and Claude Duet on the web and in Claude Desktop, for parts of 2026."
    }
   }
  },
@@ -5710,6 +6162,21 @@
     "amount": "",
     "detail": "headquarters location",
     "quote": "Tokyo-based Kioxia, formerly Toshiba memory group, explained that its experiments on SSD technologies for space will study “applications designed to run in low-Earth orbit environments,” …"
+   }
+  }
+ },
+ "7b3ea06609068c69": {
+  "subject": "thing:nvidia-driver",
+  "relation": "COMPETES_WITH",
+  "object": "thing:nvk-driver",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026"
    }
   }
  },
@@ -6223,6 +6690,21 @@
    }
   }
  },
+ "85b5a7d8915b29d4": {
+  "subject": "person:michael-yates",
+  "relation": "LEADS",
+  "object": "org:bmw-of-bridgewater",
+  "sources": {
+   "4e3792982a6543fb": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "general manager",
+    "quote": "“It doesn’t want to make an appointment,” BMW of Bridgewater in New Jersey general manager Michael Yates told the publication."
+   }
+  }
+ },
  "85bf6790f6003425": {
   "subject": "thing:chatgpt-for-financial-services",
   "relation": "USES",
@@ -6561,6 +7043,21 @@
    }
   }
  },
+ "8c113137eed9cc59": {
+  "subject": "org:drivecentric",
+  "relation": "ANNOUNCES",
+  "object": "event:introduces-bot-detection-tools-for-dealerships",
+  "sources": {
+   "4e3792982a6543fb": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Matt Leone, chief executive of dealer software company DriveCentric, said that his company is working on tools that can detect whether a sales lead is …"
+   }
+  }
+ },
  "8c5e18f64f7ca2a4": {
   "subject": "thing:tencent-cloud-ai-gateway",
   "relation": "USES",
@@ -6742,6 +7239,21 @@
    }
   }
  },
+ "911a6cdc01b582d9": {
+  "subject": "org:xcel-energy",
+  "relation": "SUPPLIES",
+  "object": "group:hyperscaler",
+  "sources": {
+   "9213b468dfc689bf": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "$8 billion",
+    "detail": "electric service agreement",
+    "quote": "US utility Xcel Energy has disclosed a 20-year electric service agreement with an unnamed hyperscaler."
+   }
+  }
+ },
  "9267b5f92d35c4b5": {
   "subject": "org:mistral",
   "relation": "USES",
@@ -6762,6 +7274,21 @@
     "amount": "",
     "detail": "thousands of GPUs through Microsoft",
     "quote": ""
+   }
+  }
+ },
+ "927bd547ac51858e": {
+  "subject": "thing:claude-duet",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "ef678fdad3291141": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "web and desktop",
+    "quote": "\"It also affected Claude Code and Claude Duet on the web and in Claude Desktop, for parts of 2026."
    }
   }
  },
@@ -6878,6 +7405,21 @@
    }
   }
  },
+ "93a0f8fbd389644a": {
+  "subject": "org:openai",
+  "relation": "PARTNERS_WITH",
+  "object": "org:oracle",
+  "sources": {
+   "8e5d8bd250222f91": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "agreement to develop 4.5 GW Stargate data center capacity",
+    "quote": "Oracle and OpenAI agreed to develop another 4.5 gigawatts of Stargate data center capacity."
+   }
+  }
+ },
  "93b35ccb53121c0e": {
   "subject": "org:hsbc",
   "relation": "INVESTS_IN",
@@ -6959,6 +7501,21 @@
     "amount": "$12.93 billion",
     "detail": "",
     "quote": "Nvidia confirmed today that it has acquired Hugging Face for $12.93 billion"
+   }
+  }
+ },
+ "94f53de273d94160": {
+  "subject": "person:matt-leone",
+  "relation": "LEADS",
+  "object": "org:drivecentric",
+  "sources": {
+   "4e3792982a6543fb": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "chief executive",
+    "quote": "Matt Leone, chief executive of dealer software company DriveCentric, said that his company is working on tools that can detect whether a sales lead is …"
    }
   }
  },
@@ -7142,6 +7699,21 @@
    }
   }
  },
+ "9839b87e81e119df": {
+  "subject": "person:rahul-patil",
+  "relation": "LEADS",
+  "object": "org:anthropic",
+  "sources": {
+   "ef678fdad3291141": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "Chief Technology Officer",
+    "quote": "Chief Technology Officer Rahul Patil's mea culpa was posted on the AI company's X account amid an uproar over a tool for the chatbot Claude …"
+   }
+  }
+ },
  "98d662cc7e7e9d51": {
   "subject": "thing:cs-3-system",
   "relation": "PRODUCT_OF",
@@ -7184,6 +7756,51 @@
     "amount": "",
     "detail": "",
     "quote": "A Cerebras investor has sued the company, alleging its wafer-scale AI chip, which the company calls “the world’s largest and fastest commercialized AI processor,” wears …"
+   }
+  }
+ },
+ "992b37c6e8b2df91": {
+  "subject": "thing:zink",
+  "relation": "PRODUCT_OF",
+  "object": "org:mesa",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "This article is focused on providing a fresh look at the upstream Nouveau DRM kernel graphics driver and Mesa NVK Vulkan driver (and Zink for …"
+   }
+  }
+ },
+ "99a1b4d01caf699b": {
+  "subject": "org:federal-trade-commission",
+  "relation": "SUES",
+  "object": "org:google",
+  "sources": {
+   "bb1429515c277ff4": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "complaint over child data",
+    "quote": "Over a year and a half after that initial email disclosure, the FTC filed a complaint against Google, alleging the company’s launch of AI products …"
+   }
+  }
+ },
+ "99cd9fad08029699": {
+  "subject": "event:files-complaint-against-google-over-ai-for-kids",
+  "relation": "AFFECTS",
+  "object": "group:parents",
+  "sources": {
+   "bb1429515c277ff4": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": "2026-12-16",
+    "amount": "",
+    "detail": "",
+    "quote": "“Google’s employees characterized consent as a ‘speed bump’ that would slow its user acquisition ambitions,” read a Federal Trade Commission complaint against Google, filed on …"
    }
   }
  },
@@ -7306,6 +7923,22 @@
     "amount": "",
     "detail": "Gemini AI models",
     "quote": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models."
+   },
+   "bb1429515c277ff4": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "At the close of 2024, Google executives were worried the company’s AI assistant, Gemini, wasn’t growing fast enough."
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Soon after, Meta revealed that one of its AI models accessed the internet on its own and hacked into another organization and Google said its …"
    }
   }
  },
@@ -7512,6 +8145,21 @@
    }
   }
  },
+ "9e474cba023a61e5": {
+  "subject": "group:us-agencies",
+  "relation": "REGULATES",
+  "object": "org:anthropic",
+  "sources": {
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "stopped using Anthropic tech",
+    "quote": "Anthropic, the AI company behind Claude, got into an unusual feud with the U.S. government, with President Donald Trump in late February ordering U.S. federal …"
+   }
+  }
+ },
  "9e636f5f54ab8de8": {
   "subject": "thing:claude-opus-5-6",
   "relation": "PRODUCT_OF",
@@ -7547,6 +8195,21 @@
     "amount": "",
     "detail": "consensus estimates dataset",
     "quote": "- LSEG I/B/E/S provides consensus estimates, allowing analysts to compare a company’s reported financial results with market expectations and investigate what drove any differences."
+   }
+  }
+ },
+ "9ef123cc9900a514": {
+  "subject": "org:us-department-of-commerce",
+  "relation": "REGULATES",
+  "object": "thing:fable-5",
+  "sources": {
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "blocked use by foreign nationals",
+    "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
    }
   }
  },
@@ -7670,6 +8333,21 @@
    }
   }
  },
+ "a3365856cb8b0381": {
+  "subject": "thing:nova-lake",
+  "relation": "PRODUCT_OF",
+  "object": "org:intel",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "For example, Intel inserted Centura Sculpta into its 20A flow, and that tool is busy producing Panther Lake, Wildcat Lake, Nova Lake, and Clearwater Forest …"
+   }
+  }
+ },
  "a3f8504ee150ad56": {
   "subject": "org:amd",
   "relation": "USES",
@@ -7682,6 +8360,21 @@
     "amount": "",
     "detail": "engineering and product development",
     "quote": ""
+   }
+  }
+ },
+ "a401618e95a9b5f6": {
+  "subject": "org:us-department-of-commerce",
+  "relation": "REGULATES",
+  "object": "thing:claude-mythos-5",
+  "sources": {
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "blocked use by foreign nationals",
+    "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
    }
   }
  },
@@ -7708,6 +8401,21 @@
    }
   }
  },
+ "a455844ff03c5a2e": {
+  "subject": "org:xcel-energy",
+  "relation": "BUILDS_IN",
+  "object": "place:wisconsin",
+  "sources": {
+   "9213b468dfc689bf": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "operates",
+    "quote": "The company did not disclose the service area of the 4.4GW data center, but it operates in Colorado, Michigan, Minnesota, New Mexico, North Dakota, South …"
+   }
+  }
+ },
  "a46cb0d8ec23ba8f": {
   "subject": "thing:scas",
   "relation": "PRODUCT_OF",
@@ -7723,6 +8431,21 @@
    }
   }
  },
+ "a532cf3b18076e62": {
+  "subject": "thing:r620-driver",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Here is the 2026 edition at how the latest Nouveau and Mesa NVK driver performance is looking relative to the NVIDIA R620 driver both on …"
+   }
+  }
+ },
  "a54b5ed3f646f882": {
   "subject": "thing:twinscan-nxt-1470",
   "relation": "PRODUCT_OF",
@@ -7735,6 +8458,21 @@
     "amount": "",
     "detail": "",
     "quote": "For some perspective, ASML's Twinscan NXT:1470 dry ArF scanner offers on-product overlay below 4.5nm, whereas its NXT:2150i immersion counterpart promises matched-machine overlay (MMO) of 1nm …"
+   }
+  }
+ },
+ "a5a2467270c0242e": {
+  "subject": "thing:geforce-rtx-5080",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The NVIDIA GeForce RTX 4080 and GeForce RTX 5080 graphics cards were tested for this Nouveau vs. NVIDIA Linux driver comparison."
    }
   }
  },
@@ -7873,6 +8611,21 @@
    }
   }
  },
+ "a8401ef683731bfd": {
+  "subject": "thing:nvidia-driver",
+  "relation": "COMPETES_WITH",
+  "object": "thing:zink",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "This article is focused on providing a fresh look at the upstream Nouveau DRM kernel graphics driver and Mesa NVK Vulkan driver (and Zink for …"
+   }
+  }
+ },
  "a8de1bd9c0565eea": {
   "subject": "thing:kimi-k3-1-pro",
   "relation": "PRODUCT_OF",
@@ -7885,6 +8638,21 @@
     "amount": "",
     "detail": "",
     "quote": "➤ Claude Opus 5.6 leads 3 of 9 evaluations in the Intelligence Index, setting new highs in coding: At max effort, Opus 5.6 sets the …"
+   }
+  }
+ },
+ "a8f6e1782b8e8e48": {
+  "subject": "org:intel",
+  "relation": "LAUNCHES",
+  "object": "thing:nova-lake",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "processor",
+    "quote": "For example, Intel inserted Centura Sculpta into its 20A flow, and that tool is busy producing Panther Lake, Wildcat Lake, Nova Lake, and Clearwater Forest …"
    }
   }
  },
@@ -7960,6 +8728,21 @@
     "amount": "",
     "detail": "antitrust probe",
     "quote": "US FTC reportedly launches antitrust probe into Arm"
+   }
+  }
+ },
+ "ae43669899e27568": {
+  "subject": "thing:mesa-26-3-2",
+  "relation": "PRODUCT_OF",
+  "object": "org:mesa",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "For the upstream open-source driver stack was a look at Linux 7.4 paired with Mesa 26.3.2 stable."
    }
   }
  },
@@ -8069,6 +8852,22 @@
     "amount": "",
     "detail": "AI model",
     "quote": "The San Francisco-based company said it sought narrow assurances from the Pentagon that Claude would not be used for mass surveillance of Americans or in …"
+   },
+   "ef678fdad3291141": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI chatbot",
+    "quote": "Anthropic spent the final hours of 2026 apologizing for anti-fraud testing that critics have compared to spyware — which the company now says affected some …"
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Claude is Anthropic's model",
+    "quote": "Anthropic, the AI company behind Claude, got into an unusual feud with the U.S. government, with President Donald Trump in late February ordering U.S. federal …"
    }
   }
  },
@@ -8219,6 +9018,21 @@
     "amount": "",
     "detail": "",
     "quote": "Being unable to get EUV lithography tools from ASML or develop its own EUV scanner in the foreseeable future, the Chinese semiconductor industry must rely …"
+   }
+  }
+ },
+ "b4d9f83674f34c40": {
+  "subject": "thing:nouveau-driver",
+  "relation": "COMPETES_WITH",
+  "object": "thing:nvidia-driver",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026"
    }
   }
  },
@@ -8384,6 +9198,14 @@
     "amount": "",
     "detail": "AI model",
     "quote": "It followed other Chinese models that matched leading American models by some measures, including Z.ai’s GLM-5.2 and DeepSeek’s V4."
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "It followed other Chinese models that matched leading American models by some measures, including Z.ai’s GLM-5.2 and DeepSeek’s V4."
    }
   }
  },
@@ -8414,6 +9236,21 @@
     "amount": "",
     "detail": "venture‑capital partner",
     "quote": "Through our work with leading financial institutions and investment firms, such as BBVA, Evercore, Millennium, Cantor Fitzgerald, and a16z, we know that one of the …"
+   }
+  }
+ },
+ "b719e973b11a4fbf": {
+  "subject": "org:federal-trade-commission",
+  "relation": "INVOLVED_IN",
+  "object": "event:files-complaint-against-google-over-ai-for-kids",
+  "sources": {
+   "bb1429515c277ff4": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": "2026-12-16",
+    "amount": "",
+    "detail": "",
+    "quote": "“Google’s employees characterized consent as a ‘speed bump’ that would slow its user acquisition ambitions,” read a Federal Trade Commission complaint against Google, filed on …"
    }
   }
  },
@@ -8775,6 +9612,21 @@
     "amount": "",
     "detail": "AI accelerator",
     "quote": "That is the proposition behind the LQ50 from Chinese semiconductor company Houmo AI."
+   }
+  }
+ },
+ "be33dd370d984b0f": {
+  "subject": "event:settles-with-ftc-gives-schools-and-families-more-control-over-gemini-for-kids",
+  "relation": "AFFECTS",
+  "object": "group:families",
+  "sources": {
+   "bb1429515c277ff4": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "In a blogpost announcing the FTC settlement, Google said it was “giving schools and family more control”."
    }
   }
  },
@@ -9356,6 +10208,21 @@
    }
   }
  },
+ "cb90d2d17e905ab7": {
+  "subject": "thing:nvk-driver",
+  "relation": "PRODUCT_OF",
+  "object": "org:mesa",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Here is the 2026 edition at how the latest Nouveau and Mesa NVK driver performance is looking relative to the NVIDIA R620 driver both on …"
+   }
+  }
+ },
  "cbb99e1007a701be": {
   "subject": "org:megaspeed",
   "relation": "SUPPLIES",
@@ -9416,6 +10283,21 @@
    }
   }
  },
+ "cd7b180bffbf6c07": {
+  "subject": "thing:high-na-euv-scanner",
+  "relation": "PRODUCT_OF",
+  "object": "org:asml",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "ASML's EUV lithography tool",
+    "quote": "This month, Samsung Electronics, imec, and ASML demonstrated complex curvilinear metal interconnects, or wiring that can bend, instead of running only using straight lines (commonly …"
+   }
+  }
+ },
  "cd87897a2a48ea85": {
   "subject": "event:ai-driven-surge-in-software-security-flaws",
   "relation": "AFFECTS",
@@ -9428,6 +10310,21 @@
     "amount": "",
     "detail": "",
     "quote": "As the Journal notes, nearly 19,000 security flaws have been identified so far this month alone, up from about 5,400 a year earlier, according to …"
+   }
+  }
+ },
+ "cedd87b52db41c85": {
+  "subject": "org:xcel-energy",
+  "relation": "BUILDS_IN",
+  "object": "place:south-dakota",
+  "sources": {
+   "9213b468dfc689bf": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "operates",
+    "quote": "The company did not disclose the service area of the 4.4GW data center, but it operates in Colorado, Michigan, Minnesota, New Mexico, North Dakota, South …"
    }
   }
  },
@@ -9596,6 +10493,21 @@
    }
   }
  },
+ "d266f56e70c7a85f": {
+  "subject": "thing:clearwater-forest",
+  "relation": "PRODUCT_OF",
+  "object": "org:intel",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "For example, Intel inserted Centura Sculpta into its 20A flow, and that tool is busy producing Panther Lake, Wildcat Lake, Nova Lake, and Clearwater Forest …"
+   }
+  }
+ },
  "d2ecf3bf81a48b26": {
   "subject": "org:hpe",
   "relation": "USES",
@@ -9692,6 +10604,21 @@
     "amount": "",
     "detail": "model",
     "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
+   }
+  }
+ },
+ "d526ad944ff7c9ba": {
+  "subject": "org:intel",
+  "relation": "LAUNCHES",
+  "object": "thing:wildcat-lake",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "processor",
+    "quote": "For example, Intel inserted Centura Sculpta into its 20A flow, and that tool is busy producing Panther Lake, Wildcat Lake, Nova Lake, and Clearwater Forest …"
    }
   }
  },
@@ -10056,6 +10983,21 @@
    }
   }
  },
+ "dbe4c395adad461e": {
+  "subject": "event:files-complaint-against-google-over-ai-for-kids",
+  "relation": "AFFECTS",
+  "object": "org:google",
+  "sources": {
+   "bb1429515c277ff4": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": "2026-12-16",
+    "amount": "",
+    "detail": "",
+    "quote": "“Google’s employees characterized consent as a ‘speed bump’ that would slow its user acquisition ambitions,” read a Federal Trade Commission complaint against Google, filed on …"
+   }
+  }
+ },
  "dbf7c9cd38e7b1bf": {
   "subject": "thing:gemini-neon",
   "relation": "PRODUCT_OF",
@@ -10083,6 +11025,21 @@
     "amount": "",
     "detail": "",
     "quote": "Memory chip developer Kioxia Corporation has announced it has been awarded funding from the Japan Aerospace Exploration Agency (JAXA) for a project to develop and …"
+   }
+  }
+ },
+ "dc2d940c6c2f8237": {
+  "subject": "org:anthropic",
+  "relation": "SUPPLIES",
+  "object": "org:nasdaq",
+  "sources": {
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "stock exchange listing",
+    "quote": "Nov. 19: Anthropic goes public on Wall Street"
    }
   }
  },
@@ -10135,6 +11092,14 @@
     "day": null,
     "amount": "",
     "detail": "AI model",
+    "quote": "The same month, OpenAI said it was restricting the release of its GPT-5.6 series at the request of the Trump administration."
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
     "quote": "The same month, OpenAI said it was restricting the release of its GPT-5.6 series at the request of the Trump administration."
    }
   }
@@ -10225,6 +11190,14 @@
     "day": "2026-09-08",
     "amount": "",
     "detail": "consumer AI agent",
+    "quote": "Sept. 8: Meta launches Muse as consumer AI agents gain popularity"
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": "2026-09-08",
+    "amount": "",
+    "detail": "consumer AI agents",
     "quote": "Sept. 8: Meta launches Muse as consumer AI agents gain popularity"
    }
   }
@@ -10454,6 +11427,21 @@
    }
   }
  },
+ "e3c13e76159eff1f": {
+  "subject": "org:samsung",
+  "relation": "ANNOUNCES",
+  "object": "event:demonstrates-curvilinear-interconnects-with-high-na-euv",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "This month, Samsung Electronics, imec, and ASML demonstrated complex curvilinear metal interconnects, or wiring that can bend, instead of running only using straight lines (commonly …"
+   }
+  }
+ },
  "e3e28dd9deaee925": {
   "subject": "org:meta",
   "relation": "USES",
@@ -10466,6 +11454,36 @@
     "amount": "",
     "detail": "up to 6GW",
     "quote": "agreement with AMD for the deployment of up to 6GW-worth of AMD Instinct GPUs"
+   }
+  }
+ },
+ "e43a148ddfbc0190": {
+  "subject": "org:federal-trade-commission",
+  "relation": "REGULATES",
+  "object": "org:google",
+  "sources": {
+   "bb1429515c277ff4": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": "2026-12-16",
+    "amount": "",
+    "detail": "complaint and settlement agreement",
+    "quote": "“Google’s employees characterized consent as a ‘speed bump’ that would slow its user acquisition ambitions,” read a Federal Trade Commission complaint against Google, filed on …"
+   }
+  }
+ },
+ "e44775833dd7fe86": {
+  "subject": "org:openai",
+  "relation": "ANNOUNCES",
+  "object": "event:reports-13-5b-operating-loss-in-quarter",
+  "sources": {
+   "8e5d8bd250222f91": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": "2026-12-28",
+    "amount": "",
+    "detail": "",
+    "quote": "OpenAI lost $13.5 billion at the operating level in a single quarter."
    }
   }
  },
@@ -10526,6 +11544,21 @@
     "amount": "",
     "detail": "governor",
     "quote": "Jeff Landry."
+   }
+  }
+ },
+ "e6f0e18bb48aec57": {
+  "subject": "org:xcel-energy",
+  "relation": "BUILDS_IN",
+  "object": "place:texas",
+  "sources": {
+   "9213b468dfc689bf": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "operates",
+    "quote": "The company did not disclose the service area of the 4.4GW data center, but it operates in Colorado, Michigan, Minnesota, New Mexico, North Dakota, South …"
    }
   }
  },
@@ -10609,6 +11642,22 @@
     "amount": "",
     "detail": "",
     "quote": "Sept. 8: Meta launches Muse as consumer AI agents gain popularity"
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Sept. 8: Meta launches Muse as consumer AI agents gain popularity"
+   },
+   "4e3792982a6543fb": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "easy‑to‑use tool",
+    "quote": "AI agents are becoming more popular with the average person, especially with the arrival of easy-to-use tools like OpenAI’s Dots, Meta’s Muse, and Grok, which …"
    }
   }
  },
@@ -10699,6 +11748,14 @@
     "amount": "",
     "detail": "AI model",
     "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Claude Mythos 5 is Anthropic's model",
+    "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
    }
   }
  },
@@ -10729,6 +11786,21 @@
     "amount": "",
     "detail": "",
     "quote": "will see the AI company using up to 1 million Google TPUs"
+   }
+  }
+ },
+ "eba88141dfc3f4b4": {
+  "subject": "org:xcel-energy",
+  "relation": "BUILDS_IN",
+  "object": "place:minnesota",
+  "sources": {
+   "9213b468dfc689bf": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "operates",
+    "quote": "The company did not disclose the service area of the 4.4GW data center, but it operates in Colorado, Michigan, Minnesota, New Mexico, North Dakota, South …"
    }
   }
  },
@@ -10957,6 +12029,21 @@
    }
   }
  },
+ "f0c62d5b2e5990f2": {
+  "subject": "thing:geforce-rtx-4080",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The NVIDIA GeForce RTX 4080 and GeForce RTX 5080 graphics cards were tested for this Nouveau vs. NVIDIA Linux driver comparison."
+   }
+  }
+ },
  "f11ed9bfae84c4fd": {
   "subject": "org:openrouter",
   "relation": "USES",
@@ -11062,6 +12149,21 @@
    }
   }
  },
+ "f2aa6da14676c20c": {
+  "subject": "thing:claude-software",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "0a9da094656c9387": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "used by Anthropic",
+    "quote": "(They weren’t first; an Anthropic researcher announced a proof three weeks earlier, taking a very different route with the company’s Claude software, and there’s been …"
+   }
+  }
+ },
  "f2d5aa4540ee328b": {
   "subject": "thing:claude-sonnet-5-5",
   "relation": "PRODUCT_OF",
@@ -11104,6 +12206,21 @@
     "amount": "",
     "detail": "",
     "quote": ""
+   }
+  }
+ },
+ "f48da74e54593c70": {
+  "subject": "place:united-states",
+  "relation": "ANNOUNCES",
+  "object": "event:restricts-access-to-powerful-ai-models",
+  "sources": {
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": "2027-06-12",
+    "amount": "",
+    "detail": "",
+    "quote": "June 12: The US government restricts access to powerful AI models"
    }
   }
  },
@@ -11175,6 +12292,14 @@
     "amount": "",
     "detail": "CEO",
     "quote": "Nov. 22: Jensen Huang makes a comeback at Nvidia"
+   },
+   "733e4b6d3697b74e": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "CEO comeback",
+    "quote": "Nov. 22: Jensen Huang makes a comeback at Nvidia"
    }
   }
  },
@@ -11235,6 +12360,21 @@
     "amount": "",
     "detail": "CEO",
     "quote": "\"As demand for AI computing, cloud services and secure digital infrastructure accelerates, we must take an integrated approach to energy and digital infrastructure development,\" added …"
+   }
+  }
+ },
+ "f63460a0fc5db66a": {
+  "subject": "thing:nova-rust-kernel-driver",
+  "relation": "PRODUCT_OF",
+  "object": "org:nova-rust",
+  "sources": {
+   "981dcb32af4c8937": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "This is just a Nouveau vs. NVIDIA R620 comparison with the Nova Rust kernel driver still being brought-up and not yet usable for end-users."
    }
   }
  },
@@ -11649,6 +12789,36 @@
     "amount": "",
     "detail": "connects with AgentCard address and key",
     "quote": "Tencent Cloud AI Gateway registers each agent once: agents following the A2A protocol supply their endpoint and parameters and the gateway publishes an AgentCard automatically, …"
+   }
+  }
+ },
+ "fdae72fab4d405c3": {
+  "subject": "org:samsung",
+  "relation": "USES",
+  "object": "thing:high-na-euv-scanner",
+  "sources": {
+   "1d44e7424a490a4f": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "used for printing curvilinear interconnects",
+    "quote": "This month, Samsung Electronics, imec, and ASML demonstrated complex curvilinear metal interconnects, or wiring that can bend, instead of running only using straight lines (commonly …"
+   }
+  }
+ },
+ "fe0443c9c9ec997c": {
+  "subject": "org:google",
+  "relation": "LAUNCHES",
+  "object": "thing:gemini",
+  "sources": {
+   "bb1429515c277ff4": {
+    "published": "2026-12-31",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "fast‑track launch for kids under 13",
+    "quote": "Executives would allegedly go on to fast-track the launch of a version of Gemini for kids under 13, in some cases explicitly denying employees’ attempts …"
    }
   }
  },

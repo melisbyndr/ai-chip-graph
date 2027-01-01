@@ -37,6 +37,12 @@
   "published": "2026-04-10",
   "reader": "claude-opus-5-6"
  },
+ "0a9da094656c9387": {
+  "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+  "title": "AI is coming up with math that even experts find strange",
+  "publisher": "TechCrunch",
+  "published": "2026-12-31"
+ },
  "0bea91639f90bd10": {
   "url": "https://www.tomshardware.com/tech-industry/cyber-security/120-year-old-xeroxs-shares-rocket-110-percent-as-printed-documents-expected-to-protect-against-ai-powered-cyberattacks-investors-turn-to-offline-paper-and-kodaks-500-year-microfilm-as-digital-security-hedges",
   "title": "120-year-old Xerox's shares rocket 110% as printed documents expected to protect against AI-powered cyberattacks",
@@ -106,6 +112,12 @@
   "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
   "publisher": "npr.org",
   "published": "2026-12-26"
+ },
+ "1d44e7424a490a4f": {
+  "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+  "title": "High-NA EUV unlocks curved chip interconnects that improve chip frequencies",
+  "publisher": "Tom's Hardware Chips",
+  "published": "2026-12-31"
  },
  "20ffc8394e1413d4": {
   "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
@@ -183,6 +195,12 @@
   "publisher": "TechCrunch",
   "published": "2026-05-01",
   "reader": "claude-opus-5-6"
+ },
+ "2e1d2af3602328b6": {
+  "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
+  "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+  "publisher": "Ars Technica",
+  "published": "2027-01-01"
  },
  "2f7abd088fe66e28": {
   "url": "https://techcrunch.com/2026/11/04/meta-acquires-ai-coding-startup-conductor",
@@ -322,6 +340,12 @@
   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
   "publisher": "OpenAI",
   "published": "2026-12-22"
+ },
+ "4e3792982a6543fb": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/auto-dealers-face-relentless-ai-negotiators-cutting-potential-upsells-and-revenue-would-be-customers-use-ai-agents-to-get-the-best-out-the-door-price",
+  "title": "Car buyers deploy AI agents to out-negotiate car dealerships, cutting potential upsells and revenue — dealers fight back with bot-detection software",
+  "publisher": "Tom's Hardware",
+  "published": "2027-01-01"
  },
  "4f1aef74b07c6bb7": {
   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/donald-trump-says-he-wont-sign-or-veto-new-ai-chip-restrictions-on-china-but-its-set-to-become-law-anyway-bundled-ai-legislation-will-pass-in-2027-with-veto-proof-majority",
@@ -537,6 +561,18 @@
   "published": "2026-07-22",
   "reader": "claude-opus-5-6"
  },
+ "733e4b6d3697b74e": {
+  "url": "http://www.greenevillesun.com/business/ap_business/ai-s-turbulent-2026-rogue-agents-an-intensifying-us-china-tech-race-and-nvidia-s/article_28154e9e-50a4-50a4-a908-3084cf3ba033.html",
+  "title": "AI turbulent 2026 : Rogue agents , an intensifying US - China tech race and Nvidia scandal | AP Business",
+  "publisher": "greenevillesun.com",
+  "published": "2027-01-01"
+ },
+ "739a2bee42024203": {
+  "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+  "title": "Meet the new tech laws of 2027",
+  "publisher": "The Verge",
+  "published": "2027-01-01"
+ },
  "73c102af9ecdce16": {
   "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
   "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
@@ -678,6 +714,12 @@
   "publisher": "Ars Technica",
   "published": "2026-12-23"
  },
+ "8e5d8bd250222f91": {
+  "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public",
+  "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+  "publisher": "247wallst.com",
+  "published": "2026-12-31"
+ },
  "8ef4cde11d8b530b": {
   "url": "https://www.datacenterdynamics.com/en/news/out-now-the-end-of-year-supplement-2026",
   "title": "Out now: The End of Year Supplement 2026",
@@ -697,12 +739,24 @@
   "publisher": "The Verge",
   "published": "2026-12-30"
  },
+ "9213b468dfc689bf": {
+  "url": "https://www.datacenterdynamics.com/en/news/xcel-energy-enters-into-20-year-44gw-hyperscale-data-center-energy-deal",
+  "title": "Xcel Energy enters into 20-year, 4.4GW hyperscale data center energy deal",
+  "publisher": "Data Center Dynamics",
+  "published": "2026-12-31"
+ },
  "96003a95fd488511": {
   "url": "https://www.cnbc.com/2026/11/08/anthropic-generator-deal-ai-data-centers.html",
   "title": "Anthropic secures $3.4 billion generator deal for AI data centers, FT reports",
   "publisher": "CNBC",
   "published": "2026-11-08",
   "reader": "claude-opus-5-6"
+ },
+ "981dcb32af4c8937": {
+  "url": "https://www.phoronix.com/review/nvidia-nouveau-eoy2026",
+  "title": "Open-source Nvidia drivers reach 60% of proprietary driver performance",
+  "publisher": "phoronix.com",
+  "published": "2026-12-31"
  },
  "9939ccf573644ccd": {
   "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70487228-tencent-cloud-ai-gateway-unveils-new-version-to-govern-ai-calls-through-a-single-entry-point-008.htm",
@@ -895,6 +949,12 @@
   "published": "2026-11-09",
   "reader": "claude-opus-5-6"
  },
+ "bb1429515c277ff4": {
+  "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+  "title": "Google treated consent as a 'speed bump' in the AI race – a $1B miscalculation",
+  "publisher": "theguardian.com",
+  "published": "2026-12-31"
+ },
  "bc88c15abc79d81e": {
   "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report",
   "title": "Megaspeed to face criminal charges in Singapore - report",
@@ -931,6 +991,12 @@
   "title": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
   "publisher": "Tom's Hardware",
   "published": "2026-12-30"
+ },
+ "cc0d6c458e6325b5": {
+  "url": "https://www.nerfcheck.com",
+  "title": "Gemini Neon Nerfed",
+  "publisher": "nerfcheck.com",
+  "published": "2027-01-01"
  },
  "d17de365533d5f75": {
   "url": "https://www.tomshardware.com/tech-industry/semiconductors/huaweis-patent-suggests-a-sanctions-swerving-path-to-1-4nm-class-chip-interconnects-without-euv-even-dry-duv-scanners-could-theoretically-do-the-job-though-overlay-limits-and-yields-loom-large",
@@ -1066,6 +1132,12 @@
   "publisher": "coldwar2.org",
   "published": "2026-12-24"
  },
+ "ef678fdad3291141": {
+  "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
+  "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
+  "publisher": "businessinsider.com",
+  "published": "2027-01-01"
+ },
  "ef8ec742d78d6dd3": {
   "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever",
   "title": "2026 was the year that AI changed security forever",
@@ -1115,6 +1187,12 @@
   "title": "AI-powered traffic lights cause gridlock in Montréal suburb during holiday shopping rush — city officials claim traffic volume overwhelmed system undergoing pilot program",
   "publisher": "Tom's Hardware",
   "published": "2026-12-28"
+ },
+ "f942c08beab53cdd": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/user-details-conning-ai-spambots-out-of-about-usd960-in-crypto-after-posing-as-their-admin-bot-said-no-three-times-before-leaking-its-login-key-and-later-thanked-the-thief",
+  "title": "User details conning AI spambots out of about $960 in crypto after posing as their admin — bot said no three times before leaking its login key and later thanked the thief",
+  "publisher": "Tom's Hardware",
+  "published": "2027-01-01"
  },
  "fa4fe6f1d0157298": {
   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models",

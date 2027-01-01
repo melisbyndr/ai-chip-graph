@@ -22,12 +22,21 @@
   "qid": "Q116758847"
  },
  "company|Apollo Research": null,
+ "company|Applied Materials": {
+  "description": "American company",
+  "qid": "Q621610"
+ },
  "company|Arena Private Wealth": null,
  "company|Axelspace Corporation": {
   "description": "Japanese space technologies company",
   "qid": "Q24876408"
  },
  "company|BBVA": null,
+ "company|BMW of Bridgewater": null,
+ "company|Broadcom": {
+  "description": "A subsidiary of Broadcom Inc.",
+  "qid": "Q555925"
+ },
  "company|CIX": null,
  "company|Cantor Fitzgerald": null,
  "company|Cerebras": {
@@ -58,6 +67,7 @@
   "description": "Chinese artificial intelligence company",
   "qid": "Q131577453"
  },
+ "company|DriveCentric": null,
  "company|Endeavor Energy": null,
  "company|Entergy": {
   "description": "American energy company",
@@ -146,6 +156,7 @@
   "qid": "Q142577048"
  },
  "company|Megaspeed": null,
+ "company|Mesa": null,
  "company|Meta": null,
  "company|Micron": null,
  "company|Millennium": null,
@@ -156,6 +167,7 @@
  },
  "company|Mistral.ai": null,
  "company|Moonshot": null,
+ "company|Nova Rust": null,
  "company|Nvidia": {
   "description": "American multinational technology company",
   "qid": "Q182477"
@@ -189,6 +201,10 @@
   "description": "Japanese publishing company",
   "qid": "Q1058813"
  },
+ "company|Sift": {
+  "description": "Italian railway company",
+  "qid": "Q17636721"
+ },
  "company|Silk Compute": null,
  "company|Space BD Inc.": null,
  "company|SpaceX": {
@@ -199,6 +215,10 @@
  "company|Spellbook": {
   "description": "Canadian legal AI software company",
   "qid": "Q142107843"
+ },
+ "company|Tesla": {
+  "description": "American automotive and clean energy company",
+  "qid": "Q478214"
  },
  "company|Thelio": null,
  "company|Thelio Astra": null,
@@ -219,6 +239,10 @@
  "company|Vistra": {
   "description": "US electricity company",
   "qid": "Q104158381"
+ },
+ "company|Xcel Energy": {
+  "description": "American utilities company",
+  "qid": "Q1486956"
  },
  "company|Xerox": {
   "description": "American document management corporation",
@@ -247,6 +271,7 @@
   "description": "French research organisation",
   "qid": "Q280413"
  },
+ "organization|California AI Transparency Act": null,
  "organization|Catalina Sky Survey": null,
  "organization|Daloopa": null,
  "organization|Department of Transportation and Development": null,
@@ -325,6 +350,10 @@
   "description": "cultural region, ancient civilization, and nation in East Asia; mostly refers to the People's Republic of China in political situation and rarely refers to the Republic of China",
   "qid": "Q29520"
  },
+ "place|Colorado": {
+  "description": "state of the United States of America",
+  "qid": "Q1261"
+ },
  "place|Data centers in Northern Virginia": null,
  "place|Gabon": {
   "description": "country on the Atlantic coast of Central Africa",
@@ -343,13 +372,37 @@
   "description": "country in Southeast Asia",
   "qid": "Q833"
  },
+ "place|Michigan": {
+  "description": "state of the United States of America",
+  "qid": "Q1166"
+ },
+ "place|Minnesota": {
+  "description": "state of the United States of America",
+  "qid": "Q1527"
+ },
+ "place|New Mexico": {
+  "description": "state of the United States of America",
+  "qid": "Q1522"
+ },
+ "place|North Dakota": {
+  "description": "state of the United States of America",
+  "qid": "Q1207"
+ },
  "place|Singapore": {
   "description": "sovereign island country and city-state in maritime Southeast Asia",
   "qid": "Q334"
  },
+ "place|South Dakota": {
+  "description": "state of the United States of America",
+  "qid": "Q1211"
+ },
  "place|Southeast Asia": {
   "description": "south-eastern region of Asia",
   "qid": "Q11708"
+ },
+ "place|Texas": {
+  "description": "state of the United States of America",
+  "qid": "Q1439"
  },
  "place|Tokyo": {
   "description": "capital and largest city of Japan",
@@ -362,6 +415,10 @@
  "place|Washington DC": {
   "description": "capital city of the United States of America",
   "qid": "Q61"
+ },
+ "place|Wisconsin": {
+  "description": "state of the United States of America",
+  "qid": "Q1537"
  },
  "place|data centers outside the United States": null
 }
