@@ -232,6 +232,21 @@
    }
   }
  },
+ "061401b4ae6725fc": {
+  "subject": "thing:claude-api",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "c25e8fdbe08397e0": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "API interface",
+    "quote": "What's more, the company said that chat titles weren't shared with other aspects of its services, specifically noting the info wasn't shared with Claude API, …"
+   }
+  }
+ },
  "06d9ff9f06b0dad2": {
   "subject": "thing:woled-display",
   "relation": "PRODUCT_OF",
@@ -305,6 +320,21 @@
     "amount": "",
     "detail": "benchmark for comparison",
     "quote": "The comparison uses SPECrate 2026 int_base, where AMD estimates a score of 1,219 for two EPYC 9746 processors from internal testing, against 1,120 for two …"
+   }
+  }
+ },
+ "07ea89b9f2b76ece": {
+  "subject": "org:fcc",
+  "relation": "REGULATES",
+  "object": "org:starcloud",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": "2026-12-31",
+    "amount": "",
+    "detail": "approved up to 88,000 satellites",
+    "quote": "Starcloud won Federal Communications Commission approval on Thursday for up to 88,000 data-center satellites between 600 and 850 kilometers (373 to 528 miles) up."
    }
   }
  },
@@ -395,6 +425,21 @@
     "amount": "",
     "detail": "Anthropic uses Claudish language in agent logs",
     "quote": "- Their logs are filled with made-up terms written in dense \"Claudish,\" making it difficult for both external auditor METR and Anthropic itself to understand …"
+   }
+  }
+ },
+ "0a6e4b31e449f7a6": {
+  "subject": "thing:skydive",
+  "relation": "PRODUCT_OF",
+  "object": "org:anything",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI agent‑building platform",
+    "quote": "Vibe-coding startup Anything announced in December 2026 that it would discontinue its AI-powered app builder, just over a year after raising $11 million at a …"
    }
   }
  },
@@ -493,6 +538,21 @@
     "amount": "",
     "detail": "operates",
     "quote": "The company did not disclose the service area of the 4.4GW data center, but it operates in Colorado, Michigan, Minnesota, New Mexico, North Dakota, South …"
+   }
+  }
+ },
+ "0caaa4f739022f96": {
+  "subject": "thing:starcloud-orbital-data-center-fleet",
+  "relation": "PRODUCT_OF",
+  "object": "org:starcloud",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "approved fleet",
+    "quote": "FCC Clears Starcloud Orbital Data Center Fleet Where Dead Satellites Can Linger 16 Years"
    }
   }
  },
@@ -659,6 +719,21 @@
     "amount": "",
     "detail": "Fable 5 is Anthropic's model",
     "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
+   }
+  }
+ },
+ "0fb1186247bb4c71": {
+  "subject": "thing:claude-ai-ecosystem",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "3b150ceda9b2beb2": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI ecosystem",
+    "quote": "For those looking to make the most out of using AI models, many flocked to Anthropic's Claude AI ecosystem: boasting some of the most powerful …"
    }
   }
  },
@@ -854,6 +929,21 @@
     "amount": "",
     "detail": "export controls to crack down on Chinese chip smuggling",
     "quote": "After the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the …"
+   }
+  }
+ },
+ "11efa4ad83084554": {
+  "subject": "org:replit",
+  "relation": "COMPETES_WITH",
+  "object": "org:rocket",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The Indian vibe-coding startup Rocket, which competed with Lovable and Replit, announced in November 2026 that it would shut down at the end of December …"
    }
   }
  },
@@ -1112,6 +1202,21 @@
    }
   }
  },
+ "1753bb077c9c2091": {
+  "subject": "org:fcc",
+  "relation": "REGULATES",
+  "object": "thing:starcloud-orbital-data-center-fleet",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "clears fleet of up to 88,000 satellites",
+    "quote": "FCC Clears Starcloud Orbital Data Center Fleet Where Dead Satellites Can Linger 16 Years"
+   }
+  }
+ },
  "1763cf154f006ef5": {
   "subject": "org:hpe",
   "relation": "SUPPLIES",
@@ -1200,6 +1305,14 @@
     "amount": "",
     "detail": "desktop app",
     "quote": "The situation \"affected users who accessed Claude on the web or Claude Desktop from June 2024 to December 2026,\" it said."
+   },
+   "c25e8fdbe08397e0": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "desktop client",
+    "quote": "What's more, the company said that chat titles weren't shared with other aspects of its services, specifically noting the info wasn't shared with Claude API, …"
    }
   }
  },
@@ -1338,6 +1451,21 @@
    }
   }
  },
+ "1bc453995c718827": {
+  "subject": "org:plaud",
+  "relation": "USES",
+  "object": "org:aws",
+  "sources": {
+   "866a936d2cbc0478": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AWS cloud storage",
+    "quote": "Our independent cybersecurity experts have also confirmed that the unauthorized access to our AWS cloud storage has been remediated."
+   }
+  }
+ },
  "1c26e4a6181629b4": {
   "subject": "event:removes-camera-coach-from-pixel-10-and-11",
   "relation": "AFFECTS",
@@ -1395,6 +1523,14 @@
     "amount": "",
     "detail": "AI tool",
     "quote": "The data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and …"
+   },
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "One of the more recent examples was its attempt to turn ChatGPT into a broader “super app."
    }
   }
  },
@@ -1425,6 +1561,21 @@
     "amount": "",
     "detail": "",
     "quote": "Other tech-related new words shortlisted by Sanseido this year include: Fijikaru AI, a parallel of the English language Physical AI, and; Tokuryū which describes organized …"
+   }
+  }
+ },
+ "1cde4aaafe0da26e": {
+  "subject": "thing:odysseus",
+  "relation": "USES",
+  "object": "thing:ajax",
+  "sources": {
+   "9edd35726c1573c3": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "runs inside app",
+    "quote": "Ajax, which he credits “99.99%” to the Qwen team, is designed to work inside Odysseus, his free AI app that you can host yourself."
    }
   }
  },
@@ -1925,6 +2076,36 @@
    }
   }
  },
+ "282612fdb36faffc": {
+  "subject": "org:anthropic",
+  "relation": "ANNOUNCES",
+  "object": "event:change-to-zero-data-retention-rules-for-enterprises",
+  "sources": {
+   "3b150ceda9b2beb2": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": "2026-12-21",
+    "amount": "",
+    "detail": "",
+    "quote": "Now, Anthropic is also changing the rules around how ZDR works for enterprises."
+   }
+  }
+ },
+ "28319cbabe240c28": {
+  "subject": "thing:soyo-hannam-by-parnas",
+  "relation": "PRODUCT_OF",
+  "object": "org:taewon-ci-d-2",
+  "sources": {
+   "a67efd1b6c1a8843": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "property",
+    "quote": "Taewon’s portfolio includes Soyo Hannam by Parnas (111 units), Park Roche Seoul One (768 units) and Le-El Upper House (222 units), alongside high-end senior residences …"
+   }
+  }
+ },
  "283a3565e95dd590": {
   "subject": "thing:ai-inbox",
   "relation": "PRODUCT_OF",
@@ -1952,6 +2133,21 @@
     "amount": "",
     "detail": "evaluated by ECI benchmark",
     "quote": "Since January 2026, only Google’s Gemma, Alibaba’s Qwen, Thinking Machines’ Inkling Mini, and Meta’s Muse Glimmer have topped the under-40-billion category on the ECI."
+   }
+  }
+ },
+ "29535140b0a7033e": {
+  "subject": "thing:codex",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "access requires Pro 500 plan",
+    "quote": "Access to Ultrafast in Codex and ChatGPT Work requires the new Pro 500 plan at $500 per month, with 25x Plus usage included."
    }
   }
  },
@@ -2083,6 +2279,51 @@
    }
   }
  },
+ "2b52cc49d5a291d8": {
+  "subject": "event:fcc-approves-starcloud-orbital-data-center",
+  "relation": "AFFECTS",
+  "object": "org:starcloud",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": "2026-12-31",
+    "amount": "",
+    "detail": "",
+    "quote": "Starcloud won Federal Communications Commission approval on Thursday for up to 88,000 data-center satellites between 600 and 850 kilometers (373 to 528 miles) up."
+   }
+  }
+ },
+ "2bf0f735692e7b2e": {
+  "subject": "org:musicow",
+  "relation": "PARTNERS_WITH",
+  "object": "org:taewon-ci-d-2",
+  "sources": {
+   "a67efd1b6c1a8843": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "consulting on themed commercial developments",
+    "quote": "Lee is consulting Seo Dae-kyung, CEO of music copyright investment platform Musicow Inc., on themed commercial developments, while exploring partnerships with companies such as Shinsegae …"
+   }
+  }
+ },
+ "2c003f2e71fcf63c": {
+  "subject": "thing:rtx-pro-6000",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "9edd35726c1573c3": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "He trained this on local hardware, a 96GB RTX Pro 6000 for the first part — he was sent a comparable card by Nvidia, but …"
+   }
+  }
+ },
  "2c682c5bc5b11c53": {
   "subject": "org:sift",
   "relation": "SUPPLIES",
@@ -2095,6 +2336,14 @@
     "amount": "",
     "detail": "fraud detection services",
     "quote": "In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud."
+   },
+   "c25e8fdbe08397e0": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "provides fraud‑detection services",
+    "quote": "In a Claude support article, Anthropic said it \"recently discovered\" that chat, project and artifact titles were \"unintentionally\" sent to Sift, a vendor that it …"
    }
   }
  },
@@ -2178,6 +2427,21 @@
     "amount": "",
     "detail": "non-public access to models",
     "quote": "In the past year or two, before the high-profile hacks, some of them had convinced labs like OpenAI and Anthropic to grant them non-public access …"
+   }
+  }
+ },
+ "2e66a38d36047c70": {
+  "subject": "org:starcloud",
+  "relation": "BUILDS_IN",
+  "object": "place:redmond",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "based in",
+    "quote": "Starcloud, based in Redmond, Washington, told the agency in its application that energy buildout on the ground has not kept pace with demand for artificial …"
    }
   }
  },
@@ -3039,6 +3303,21 @@
    }
   }
  },
+ "401066134862f066": {
+  "subject": "org:google",
+  "relation": "LAUNCHES",
+  "object": "thing:gemini-4-argon",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "most powerful AI model",
+    "quote": "Gemini 4 Argon, announced Wednesday, can generate one million tokens in a single response."
+   }
+  }
+ },
  "408fb624fd30d990": {
   "subject": "thing:neutrino-2",
   "relation": "USES",
@@ -3096,6 +3375,21 @@
     "amount": "",
     "detail": "information security chief",
     "quote": "The firm experienced a \"cyber intrusion\" on 24 and 25 December into a digital testing environment hosting its Gemini models, Google's Vice President of Security …"
+   }
+  }
+ },
+ "421e58200226da92": {
+  "subject": "thing:rtx-4090-d-cards",
+  "relation": "PRODUCT_OF",
+  "object": "org:nvidia",
+  "sources": {
+   "9edd35726c1573c3": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "He trained this on local hardware, a 96GB RTX Pro 6000 for the first part — he was sent a comparable card by Nvidia, but …"
    }
   }
  },
@@ -3299,6 +3593,21 @@
     "amount": "",
     "detail": "",
     "quote": "Cloud computing firm Megaspeed, which has been accused of helping to supply banned Nvidia GPUs to Chinese companies, is reportedly set to face criminal charges …"
+   }
+  }
+ },
+ "4596f47da7865250": {
+  "subject": "thing:gpt-6-astra",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "On the same day, OpenAI launched two things: GPT-6.1 Sol, a model that nearly matches its flagship GPT-6 Astra on agentic coding, computer use, and …"
    }
   }
  },
@@ -3532,6 +3841,21 @@
     "amount": "",
     "detail": "financial news source",
     "quote": "We’re expanding the financial data built into ChatGPT for Financial Services with two new datasets, alongside data from Daloopa, PitchBook Data Essential Feed, LSEG News, …"
+   }
+  }
+ },
+ "4933aace0d5b15c6": {
+  "subject": "thing:operator",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The company did the same thing with Operator, an AI agent that could browse the web and complete tasks on a user’s behalf, and OpenAI …"
    }
   }
  },
@@ -3850,6 +4174,21 @@
    }
   }
  },
+ "50d76292e339a716": {
+  "subject": "thing:qwen3-5-9b",
+  "relation": "PRODUCT_OF",
+  "object": "org:alibaba",
+  "sources": {
+   "9edd35726c1573c3": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "In this case, the base is Alibaba’s Qwen3.5-9B, which has 9 billion parameters, or trained values."
+   }
+  }
+ },
  "513608adbcddde55": {
   "subject": "org:meta",
   "relation": "USES",
@@ -3877,6 +4216,22 @@
     "amount": "",
     "detail": "sent user data to Sift for fraud detection",
     "quote": "In an email to some users, Anthropic said it \"unintentionally\" sent data to Sift, a vendor it uses to detect fake accounts and fraud."
+   },
+   "c25e8fdbe08397e0": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "uses Sift for fraud detection",
+    "quote": "In a Claude support article, Anthropic said it \"recently discovered\" that chat, project and artifact titles were \"unintentionally\" sent to Sift, a vendor that it …"
+   },
+   "84992e71ae9fb144": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "uses fraud prevention platform",
+    "quote": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years."
    }
   }
  },
@@ -4323,6 +4678,21 @@
    }
   }
  },
+ "58287cfd4aed83b7": {
+  "subject": "thing:starmind-system",
+  "relation": "PRODUCT_OF",
+  "object": "org:spacex",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The approval is the agency's second for an orbital data center, following its November grant for SpaceX's Starmind system of up to 1 million satellites."
+   }
+  }
+ },
  "58785c5cc42f34b0": {
   "subject": "org:megaport",
   "relation": "PARTNERS_WITH",
@@ -4365,6 +4735,21 @@
     "amount": "",
     "detail": "model",
     "quote": "When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems."
+   }
+  }
+ },
+ "59a045bc478c94ea": {
+  "subject": "person:lee-jung-suk",
+  "relation": "LEADS",
+  "object": "org:taewon-ci-d",
+  "sources": {
+   "a67efd1b6c1a8843": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "CEO",
+    "quote": "It’s just that too many players have operated passively without genuine passion, trading armchair theories instead of execution,” said Taewon CI&D CEO Lee Jung-suk in …"
    }
   }
  },
@@ -4493,6 +4878,21 @@
     "amount": "",
     "detail": "",
     "quote": "I was thinking about that article a lot when, on December 20th, OpenAI released a slightly vague article talking about how they had “identified an …"
+   }
+  }
+ },
+ "5b9414bafdfd3eaa": {
+  "subject": "thing:dall-e-gpt",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The company did the same thing with Operator, an AI agent that could browse the web and complete tasks on a user’s behalf, and OpenAI …"
    }
   }
  },
@@ -4811,6 +5211,21 @@
    }
   }
  },
+ "6274ce8e5fa8724c": {
+  "subject": "person:vishal-virani",
+  "relation": "LEADS",
+  "object": "org:rocket",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "co‑founder and CEO",
+    "quote": "The decision came after investors backed out of a planned funding round after co-founder and CEO Vishal Virani experienced a serious medical condition."
+   }
+  }
+ },
  "627980ee4eb3a0bb": {
   "subject": "thing:claude-opus-5-6",
   "relation": "USES",
@@ -5044,6 +5459,21 @@
    }
   }
  },
+ "67664c38db90867d": {
+  "subject": "thing:zero-data-retention",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "3b150ceda9b2beb2": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "enterprise policy",
+    "quote": "For starters, only enterprise-level users get something named Zero Data Retention (ZDR), where prompts and completions cannot persist or be trained upon."
+   }
+  }
+ },
  "6780bb4b88fac5ad": {
   "subject": "thing:pixel-11",
   "relation": "PRODUCT_OF",
@@ -5239,6 +5669,21 @@
    }
   }
  },
+ "6ae261b3408b7a41": {
+  "subject": "org:anthropic",
+  "relation": "INVOLVED_IN",
+  "object": "event:unintentionally-shared-user-data-with-fraud-detection-vendor",
+  "sources": {
+   "c25e8fdbe08397e0": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "In a Claude support article, Anthropic said it \"recently discovered\" that chat, project and artifact titles were \"unintentionally\" sent to Sift, a vendor that it …"
+   }
+  }
+ },
  "6b2169d6c3c02a88": {
   "subject": "thing:rtx-3090",
   "relation": "USES",
@@ -5269,6 +5714,21 @@
    }
   }
  },
+ "6b945796181ac28c": {
+  "subject": "org:character-ai",
+  "relation": "INVOLVED_IN",
+  "object": "event:files-for-bankruptcy",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "In October, chatbot platform Character.ai filed for bankruptcy just five years after its founding."
+   }
+  }
+ },
  "6b9acacf87cdac7a": {
   "subject": "org:constellation-energy",
   "relation": "PARTNERS_WITH",
@@ -5296,6 +5756,21 @@
     "amount": "",
     "detail": "Gemini chat by default",
     "quote": "In June 2025, the company notified 1 million school administrators that students would be able to chat with Gemini by default when they used Google’s …"
+   }
+  }
+ },
+ "6bd8f26651872337": {
+  "subject": "thing:chatgpt-work",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "access requires Pro 500 plan",
+    "quote": "Access to Ultrafast in Codex and ChatGPT Work requires the new Pro 500 plan at $500 per month, with 25x Plus usage included."
    }
   }
  },
@@ -5465,6 +5940,21 @@
    }
   }
  },
+ "6e4a59230b5ee1bb": {
+  "subject": "org:plaud",
+  "relation": "INVOLVED_IN",
+  "object": "event:data-breach-accessed-private-recordings",
+  "sources": {
+   "866a936d2cbc0478": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": "2026-12-15",
+    "amount": "",
+    "detail": "",
+    "quote": "On December 15th, the company says it detected a “cybersecurity incident” — one where “certain recordings, transcriptions, and AI summaries belonging to a subset of …"
+   }
+  }
+ },
  "6e7b818440d1058e": {
   "subject": "org:moonshot",
   "relation": "LAUNCHES",
@@ -5492,6 +5982,21 @@
     "amount": "",
     "detail": "update to the financial‑services version of ChatGPT",
     "quote": "Today, we’re building on those advances with an update to ChatGPT for Financial Services."
+   }
+  }
+ },
+ "6ecc132e2bdbec1a": {
+  "subject": "thing:dall-e-2",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The company had already discontinued API access to DALL-E 2 and DALL-E 3 in May."
    }
   }
  },
@@ -5548,6 +6053,21 @@
    }
   }
  },
+ "6ee66dcac9ff6f7c": {
+  "subject": "org:art-media",
+  "relation": "PARTNERS_WITH",
+  "object": "org:taewon-ci-d-2",
+  "sources": {
+   "a67efd1b6c1a8843": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "affiliate for advertising and live commerce",
+    "quote": "Through its affiliate Art Media, Taewon has brought advertising, film production and live commerce under one roof."
+   }
+  }
+ },
  "6f00943d3b8ec237": {
   "subject": "org:nvidia",
   "relation": "PARTNERS_WITH",
@@ -5575,6 +6095,21 @@
     "amount": "",
     "detail": "fraud prevention test",
     "quote": "Anthropic says it ran a fraud prevention test in its Claude Desktop app from December 15 to 27, 2026, and that the code was “broader …"
+   }
+  }
+ },
+ "6ff90e3d3b8f35de": {
+  "subject": "thing:park-roche-seoul-one",
+  "relation": "PRODUCT_OF",
+  "object": "org:taewon-ci-d-2",
+  "sources": {
+   "a67efd1b6c1a8843": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "property",
+    "quote": "Taewon’s portfolio includes Soyo Hannam by Parnas (111 units), Park Roche Seoul One (768 units) and Le-El Upper House (222 units), alongside high-end senior residences …"
    }
   }
  },
@@ -6034,6 +6569,22 @@
     "amount": "",
     "detail": "web version",
     "quote": "\"It also affected Claude Code and Claude Duet on the web and in Claude Desktop, for parts of 2026."
+   },
+   "c25e8fdbe08397e0": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "code‑generation tool",
+    "quote": "What's more, the company said that chat titles weren't shared with other aspects of its services, specifically noting the info wasn't shared with Claude API, …"
+   },
+   "84992e71ae9fb144": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "desktop version",
+    "quote": "It affected Claude Code on desktop and Claude Duet on the web and on the desktop app for parts of 2026 as well."
    }
   }
  },
@@ -6072,6 +6623,14 @@
     "amount": "",
     "detail": "CEO",
     "quote": "OpenAI CEO Sam Altman and Elon Musk quickly endorsed the call."
+   },
+   "9edd35726c1573c3": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "CEO",
+    "quote": "During the process, he says OpenAI banned him at least a dozen more times, and, in response to comments made by CEO Sam Altman about …"
    }
   }
  },
@@ -6180,6 +6739,21 @@
    }
   }
  },
+ "7b74b124e47bde7f": {
+  "subject": "thing:google-opal",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google Opal"
+   }
+  }
+ },
  "7ba65f62c316c12d": {
   "subject": "group:ai-companies",
   "relation": "PARTNERS_WITH",
@@ -6240,6 +6814,21 @@
    }
   }
  },
+ "7c41ca8ae289fa45": {
+  "subject": "org:national-science-foundation",
+  "relation": "PARTNERS_WITH",
+  "object": "org:starcloud",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "coordination on infrared effects",
+    "quote": "The bureau added no astronomy conditions, accepting Starcloud's commitments to coordinate with astronomers and the National Science Foundation and to reduce infrared effects where feasible."
+   }
+  }
+ },
  "7c46838412ada1fd": {
   "subject": "org:samsung",
   "relation": "COMPETES_WITH",
@@ -6270,6 +6859,21 @@
    }
   }
  },
+ "7c6acad9182c170e": {
+  "subject": "group:heretic-eval-bench",
+  "relation": "USES",
+  "object": "thing:ajax",
+  "sources": {
+   "9edd35726c1573c3": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "tested versions",
+    "quote": "The only limit he has intended to keep is one that prevents the model from being used to harm others, or to help one harm …"
+   }
+  }
+ },
  "7c8ac52d6b08a20a": {
   "subject": "thing:beaver-valley-nuclear-power-plant",
   "relation": "PRODUCT_OF",
@@ -6282,6 +6886,21 @@
     "amount": "",
     "detail": "",
     "quote": "Earlier this week, Amazon signed a 20-year Power Purchase Agreement (PPA) with Vistra for 1.872GW of capacity from its existing Beaver Valley nuclear power plant …"
+   }
+  }
+ },
+ "7cc55c017239de9e": {
+  "subject": "thing:gemini-4-argon",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Gemini 4 Argon, announced Wednesday, can generate one million tokens in a single response."
    }
   }
  },
@@ -6507,6 +7126,14 @@
     "amount": "",
     "detail": "",
     "quote": "both DeepSeek V4 Flash and V4 Pro are mixture-of-experts models"
+   },
+   "9edd35726c1573c3": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "First, he used DeepSeek V4 Flash, a larger Chinese model, to work through some practice tasks, teaching Ajax the correct answers."
    }
   }
  },
@@ -6840,6 +7467,21 @@
    }
   }
  },
+ "883c5b5b62b4ca8a": {
+  "subject": "thing:chatgpt-classic",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "On July 9, OpenAI updated the app to combine several experiences, including separate “Chat,” “Codex,” and “Work” modes, while renaming the traditional, familiar version “ChatGPT …"
+   }
+  }
+ },
  "889b26034267356a": {
   "subject": "org:nscale",
   "relation": "BUILDS_IN",
@@ -6923,6 +7565,36 @@
    }
   }
  },
+ "8a31bb80033470c6": {
+  "subject": "thing:dall-e-3",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The company had already discontinued API access to DALL-E 2 and DALL-E 3 in May."
+   }
+  }
+ },
+ "8a74fd2d5481ccd4": {
+  "subject": "thing:deepseek-flash-4-1",
+  "relation": "PRODUCT_OF",
+  "object": "org:deepseek",
+  "sources": {
+   "3b150ceda9b2beb2": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Furthermore, you also get the flexibility to choose what model you want to run, which can range from open-weight titans like DeepSeek Flash 4.1 to …"
+   }
+  }
+ },
  "8a7e92735c122d12": {
   "subject": "event:removes-refusal-behavior-from-models",
   "relation": "AFFECTS",
@@ -6938,6 +7610,21 @@
    }
   }
  },
+ "8aa327fe819e77c3": {
+  "subject": "thing:sol",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "pricing $2 input, $10 output per million tokens",
+    "quote": "OpenAI’s pricing mirrors Google’s almost exactly: $2 input, $10 output per million tokens for Sol, while Ultrafast Astra runs $60 input and $300 output."
+   }
+  }
+ },
  "8aa3582d822871f0": {
   "subject": "thing:carbon",
   "relation": "PRODUCT_OF",
@@ -6950,6 +7637,21 @@
     "amount": "",
     "detail": "Gemini model",
     "quote": "Google also said it’s updating its latest Gemini models, starting with Carbon and Neon, to prevent them from being used to “break widely used cryptographic …"
+   }
+  }
+ },
+ "8ab34eacff611921": {
+  "subject": "org:fcc",
+  "relation": "ANNOUNCES",
+  "object": "event:fcc-approves-starcloud-orbital-data-center",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": "2026-12-31",
+    "amount": "",
+    "detail": "",
+    "quote": "Starcloud won Federal Communications Commission approval on Thursday for up to 88,000 data-center satellites between 600 and 850 kilometers (373 to 528 miles) up."
    }
   }
  },
@@ -7085,6 +7787,21 @@
     "amount": "",
     "detail": "backend model",
     "quote": "Its Model Service layer defines which backend models sit behind the gateway, covering providers including Hunyuan, Tencent Cloud TI-ONE, OpenAI, Anthropic, Gemini, DeepSeek, LLM Service …"
+   }
+  }
+ },
+ "8d57c2b9dc0b6fc7": {
+  "subject": "thing:google-opal",
+  "relation": "USES",
+  "object": "thing:skills-feature",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "incorporated learnings",
+    "quote": "Google discontinued Opal on November 17, 2026, after incorporating what it learned from the experiment into Gemini’s Skills feature."
    }
   }
  },
@@ -7289,6 +8006,14 @@
     "amount": "",
     "detail": "web and desktop",
     "quote": "\"It also affected Claude Code and Claude Duet on the web and in Claude Desktop, for parts of 2026."
+   },
+   "84992e71ae9fb144": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "web version",
+    "quote": "It affected Claude Code on desktop and Claude Duet on the web and on the desktop app for parts of 2026 as well."
    }
   }
  },
@@ -7804,6 +8529,21 @@
    }
   }
  },
+ "9a3abfe841ff6c84": {
+  "subject": "thing:ajax",
+  "relation": "USES",
+  "object": "thing:qwen3-5-9b",
+  "sources": {
+   "9edd35726c1573c3": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "base model",
+    "quote": "In this case, the base is Alibaba’s Qwen3.5-9B, which has 9 billion parameters, or trained values."
+   }
+  }
+ },
  "9a446901c6cb2cc3": {
   "subject": "org:la-banque-postale",
   "relation": "INVESTS_IN",
@@ -8010,6 +8750,21 @@
    }
   }
  },
+ "9cc7e8999f44c136": {
+  "subject": "thing:vl-lhour",
+  "relation": "PRODUCT_OF",
+  "object": "org:taewon-ci-d-2",
+  "sources": {
+   "a67efd1b6c1a8843": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "senior residence",
+    "quote": "Taewon’s portfolio includes Soyo Hannam by Parnas (111 units), Park Roche Seoul One (768 units) and Le-El Upper House (222 units), alongside high-end senior residences …"
+   }
+  }
+ },
  "9cf11728422319c9": {
   "subject": "org:psg-equity",
   "relation": "INVESTS_IN",
@@ -8180,6 +8935,14 @@
     "amount": "",
     "detail": "",
     "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
+   },
+   "3b150ceda9b2beb2": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": "2026-12-21",
+    "amount": "",
+    "detail": "covered models retention 30 days",
+    "quote": "In a note published on December 21st, 2026, Anthropic said:"
    }
   }
  },
@@ -8210,6 +8973,21 @@
     "amount": "",
     "detail": "blocked use by foreign nationals",
     "quote": "Days after unveiling two new models, Claude Mythos 5 and Fable 5, Anthropic took them offline to comply with a U.S. Commerce Department directive blocking …"
+   }
+  }
+ },
+ "9f4bb88944e9cfee": {
+  "subject": "thing:umber-finch-module",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "84992e71ae9fb144": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "removed from desktop app",
+    "quote": "The admission comes just days after Anthropic removed a “Umber Finch” module from the Claude desktop app that gathered information about users’ devices in the …"
    }
   }
  },
@@ -8285,6 +9063,21 @@
     "amount": "",
     "detail": "Anthropic model is 6x more expensive per task than comparable OpenAI model",
     "quote": "Anthropic's model is 6x more expensive per task than a comparable OpenAI model."
+   }
+  }
+ },
+ "a279887976d0a479": {
+  "subject": "person:brendan-carr",
+  "relation": "LEADS",
+  "object": "org:fcc",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "Chairman",
+    "quote": "FCC Chairman Brendan Carr said the decision would advance \"America's leadership in space and super intelligence."
    }
   }
  },
@@ -8581,6 +9374,21 @@
    }
   }
  },
+ "a7af2ec722700527": {
+  "subject": "org:openai",
+  "relation": "LAUNCHES",
+  "object": "thing:gpt-6-1-sol",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "agentic coding model",
+    "quote": "On the same day, OpenAI launched two things: GPT-6.1 Sol, a model that nearly matches its flagship GPT-6 Astra on agentic coding, computer use, and …"
+   }
+  }
+ },
  "a7c2aeb983849f10": {
   "subject": "thing:neutrino-2",
   "relation": "COMPETES_WITH",
@@ -8671,6 +9479,21 @@
    }
   }
  },
+ "aad79086f2befc2a": {
+  "subject": "thing:gpt-6-1-sol",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "On the same day, OpenAI launched two things: GPT-6.1 Sol, a model that nearly matches its flagship GPT-6 Astra on agentic coding, computer use, and …"
+   }
+  }
+ },
  "ab2c90e99ac9de67": {
   "subject": "org:cisco",
   "relation": "PARTNERS_WITH",
@@ -8728,6 +9551,21 @@
     "amount": "",
     "detail": "antitrust probe",
     "quote": "US FTC reportedly launches antitrust probe into Arm"
+   }
+  }
+ },
+ "ae1b3dd6c0035190": {
+  "subject": "org:lovable",
+  "relation": "COMPETES_WITH",
+  "object": "org:rocket",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "The Indian vibe-coding startup Rocket, which competed with Lovable and Replit, announced in November 2026 that it would shut down at the end of December …"
    }
   }
  },
@@ -8868,6 +9706,30 @@
     "amount": "",
     "detail": "Claude is Anthropic's model",
     "quote": "Anthropic, the AI company behind Claude, got into an unusual feud with the U.S. government, with President Donald Trump in late February ordering U.S. federal …"
+   },
+   "c25e8fdbe08397e0": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "AI chatbot",
+    "quote": "Anthropic says some Claude user data was 'unintentionally' sent to a fraud detection vendor"
+   },
+   "84992e71ae9fb144": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI chatbot",
+    "quote": "Anthropic said it “unintentionally” sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years."
+   },
+   "3b150ceda9b2beb2": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "AI model",
+    "quote": "For those looking to make the most out of using AI models, many flocked to Anthropic's Claude AI ecosystem: boasting some of the most powerful …"
    }
   }
  },
@@ -9266,6 +10128,21 @@
     "amount": "",
     "detail": "",
     "quote": "Nvidia’s A100 and H100, as well as AMD’s MI300, idle at 20%, though those figures cover only the GPUs, while the CS-3’s covers the whole …"
+   }
+  }
+ },
+ "b7d9988aca3112d1": {
+  "subject": "org:openai",
+  "relation": "LAUNCHES",
+  "object": "thing:ultrafast",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "speed tier generating up to 300 tokens per second",
+    "quote": "On the same day, OpenAI launched two things: GPT-6.1 Sol, a model that nearly matches its flagship GPT-6 Astra on agentic coding, computer use, and …"
    }
   }
  },
@@ -9690,6 +10567,21 @@
    }
   }
  },
+ "bf3915fef6cbd685": {
+  "subject": "org:google",
+  "relation": "ANNOUNCES",
+  "object": "event:launches-gemini-4-argon-with-limited-access",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "applies from soon",
+    "quote": "Google just unveiled its most powerful AI model ever — and unless you happen to be a vetted cybersecurity defender working through a government program, …"
+   }
+  }
+ },
  "bf5f0494617103b4": {
   "subject": "group:internet-companies",
   "relation": "PARTNERS_WITH",
@@ -9765,6 +10657,21 @@
    }
   }
  },
+ "c159aef8a42d56b8": {
+  "subject": "thing:mythos-class",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "3b150ceda9b2beb2": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "covered models retention 30 days",
+    "quote": "This applies to Mythos-class models and other models that we designate as covered models, including Claude Opus 5.6."
+   }
+  }
+ },
  "c19fb1f7a91a70bc": {
   "subject": "org:meta",
   "relation": "ACQUIRES",
@@ -9807,6 +10714,21 @@
     "amount": "",
     "detail": "",
     "quote": "After verifying information from sources, TechCrunch reported that the startup had secured $230 million in a Series B funding round that pushed its valuation to …"
+   }
+  }
+ },
+ "c2bfa187e6a66890": {
+  "subject": "thing:vl-le-west",
+  "relation": "PRODUCT_OF",
+  "object": "org:taewon-ci-d-2",
+  "sources": {
+   "a67efd1b6c1a8843": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "senior residence",
+    "quote": "Taewon’s portfolio includes Soyo Hannam by Parnas (111 units), Park Roche Seoul One (768 units) and Le-El Upper House (222 units), alongside high-end senior residences …"
    }
   }
  },
@@ -10163,6 +11085,21 @@
    }
   }
  },
+ "c9d81ecf032309a1": {
+  "subject": "thing:plaud-application",
+  "relation": "PRODUCT_OF",
+  "object": "org:plaud",
+  "sources": {
+   "866a936d2cbc0478": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "product of Plaud",
+    "quote": "“We expect to be able to deliver this information within the Plaud application in the near future,” the company writes."
+   }
+  }
+ },
  "c9e2a0da72ed7e7b": {
   "subject": "thing:chatgpt-for-financial-services",
   "relation": "USES",
@@ -10313,6 +11250,21 @@
    }
   }
  },
+ "cdd537d62c8e25d9": {
+  "subject": "org:starcloud",
+  "relation": "BUILDS_IN",
+  "object": "place:united-states",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "state of base",
+    "quote": "Starcloud, based in Redmond, Washington, told the agency in its application that energy buildout on the ground has not kept pace with demand for artificial …"
+   }
+  }
+ },
  "cedd87b52db41c85": {
   "subject": "org:xcel-energy",
   "relation": "BUILDS_IN",
@@ -10445,6 +11397,36 @@
     "amount": "",
     "detail": "evaluated by ECI benchmark",
     "quote": "Meta’s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro …"
+   }
+  }
+ },
+ "d09e75f03be61baa": {
+  "subject": "thing:starcloud-1",
+  "relation": "PRODUCT_OF",
+  "object": "org:starcloud",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "experimental satellite",
+    "quote": "The bureau added that requirement after anomalies on Starcloud-1, the company's experimental satellite, which Starcloud has committed to fix."
+   }
+  }
+ },
+ "d137b476d86f6baa": {
+  "subject": "org:anthropic",
+  "relation": "INVOLVED_IN",
+  "object": "event:component-umber-finch-sniffing-user-data",
+  "sources": {
+   "3b150ceda9b2beb2": {
+    "published": "2027-01-01",
+    "status": "rumoured",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "But with recent developments like a component named Umber Finch sniffing user data and details about your system, one engineer professing that Claude should be …"
    }
   }
  },
@@ -10604,6 +11586,21 @@
     "amount": "",
     "detail": "model",
     "quote": "We’re launching Opus 5.6 and Sonnet 5.6"
+   }
+  }
+ },
+ "d462b69cfbfb642f": {
+  "subject": "thing:glistening-summit",
+  "relation": "PRODUCT_OF",
+  "object": "org:anthropic",
+  "sources": {
+   "84992e71ae9fb144": {
+    "published": "2027-01-01",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "removed from desktop app",
+    "quote": "As reported by Axios, Anthropic recently removed a tool called “Glistening Summit,” which also appeared to collect device information."
    }
   }
  },
@@ -10802,6 +11799,21 @@
    }
   }
  },
+ "d90278790465ac31": {
+  "subject": "thing:ultrafast",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "On the same day, OpenAI launched two things: GPT-6.1 Sol, a model that nearly matches its flagship GPT-6 Astra on agentic coding, computer use, and …"
+   }
+  }
+ },
  "d954c849e96673db": {
   "subject": "org:evercore",
   "relation": "PARTNERS_WITH",
@@ -10935,6 +11947,21 @@
     "amount": "",
     "detail": "7‑billion‑parameter model",
     "quote": "For example, Mistral Large costs $0.5 /M tokens in and $1.5 /M tokens out."
+   }
+  }
+ },
+ "daf60cddd58deb9a": {
+  "subject": "org:mem",
+  "relation": "ANNOUNCES",
+  "object": "event:shuts-down-operations",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "applies from January 15, 2027",
+    "quote": "The startup announced in November 2026 that it would shut down on January 15, 2027."
    }
   }
  },
@@ -11502,6 +12529,21 @@
    }
   }
  },
+ "e51fc5a2b913c066": {
+  "subject": "org:daewoo-e-c",
+  "relation": "USES",
+  "object": "thing:tiktok-live",
+  "sources": {
+   "a67efd1b6c1a8843": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "live broadcasts for marketing",
+    "quote": "For Daewoo E&C’s Hangang Prugio Riverfront, TikTok Live broadcasts featuring content creators drew an average of 70,000 to 100,000 views, generating roughly 120 registrations and …"
+   }
+  }
+ },
  "e5bb9cb6811294dc": {
   "subject": "event:will-lease-vera-rubin-systems-and-keep-ownership-instead-of-selling-them",
   "relation": "AFFECTS",
@@ -11673,6 +12715,21 @@
     "amount": "",
     "detail": "limited number of RTX Pro 5500 GPUs",
     "quote": "ByteDance, Alibaba and Tencent, among others, are set to receive only a limited number"
+   }
+  }
+ },
+ "e923e4e0695798e6": {
+  "subject": "org:shinsegae",
+  "relation": "PARTNERS_WITH",
+  "object": "org:taewon-ci-d-2",
+  "sources": {
+   "a67efd1b6c1a8843": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "partnering with Media&Space for AI media",
+    "quote": "Lee is consulting Seo Dae-kyung, CEO of music copyright investment platform Musicow Inc., on themed commercial developments, while exploring partnerships with companies such as Shinsegae …"
    }
   }
  },
@@ -11894,6 +12951,36 @@
    }
   }
  },
+ "ed6bb4921b12b555": {
+  "subject": "org:starcloud",
+  "relation": "USES",
+  "object": "thing:ka-band-frequencies",
+  "sources": {
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "for backup and emergency tracking",
+    "quote": "Starcloud may use Ka-band frequencies only for backup and emergency tracking and control, with no protection from interference, and says no more than 200 satellites …"
+   }
+  }
+ },
+ "ee65f8e7b94f04a8": {
+  "subject": "thing:skills-feature",
+  "relation": "PRODUCT_OF",
+  "object": "org:google",
+  "sources": {
+   "34c9f6034f0eee03": {
+    "published": "2026-12-31",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "",
+    "quote": "Google discontinued Opal on November 17, 2026, after incorporating what it learned from the experiment into Gemini’s Skills feature."
+   }
+  }
+ },
  "ee721aed063b6471": {
   "subject": "org:arm",
   "relation": "SUES",
@@ -11966,6 +13053,21 @@
     "amount": "",
     "detail": "",
     "quote": "With Company Screeners, investors can quickly build a shortlist of companies that match their investment criteria."
+   }
+  }
+ },
+ "eef94899fa5a3890": {
+  "subject": "thing:ultrafast-astra",
+  "relation": "PRODUCT_OF",
+  "object": "org:openai",
+  "sources": {
+   "cfc639b445d11f21": {
+    "published": "2027-01-01",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "pricing $60 input, $300 output per million tokens",
+    "quote": "OpenAI’s pricing mirrors Google’s almost exactly: $2 input, $10 output per million tokens for Sol, while Ultrafast Astra runs $60 input and $300 output."
    }
   }
  },
@@ -12071,6 +13173,14 @@
     "amount": "",
     "detail": "greenlights additional 1 million AI data‑center satellites",
     "quote": "But with the FCC's greenlighting last month of an additional 1 million AI data center satellites as part of SpaceX's proposed, called Starmind, that number …"
+   },
+   "54bd33c5c733951c": {
+    "published": "2027-01-02",
+    "status": "announced",
+    "day": null,
+    "amount": "",
+    "detail": "approved Starmind system of up to 1 million satellites",
+    "quote": "The approval is the agency's second for an orbital data center, following its November grant for SpaceX's Starmind system of up to 1 million satellites."
    }
   }
  },
@@ -12458,6 +13568,21 @@
     "amount": "",
     "detail": "for the Anthropic capacity",
     "quote": ""
+   }
+  }
+ },
+ "f7cc9b2ff21fc49b": {
+  "subject": "thing:le-el-upper-house",
+  "relation": "PRODUCT_OF",
+  "object": "org:taewon-ci-d-2",
+  "sources": {
+   "a67efd1b6c1a8843": {
+    "published": "2027-01-02",
+    "status": "in_effect",
+    "day": null,
+    "amount": "",
+    "detail": "property",
+    "quote": "Taewon’s portfolio includes Soyo Hannam by Parnas (111 units), Park Roche Seoul One (768 units) and Le-El Upper House (222 units), alongside high-end senior residences …"
    }
   }
  },

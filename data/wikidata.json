@@ -21,12 +21,14 @@
   "description": "American artificial intelligence corporation",
   "qid": "Q116758847"
  },
+ "company|Anything": null,
  "company|Apollo Research": null,
  "company|Applied Materials": {
   "description": "American company",
   "qid": "Q621610"
  },
  "company|Arena Private Wealth": null,
+ "company|Art Media": null,
  "company|Axelspace Corporation": {
   "description": "Japanese space technologies company",
   "qid": "Q24876408"
@@ -43,6 +45,7 @@
   "description": "business",
   "qid": "Q66604886"
  },
+ "company|Character.ai": null,
  "company|Cisco": {
   "description": "American multinational technology company",
   "qid": "Q173395"
@@ -61,6 +64,10 @@
  },
  "company|Crux AI": null,
  "company|Cybastion": null,
+ "company|Daewoo E&C": {
+  "description": "company",
+  "qid": "Q626452"
+ },
  "company|Decrypt": null,
  "company|DeepRSI": null,
  "company|DeepSeek": {
@@ -150,12 +157,14 @@
   "description": "Chinese multinational technology company established in 1984",
   "qid": "Q14799"
  },
+ "company|Lovable": null,
  "company|Loyal AI": null,
  "company|Megaport": {
   "description": "Australian telecoms company",
   "qid": "Q142577048"
  },
  "company|Megaspeed": null,
+ "company|Mem": null,
  "company|Mesa": null,
  "company|Meta": null,
  "company|Micron": null,
@@ -167,6 +176,7 @@
  },
  "company|Mistral.ai": null,
  "company|Moonshot": null,
+ "company|Musicow Inc.": null,
  "company|Nova Rust": null,
  "company|Nvidia": {
   "description": "American multinational technology company",
@@ -182,6 +192,7 @@
   "qid": "Q7128508"
  },
  "company|Paricon Technologies": null,
+ "company|Plaud": null,
  "company|Positron": null,
  "company|Pretty Soon": null,
  "company|Rabbit": null,
@@ -192,6 +203,11 @@
  "company|Raspberry Pi 5": null,
  "company|Redwood Research": null,
  "company|Reed": null,
+ "company|Replit": {
+  "description": "online IDE company",
+  "qid": "Q60768699"
+ },
+ "company|Rocket": null,
  "company|SK hynix": null,
  "company|Samsung": {
   "description": "South Korean multinational conglomerate",
@@ -201,6 +217,7 @@
   "description": "Japanese publishing company",
   "qid": "Q1058813"
  },
+ "company|Shinsegae Group": null,
  "company|Sift": {
   "description": "Italian railway company",
   "qid": "Q17636721"
@@ -216,6 +233,12 @@
   "description": "Canadian legal AI software company",
   "qid": "Q142107843"
  },
+ "company|Starcloud": {
+  "description": "American company",
+  "qid": "Q137690980"
+ },
+ "company|Taewon CI & D": null,
+ "company|Taewon CI&D": null,
  "company|Tesla": {
   "description": "American automotive and clean energy company",
   "qid": "Q478214"
@@ -291,6 +314,10 @@
   "description": "U.S. federal law enforcement agency",
   "qid": "Q8333"
  },
+ "organization|Federal Communications Commission": {
+  "description": "independent U.S. government agency",
+  "qid": "Q128831"
+ },
  "organization|Gulf States Newsroom": null,
  "organization|House Energy and Commerce Committee": null,
  "organization|Hugging Face": null,
@@ -312,6 +339,10 @@
  "organization|METR": null,
  "organization|MIT and Microsoft": null,
  "organization|National Institute of Standards and Technology": null,
+ "organization|National Science Foundation": {
+  "description": "United States government agency",
+  "qid": "Q304878"
+ },
  "organization|Office of Science and Technology Policy": {
   "description": "department of the United States government, part of the Executive Office of the President",
   "qid": "Q3349673"
@@ -387,6 +418,10 @@
  "place|North Dakota": {
   "description": "state of the United States of America",
   "qid": "Q1207"
+ },
+ "place|Redmond": {
+  "description": "city in King County, Washington, United States",
+  "qid": "Q223718"
  },
  "place|Singapore": {
   "description": "sovereign island country and city-state in maritime Southeast Asia",

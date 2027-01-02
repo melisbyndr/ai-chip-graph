@@ -215,6 +215,12 @@
   "publisher": "TechCrunch",
   "published": "2026-12-30"
  },
+ "34c9f6034f0eee03": {
+  "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it",
+  "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+  "publisher": "TechCrunch",
+  "published": "2026-12-31"
+ },
  "3613a8758a6dce12": {
   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/worlds-largest-chip-is-wearing-out-far-faster-than-cerebras-told-investors-lawsuit-alleges-short-seller-pegs-real-lifespan-at-1-5-to-2-5-years-wafer-scale-system-measured-idling-at-80-percent-of-its-rated-power-versus-20-percent-for-nvidia-gpus",
   "title": "World’s largest AI chip is wearing out far faster than Cerebras told investors, lawsuit alleges",
@@ -227,6 +233,12 @@
   "publisher": "Tom's Hardware",
   "published": "2026-11-08",
   "reader": "claude-opus-5-6"
+ },
+ "37b316b6bfc0760f": {
+  "url": "https://www.tomshardware.com/tech-industry/policy/china-releases-full-ai-law-draft-enables-retaliation-against-foreign-restrictions-proposed-rules-allow-beijing-and-state-departments-to-tighten-llm-guardrails-regulate-offshore-providers",
+  "title": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers",
+  "publisher": "Tom's Hardware",
+  "published": "2027-01-01"
  },
  "38c697830291ac26": {
   "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026",
@@ -251,6 +263,12 @@
   "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
   "publisher": "huggingface.co",
   "published": "2026-12-24"
+ },
+ "3b150ceda9b2beb2": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/anthropics-ongoing-privacy-firestorm-tests-the-case-for-locally-run-ai-2027-sets-the-stage-for-a-fierce-battle-between-open-weights-and-cloud-models",
+  "title": "Anthropic's ongoing privacy firestorm tests the case for locally run AI",
+  "publisher": "Tom's Hardware",
+  "published": "2027-01-01"
  },
  "3c03693e99bba65c": {
   "url": "https://techcrunch.com/2026/03/20/new-court-filing-reveals-pentagon-told-anthropic-the-two-sides-were-nearly-aligned-a-week-after-trump-declared-the-relationship-kaput",
@@ -371,6 +389,12 @@
   "publisher": "Tom's Hardware",
   "published": "2026-11-04",
   "reader": "claude-opus-5-6"
+ },
+ "54bd33c5c733951c": {
+  "url": "https://www.techtimes.com/articles/333234/20270101/fcc-clears-starcloud-orbital-data-center-fleet-where-dead-satellites-can-linger-16-years.htm",
+  "title": "FCC Clears Starcloud Orbital Data Center Fleet Where Dead Satellites Can Linger 16 Years",
+  "publisher": "techtimes.com",
+  "published": "2027-01-02"
  },
  "55693c7653cce8b0": {
   "url": "https://techcrunch.com/2026/03/13/the-biggest-ai-stories-of-the-year-so-far",
@@ -662,12 +686,24 @@
   "published": "2026-12-07",
   "reader": "claude-opus-5-6"
  },
+ "84992e71ae9fb144": {
+  "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+  "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+  "publisher": "The Verge",
+  "published": "2027-01-01"
+ },
  "859f8c4f4e5a7fc0": {
   "url": "https://techcrunch.com/2026/08/26/anthropic-continues-compute-gobbling-streak-in-45-billion-deal-with-nscale",
   "title": "Anthropic continues compute-gobbling streak in $45B deal with Nscale",
   "publisher": "TechCrunch",
   "published": "2026-08-26",
   "reader": "claude-opus-5-6"
+ },
+ "866a936d2cbc0478": {
+  "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+  "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+  "publisher": "The Verge",
+  "published": "2027-01-01"
  },
  "87209406e274eae9": {
   "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2026",
@@ -808,6 +844,12 @@
   "publisher": "Tom's Hardware",
   "published": "2026-12-30"
  },
+ "9edd35726c1573c3": {
+  "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/pewdiepie-releases-uncensored-ai-model-he-trained-at-home-free-to-run-on-your-own-pc-youtuber-says-openai-banned-him-at-least-a-dozen-more-times",
+  "title": "PewDiePie releases ‘uncensored’ AI model he trained at home, free to run on your own PC — YouTuber says OpenAI banned him at least a dozen more times",
+  "publisher": "Tom's Hardware",
+  "published": "2027-01-02"
+ },
  "9efbcfcba76c2a0a": {
   "url": "https://www.datacenterdynamics.com/en/news/mistral-ai-secures-229m-in-state-backed-debt-funding",
   "title": "Mistral AI secures €229m in state-backed debt funding",
@@ -857,6 +899,12 @@
   "title": "Frontier AI capabilities reach 48GB laptops in 11.2 months on average",
   "publisher": "Tom's Hardware",
   "published": "2026-12-24"
+ },
+ "a67efd1b6c1a8843": {
+  "url": "https://www.koreaherald.com/article/10984365",
+  "title": "The TSMC of Korean real estate : How Taewon CI & D turns buyer doubt into sellouts",
+  "publisher": "koreaherald.com",
+  "published": "2027-01-02"
  },
  "a6fc9d3f4457d4bf": {
   "url": "https://momandpop.network/posts/nvidia-is-obsolete-local-ai",
@@ -974,6 +1022,12 @@
   "published": "2026-05-06",
   "reader": "claude-opus-5-6"
  },
+ "c25e8fdbe08397e0": {
+  "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+  "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+  "publisher": "engadget.com",
+  "published": "2027-01-02"
+ },
  "c342217317bff1db": {
   "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
   "title": "Study finds AI chatbots abandon safe medical advice when users push back",
@@ -996,6 +1050,12 @@
   "url": "https://www.nerfcheck.com",
   "title": "Gemini Neon Nerfed",
   "publisher": "nerfcheck.com",
+  "published": "2027-01-01"
+ },
+ "cfc639b445d11f21": {
+  "url": "https://thecherrycreeknews.com/googles-gemini-4-argon-can-write-a-million-tokens-in-one-pass-and-you-still-cant-touch-it",
+  "title": "Google Gemini 4 Argon Can Write a Million Tokens in One Pass and You Still Cant Touch It – The Cherry Creek News",
+  "publisher": "thecherrycreeknews.com",
   "published": "2027-01-01"
  },
  "d17de365533d5f75": {
